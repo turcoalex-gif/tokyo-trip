@@ -253,12 +253,15 @@ body {
 .meta { margin: 4px 0; }
 .addr { font-size: 15px; }
 .jp {
-  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Noto Serif JP", sans-serif;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic", "WenQuanYi Micro Hei", "Droid Sans Fallback", sans-serif;
   word-break: normal;
   overflow-wrap: break-word;
   line-break: strict;
+  letter-spacing: 0;
+  font-kerning: normal;
 }
 .nowrap { white-space: nowrap; }
+.jp-line { display: inline-block; white-space: nowrap; }
 .addr.jp, .big-jp { line-break: strict; }
 
 .pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
@@ -499,7 +502,7 @@ body {
 .toast {
   position: fixed;
   left: 50%;
-  top: calc(12px + env(safe-area-inset-top));
+  bottom: calc(var(--nav-h) + 18px + env(safe-area-inset-bottom));
   transform: translateX(-50%);
   background: var(--ink);
   color: var(--paper);

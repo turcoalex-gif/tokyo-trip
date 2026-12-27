@@ -125,8 +125,8 @@
       short: "30",
       month: "Dec",
       title: "Narita → Tokyo, Harajuku & Shibuya",
-      subtitle: "Wake at Nikko Narita, then into Tokyo",
-      stay: "Wake: Hotel Nikko Narita · Night: The New Sanno",
+      subtitle: "Checkout Nikko Narita, then Harajuku and Shibuya",
+      stay: "Night: The New Sanno",
       events: [
         {
           time: "8:30–9:00 AM JST",
@@ -646,7 +646,10 @@
   }
 
   function formatJp(s) {
-    return escapeHtml(s).replace(/\n/g, "<br>");
+    return escapeHtml(s)
+      .split("\n")
+      .map((line) => `<span class="jp-line">${line}</span>`)
+      .join("<br>");
   }
 
   function toast(msg) {
@@ -1000,7 +1003,7 @@
           <h2>No Pork</h2>
           <p class="big-jp jp">豚肉は<br>食べられません</p>
           <p class="big-en">No Pork — including pork broth / tonkotsu, bacon, ham, lard / <span class="nowrap">ラード</span></p>
-          <p class="jp">豚骨スープ、ベーコン、ハム、<span class="nowrap">ラード</span>も不可です。</p>
+          <p class="jp">豚骨スープ、ベーコン、<br>ハム、ラードも不可です。</p>
           <div class="actions">
             <button type="button" class="btn" data-pork>Show full screen</button>
           </div>
@@ -1201,7 +1204,7 @@
       <p class="big-jp jp">豚肉は<br>食べられません</p>
       <p class="big-en">No Pork</p>
       <p>Including pork broth / tonkotsu, bacon, ham, lard / <span class="nowrap">ラード</span></p>
-      <p class="jp">豚骨スープ、ベーコン、ハム、<span class="nowrap">ラード</span>も不可です。</p>
+      <p class="jp">豚骨スープ、ベーコン、<br>ハム、ラードも不可です。</p>
       <p>We cannot eat pork.</p>
       <div class="actions" style="justify-content:center;margin-top:24px">
         <button type="button" class="btn" data-close-overlay>Close</button>
