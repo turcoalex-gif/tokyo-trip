@@ -1,2 +1,35 @@
-# tokyo-trip
-Turco Family Japan Trip Companion (Dec 28, 2026 - Jan 5, 2027)
+# Japan Trip Companion
+
+Mobile-first static site for a family trip from Honolulu to Tokyo and Yokosuka, **Dec 28, 2026 – Jan 5, 2027**. Built to use on phones in Japan, including offline on the Metro after Add to Home Screen.
+
+No build step. Serve the repository root.
+
+## What is public
+
+- Day-by-day schedule with JST times, venues, addresses, Google Maps links, transit, payment notes, and cancellation reminders
+- Live Tokyo (JST) and Honolulu (HST) clocks
+- JPY ↔ USD converter (editable rate, default 155)
+- No Pork card and hotel taxi address cards
+- Transit cheatsheet, packing/rules checklist, emergency numbers, and hotel public phones
+
+## What stays locked
+
+Family names, personal emails and phones, confirmation numbers, eTickets, seats, card last-4 references, and personal booking URLs are encrypted in `app.js` with PBKDF2 + AES-GCM. Unlock in the header, then Lock again with one tap. Unlocked state persists on that phone until Lock.
+
+## GitHub Pages
+
+1. Merge to `main`.
+2. In the repo: **Settings → Pages → Deploy from a branch → `main` / `/` (root)**.
+3. Open the published URL. Relative paths work at the project Pages URL.
+
+## Local preview
+
+```bash
+python3 -m http.server 8080
+```
+
+Then open `http://127.0.0.1:8080`.
+
+## Offline / iPhone
+
+Open the site in Safari, tap Share, then **Add to Home Screen**. The service worker caches the itinerary for Metro use.

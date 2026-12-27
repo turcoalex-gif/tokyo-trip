@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4efe6">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Japan Trip">
+  <meta name="description" content="Family Japan trip companion for Tokyo and Yokosuka, Dec 28 2026 to Jan 5 2027.">
+  <title>Japan Trip Companion</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to itinerary</a>
+
+  <div class="chrome">
+  <header class="topbar" id="topbar">
+    <div class="topbar-row">
+      <div class="brand">
+        <span class="hanko" aria-hidden="true">旅</span>
+        <div>
+          <p class="brand-kicker">Honolulu → Tokyo</p>
+          <h1>Japan Trip Companion</h1>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch to dark mode">Dark</button>
+        <button type="button" class="lock-btn" id="lockToggle" aria-pressed="false">Unlock</button>
+      </div>
+    </div>
+    <div class="clock-strip" id="clockStrip" aria-live="polite">
+      <div class="clock">
+        <span class="clock-label">Tokyo JST</span>
+        <strong id="clockJst">--:--</strong>
+        <span class="clock-date" id="dateJst"></span>
+      </div>
+      <div class="clock">
+        <span class="clock-label">Honolulu HST</span>
+        <strong id="clockHst">--:--</strong>
+        <span class="clock-date" id="dateHst"></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="day-tabs-wrap" id="dayTabsWrap">
+    <div class="day-tabs" id="dayTabs" role="tablist" aria-label="Trip days"></div>
+  </div>
+  </div>
+
+  <main id="main" class="main" tabindex="-1"></main>
+
+  <nav class="bottom-nav" aria-label="Primary">
+    <button type="button" data-view="today" class="nav-btn is-active">Today</button>
+    <button type="button" data-view="days" class="nav-btn">Days</button>
+    <button type="button" data-view="cards" class="nav-btn">Cards</button>
+    <button type="button" data-view="hub" class="nav-btn">Hub</button>
+    <button type="button" data-view="family" class="nav-btn">Family</button>
+  </nav>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <noscript>
+    <p class="noscript">Enable JavaScript to use the live clock, converter, offline cache, and locked family details.</p>
+  </noscript>
+
+  <script src="app.js"></script>
+</body>
+</html>
