@@ -2416,9 +2416,18 @@
     renderDayTabs();
   }
 
+  function closeOverlay() {
+    overlay.hidden = true;
+    overlay.innerHTML = "";
+    overlay.classList.remove("nedry-open");
+    delete overlay.dataset.mode;
+  }
+
   function openPinPad() {
     state.pin = "";
     overlay.hidden = false;
+    overlay.classList.remove("nedry-open");
+    overlay.dataset.mode = "pin";
     overlay.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="pinTitle">
       <p class="kicker">Family passcode</p>
       <h2 id="pinTitle">Unlock private details</h2>
@@ -2434,6 +2443,25 @@
     paintPin();
   }
 
+  function showNedryDenied() {
+    state.pin = "";
+    overlay.hidden = false;
+    overlay.classList.add("nedry-open");
+    overlay.dataset.mode = "nedry";
+    overlay.innerHTML = `<div class="sheet nedry-sheet" role="dialog" aria-modal="true" aria-labelledby="nedryTitle">
+      <p class="nedry-kicker">ACCESS DENIED</p>
+      <img class="nedry-gif" src="./assets/nedry.gif" alt="Dennis Nedry wagging his finger" width="480" height="310">
+      <h2 id="nedryTitle" class="nedry-caption">AH AH AH! YOU DIDN'T SAY THE MAGIC WORD!</h2>
+      <button type="button" class="btn nedry-retry" data-nedry-retry>Try again</button>
+    </div>`;
+    const retry = overlay.querySelector("[data-nedry-retry]");
+    if (retry) retry.focus();
+  }
+
+  function dismissNedryDenied() {
+    openPinPad();
+  }
+
   function paintPin() {
     const dots = overlay.querySelectorAll("#pinDots i");
     dots.forEach((d, i) => d.classList.toggle("on", i < state.pin.length));
@@ -2442,18 +2470,11 @@
   async function submitPin() {
     try {
       await unlockWithPasscode(state.pin);
-      overlay.hidden = true;
-      overlay.innerHTML = "";
+      closeOverlay();
       render();
       toast("Unlocked");
     } catch {
-      const sheet = overlay.querySelector(".sheet");
-      sheet.classList.remove("shake");
-      void sheet.offsetWidth;
-      sheet.classList.add("shake");
-      state.pin = "";
-      paintPin();
-      toast("Try again");
+      showNedryDenied();
     }
   }
 
@@ -2461,6 +2482,8 @@
     const h = HOTELS[id];
     if (!h) return;
     overlay.hidden = false;
+    overlay.classList.remove("nedry-open");
+    overlay.dataset.mode = "taxi";
     overlay.innerHTML = `<div class="sheet fullscreen" role="dialog" aria-modal="true">
       <p class="kicker">Please take us here</p>
       <p class="big-jp jp">${formatJp(h.addressJp)}</p>
@@ -2585,17 +2608,21 @@
       }
     });
     overlay.addEventListener("click", async (e) => {
+      if (overlay.dataset.mode === "nedry") {
+        if (e.target === overlay || e.target.closest("[data-nedry-retry]")) {
+          dismissNedryDenied();
+        }
+        return;
+      }
       if (e.target === overlay || e.target.closest("[data-close-overlay]")) {
-        overlay.hidden = true;
-        overlay.innerHTML = "";
+        closeOverlay();
         return;
       }
       const key = e.target.closest("[data-pin]");
       if (!key) return;
       const val = key.dataset.pin;
       if (val === "cancel") {
-        overlay.hidden = true;
-        overlay.innerHTML = "";
+        closeOverlay();
         return;
       }
       if (val === "del") {
@@ -2663,6 +2690,13 @@
     const savedTheme = localStorage.getItem(STORE.theme) || "light";
     applyTheme(savedTheme);
     bindGlobal();
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape" || overlay.hidden) return;
+      if (overlay.dataset.mode === "nedry") {
+        e.preventDefault();
+        dismissNedryDenied();
+      }
+    });
     tickClocks();
     setInterval(tickClocks, 1000);
     await restoreUnlock();
