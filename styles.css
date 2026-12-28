@@ -499,6 +499,60 @@ body {
   75% { transform: translateX(6px); }
 }
 
+.overlay.nedry-open {
+  place-items: center;
+  background: rgba(4, 12, 8, 0.86);
+  padding: 16px;
+  z-index: 90;
+}
+.nedry-sheet {
+  width: min(420px, 100%);
+  background:
+    linear-gradient(180deg, rgba(18, 48, 28, 0.35), transparent 42%),
+    #07140c;
+  color: #b8ffc8;
+  border: 2px solid #3dff7a;
+  border-radius: 18px;
+  box-shadow: 0 0 0 1px rgba(61, 255, 122, 0.25), 0 18px 40px rgba(0, 0, 0, 0.45);
+  padding: 16px 14px 18px;
+  text-align: center;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+.nedry-kicker {
+  margin: 0 0 10px;
+  color: #7dff9a;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  font-size: 12px;
+}
+.nedry-gif {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto 12px;
+  background: #fff;
+  border-radius: 10px;
+  border: 1px solid rgba(61, 255, 122, 0.45);
+}
+.nedry-caption {
+  margin: 0 0 14px;
+  color: #d8ffe2;
+  font-size: clamp(16px, 4.6vw, 22px);
+  line-height: 1.25;
+  letter-spacing: 0.04em;
+  font-weight: 800;
+}
+.nedry-retry {
+  width: 100%;
+  background: #3dff7a;
+  border-color: #3dff7a;
+  color: #06210f;
+}
+.nedry-retry:focus-visible {
+  outline: 3px solid #d8ffe2;
+  outline-offset: 2px;
+}
+
 .toast {
   position: fixed;
   left: 50%;
