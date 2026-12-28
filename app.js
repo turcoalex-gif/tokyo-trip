@@ -182,8 +182,8 @@
           area: "Harajuku",
           address: "Takeshita Street, Jingumae, Shibuya-ku, Tokyo",
           maps: "Takeshita Street Harajuku Tokyo",
-          pills: ["Walk-in lunch", "NO PORK"],
-          notes: "Casual lunch near Harajuku or Takeshita Street before mipig. Show the No Pork card.",
+          pills: ["Walk-in lunch"],
+          notes: "Casual lunch near Harajuku or Takeshita Street before mipig.",
           transit: "Walk around Harajuku and Takeshita Street.",
           branch: { flavor: "backup", group: "dec30-harajuku-lunch" }
         },
@@ -251,8 +251,8 @@
           area: "Shibuya",
           address: "Shibuya Station area, Shibuya-ku, Tokyo",
           maps: "Shibuya Station Tokyo",
-          pills: ["Walk-in", "NO PORK"],
-          notes: "Casual walk-in dinner in Shibuya, for example Kura Sushi Shibuya or Syabu-Yo Shibuya Ekimae. Show the No Pork card — especially at shabu-shabu.",
+          pills: ["Walk-in"],
+          notes: "Casual walk-in dinner in Shibuya, for example Kura Sushi Shibuya or Syabu-Yo Shibuya Ekimae.",
           transit: "Walk around Shibuya Station.",
           pay: "Pay at venue.",
           branch: { flavor: "backup", group: "dec30-shibuya-dinner" }
@@ -325,8 +325,8 @@
           maps: "Gorkha Palace Yokosuka 1-21 Otakicho",
           web: "https://gorkhapalaceyokosuka.owst.jp/en/",
           tel: "046-874-8528",
-          pills: ["Nepalese & Indian", "1 min from Womble Gate", "NO PORK friendly", "Cards + Suica/PASMO"],
-          notes: "Nepalese and Indian dinner literally a 1-minute walk outside Yokosuka Naval Base Womble Gate. English menu and child-friendly. Naturally easy for a no-pork table — still show the No Pork card.",
+          pills: ["Nepalese & Indian", "1 min from Womble Gate", "Cards + Suica/PASMO"],
+          notes: "Nepalese and Indian dinner literally a 1-minute walk outside Yokosuka Naval Base Womble Gate. English menu and child-friendly.",
           transit: "Walk out Womble Gate about 1 minute to Juness Yokosuka 1F. Keep military ID handy to re-enter the base.",
           pay: "Cards + Suica/PASMO accepted.",
           tip: "Open 11:00 AM–10:00 PM. Open Dec 31; closed Jan 1.",
@@ -396,7 +396,7 @@
           maps: "Karaoke Pasela Roppongi 5-16-3 Roppongi",
           web: "https://www.pasela.co.jp/shop/roppongi/",
           pills: ["4 guests", "1-hr Standard room", "Pay at venue"],
-          notes: "Private karaoke room. Food and drinks available; remind staff NO PORK.",
+          notes: "Private karaoke room. Food and drinks available.",
           transit: "1 stop on Hibiya Line (Hiroo → Roppongi) or 5 min taxi.",
           pay: "Pay at venue.",
           pii: "karaoke"
@@ -437,8 +437,8 @@
           maps: "Gonpachi Nishi-Azabu 1-13-11 Nishiazabu",
           web: "https://gonpachi.jp/nishi-azabu/",
           tel: "+81 050-5443-1691",
-          pills: ["4 guests", "Seat-only", "Cashless", "NO PORK"],
-          notes: "Show the No Pork card. Ask staff to confirm broth, tare, and toppings.",
+          pills: ["4 guests", "Seat-only", "Cashless"],
+          notes: "Classic izakaya-style dinner near the hotel. Seat-only reservation.",
           transit: "~10–12 min walk or 5 min taxi from The New Sanno.",
           pay: "Cashless · pay at venue.",
           pii: "gonpachi"
@@ -491,7 +491,7 @@
           maps: "Senso-ji Temple Asakusa",
           web: "https://www.senso-ji.jp/",
           pills: ["Walk", "Next door to both bookings"],
-          notes: "Explore Senso-ji and Nakamise-dori between or after the reserved activities. Watch for pork in snacks.",
+          notes: "Explore Senso-ji and Nakamise-dori between or after the reserved activities. Street snacks are part of the fun.",
           transit: "~5 min walk from the Samurai Ninja Museum and Sumo Club.",
           branch: { flavor: "explore", area: "Asakusa" }
         },
@@ -533,7 +533,7 @@
           notes: "2 Adults ¥9,900 each + 2 Children ¥5,600 each = ¥31,000. Show tickets in the Tokyo Disney Resort App (or the electronic ticket code in email). Dinner Priority Seating is managed in the app.",
           transit: "Hibiya Line (Hiroo → Hatchobori) → JR Keiyo Line (Hatchobori → Maihama Station), ~35–40 min total.",
           pay: "Already paid.",
-          tip: "Charge phones. Park food: confirm no pork broth or bacon toppings.",
+          tip: "Charge phones. Park food lines move faster if you pick a nearby counter.",
           pii: "disney"
         }
       ]
@@ -599,8 +599,8 @@
           address: "Akasaka Biz Tower 1F, 5-3-1 Akasaka, Minato-ku, Tokyo",
           maps: "Harry Potter Cafe Tokyo Akasaka Biz Tower",
           web: "https://hpcafe.jp/",
-          pills: ["4 guests", "Meal auto-charged", "NO PORK"],
-          notes: "Meal auto-charged via TableCheck Pay. Show the No Pork card.",
+          pills: ["4 guests", "Meal auto-charged"],
+          notes: "Meal auto-charged via TableCheck Pay.",
           transit: "Ginza Line (Nihombashi → Tameike-Sanno) or Chiyoda Line → Akasaka Station (~15 min).",
           cancel: "Free until day before; ¥500 per person same-day.",
           pay: "Auto-charged.",
@@ -674,12 +674,12 @@
         { place: "nikko", time: "8:30 AM JST", note: "Check out and pay at hotel" },
         { place: "nrt", time: "9:00 AM JST", note: "Free shuttle to Terminal 1/2" },
         { place: "sanno", time: "10:45 AM JST", note: "Drop bags at The New Sanno" },
-        { place: "takeshita", time: "11:45 AM JST", note: "Walk-in lunch, NO PORK" },
+        { place: "takeshita", time: "11:45 AM JST", note: "Walk-in lunch" },
         { place: "mipig", time: "1:00 PM JST", note: "Booked micro pig café" },
         { place: "meiji", time: "2:00 PM JST", note: "Forest walk, then Takeshita" },
         { place: "pokemonShibuya", time: "4:00 PM JST", note: "PARCO 6F walk-in" },
         { place: "crossing", time: "4:40 PM JST", note: "Shibuya Crossing" },
-        { place: "shibuyaDinner", time: "5:15 PM JST", note: "Walk-in dinner, NO PORK" },
+        { place: "shibuyaDinner", time: "5:15 PM JST", note: "Walk-in dinner" },
         { place: "sanno", time: "6:45 PM JST", note: "Evening room check-in" }
       ],
       legs: [
@@ -733,7 +733,7 @@
       stops: [
         { place: "sanno", time: "Morning", note: "Leave from Hiroo" },
         { place: "fukagawa", time: "9:30 AM JST", note: "Walk-in Edo museum" },
-        { place: "gonpachi", time: "5:30 PM JST", note: "Seat-only dinner, NO PORK" },
+        { place: "gonpachi", time: "5:30 PM JST", note: "Seat-only dinner" },
         { place: "sanno", time: "Evening", note: "Walk or taxi home" }
       ],
       legs: [
@@ -776,7 +776,7 @@
         { place: "sanno", time: "Morning", note: "Check out, leave bags" },
         { place: "capyba", time: "11:00 AM JST", note: "Capybara café" },
         { place: "pokemonDx", time: "Midday", note: "Nihombashi souvenir stop" },
-        { place: "hpcafe", time: "2:00 PM JST", note: "Booked café, NO PORK" },
+        { place: "hpcafe", time: "2:00 PM JST", note: "Booked café" },
         { place: "sanno", time: "Late afternoon", note: "Pick up bags" },
         { place: "nrt", time: "~5:00 PM JST", note: "ANA check-in, fly home" }
       ],
@@ -802,41 +802,48 @@
   ];
 
   const EXPLORE_SPOTS = [
-    { area: "Harajuku", tags: ["Fashion"], name: "Cat Street", why: "Car-free fashion lane from Harajuku toward Shibuya, with boutiques, vintage, and sneakers.", walk: "Starts a few minutes south of Harajuku Station", maps: "Cat Street Harajuku Tokyo", pork: "Shopping street — no meal needed." },
-    { area: "Harajuku", tags: ["Fashion"], name: "Laforet Harajuku", why: "Multi-floor iconic Tokyo fashion mall right by the station.", walk: "1 min from Harajuku Station", maps: "Laforet Harajuku", pork: "Mall dining: confirm no pork broth." },
-    { area: "Harajuku", tags: ["Fashion"], name: "Takeshita Street boutiques", why: "6%DOKIDOKI, Paris Kids, and kawaii accessories packed onto one short street.", walk: "2 min from Harajuku Station", maps: "Takeshita Street Harajuku Tokyo", pork: "Watch street snacks for pork fillings." },
-    { area: "Harajuku", tags: ["Fashion"], name: "Tokyu Plaza Harajuku Harakado", why: "Design and fashion floors plus a rooftop terrace over Jingumae.", walk: "3 min from Harajuku Station", maps: "Tokyu Plaza Harajuku Harakado", pork: "Food hall: ask about pork broth and bacon." },
-    { area: "Harajuku", tags: ["Pokémon"], name: "Kiddy Land Harajuku", why: "Four floors of Pokémon, Sanrio, Kirby, and Chiikawa — a huge hit for both kids.", walk: "2 min from Harajuku Station", maps: "Kiddy Land Harajuku", pork: "Toy store, no meal." },
-    { area: "Harajuku", tags: ["Tech"], name: "Galaxy Harajuku", why: "Free interactive Samsung tech, gaming, and photo floors.", walk: "2 min from Harajuku Station", maps: "Galaxy Harajuku", pork: "No meal." },
-    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "Marion Crepes / Santa Monica Crepes", why: "Classic Takeshita crepe windows — pick fruit, cream, or chocolate fillings.", walk: "On Takeshita Street", maps: "Marion Crepes Takeshita Street Harajuku", pork: "Choose sweet crepes; skip ham/bacon savory fillings. NO PORK." },
-    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "Totti Candy Factory", why: "Giant rainbow cotton candy that photographs as well as it eats.", walk: "On Takeshita Street", maps: "Totti Candy Factory Harajuku", pork: "Candy only. NO PORK." },
-    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "I'm donut? Harajuku", why: "Viral brioche donuts near Harajuku Station.", walk: "Near Harajuku Station", maps: "I'm donut Harajuku", pork: "Sweet donuts. NO PORK." },
-    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "Long! Longer!! Longest!!!", why: "Tornado potato and extra-long churros — easy kid snack.", walk: "Takeshita / Harajuku", maps: "Long Longer Longest Harajuku", pork: "Potato and churro snacks. Confirm no bacon topping. NO PORK." },
-    { area: "Shibuya", tags: ["Pokémon"], name: "Pokémon Center Shibuya", why: "PARCO 6F with the animatronic Mewtwo. Pokémon Design Lab custom tees take ~30 min (~¥3,000) — do that first if interested.", walk: "5 min from Shibuya Station", maps: "Pokemon Center Shibuya PARCO 15-1 Udagawa-cho", pork: "Shop, no meal." },
-    { area: "Shibuya", tags: ["Pokémon"], name: "Nintendo TOKYO", why: "Official Nintendo store on the same PARCO 6F as Pokémon Center.", walk: "Shibuya PARCO 6F", maps: "Nintendo TOKYO Shibuya PARCO", pork: "Shop, no meal." },
-    { area: "Shibuya", tags: ["Pokémon"], name: "CAPCOM STORE", why: "Capcom merch on PARCO 6F, easy add-on after Pokémon.", walk: "Shibuya PARCO 6F", maps: "CAPCOM STORE Shibuya PARCO", pork: "Shop, no meal." },
-    { area: "Shibuya", tags: ["Pokémon"], name: "JUMP SHOP", why: "Shonen Jump goods on PARCO 6F — same floor as Pokémon Center.", walk: "Shibuya PARCO 6F", maps: "JUMP SHOP Shibuya PARCO", pork: "Shop, no meal." },
-    { area: "Shibuya", tags: ["Tech"], name: "Bic Camera Shibuya East", why: "Giant Japanese electronics, camera, and gadget megastore.", walk: "3 min from Shibuya Station east exit", maps: "Bic Camera Shibuya East", pork: "No meal." },
-    { area: "Shibuya", tags: ["Tech"], name: "Shibuya Loft", why: "Six floors of Japanese design gadgets and stationery.", walk: "5 min from Shibuya Station", maps: "Shibuya Loft", pork: "No meal." },
-    { area: "Shibuya", tags: ["Tech"], name: "Casetify Studio", why: "Japan-exclusive phone cases on PARCO 4F/5F.", walk: "Shibuya PARCO", maps: "CASETiFY Studio Shibuya PARCO", pork: "No meal." },
-    { area: "Shibuya", tags: ["Tech"], name: "Apple Shibuya", why: "Flagship Apple store a short walk from the crossing.", walk: "4 min from Shibuya Crossing", maps: "Apple Shibuya", pork: "No meal." },
-    { area: "Shibuya", tags: ["Fashion"], name: "SHIBUYA109", why: "Eight floors of youth fashion, accessories, and cosmetics.", walk: "2 min from Shibuya Crossing", maps: "SHIBUYA109", pork: "Mall dining: confirm no pork." },
-    { area: "Shibuya", tags: ["Fashion"], name: "Miyashita Park", why: "Rooftop park plus boutiques on the north side of Shibuya Station.", walk: "4 min from Shibuya Station", maps: "Miyashita Park Shibuya", pork: "Food stalls: skip pork skewers. NO PORK." },
-    { area: "Shibuya", tags: ["Fashion"], name: "Shibuya Scramble Square", why: "Tall mall with fashion floors and upper-level dining views.", walk: "Directly at Shibuya Station", maps: "Shibuya Scramble Square", pork: "Dining floors: show the No Pork card." },
-    { area: "Shibuya", tags: ["Fashion"], name: "Shibuya Hikarie", why: "Department-store fashion and design next to the station.", walk: "2 min from Shibuya Station", maps: "Shibuya Hikarie", pork: "Depachika: skip pork tonkatsu counters." },
-    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "MEGA Don Quijote Shibuya", why: "24-hour sensory overload of snacks, gadgets, and souvenirs.", walk: "5 min from Shibuya Station", maps: "MEGA Don Quijote Shibuya", pork: "Snack hunt: skip pork jerky and bacon chips. NO PORK." },
-    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "Shibuya Scramble Crossing view", why: "Watch the scramble from MAGNET by Shibuya109 or Starbucks Tsutaya.", walk: "At the crossing", maps: "MAGNET by Shibuya109", pork: "Cafe stop: no pork issue for drinks." },
-    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "Hachiko Statue", why: "The classic meeting-point photo outside Shibuya Station.", walk: "1 min from Shibuya Station Hachiko exit", maps: "Hachiko Statue Shibuya", pork: "Photo stop." },
-    { area: "Asakusa", tags: ["Pokémon"], name: "Pokémon Center Skytree Town", why: "Tokyo Solamachi 4F, one stop across the Sumida River — an easy bonus Pokémon stop.", walk: "Tobu Skytree Line 1 stop from Asakusa, or ~20 min walk", maps: "Pokemon Center Skytree Town Tokyo Solamachi", pork: "Shop, no meal." },
-    { area: "Asakusa", tags: ["Fashion"], name: "Nakamise-dori & Shin-Nakamise", why: "Tenugui towels, kanzashi hairpins, cute socks, and origami on the temple approach.", walk: "At Senso-ji", maps: "Nakamise-dori Asakusa", pork: "Skip pork menchi-katsu. NO PORK." },
-    { area: "Asakusa", tags: ["Fashion"], name: "Asakusa Nishisando", why: "Cypress-wood covered arcade just west of Senso-ji.", walk: "3 min from Senso-ji", maps: "Asakusa Nishisando", pork: "Shopping arcade." },
-    { area: "Asakusa", tags: ["Fashion"], name: "Kappabashi Kitchen Street", why: "Japanese knives, ceramics, and hyper-realistic plastic food replicas.", walk: "Just west of Nishi-Asakusa, ~8 min from the Samurai museum", maps: "Kappabashi Kitchen Street Tokyo", pork: "Shop street; plastic food is not edible." },
-    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Asakusa Kagetsudo", why: "Giant crispy jumbo melonpan — a classic Asakusa photo snack.", walk: "Near Kaminarimon", maps: "Kagetsudo Asakusa Honten", pork: "Sweet bread. NO PORK." },
-    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Suzukien Asakusa", why: "World-famous Level 1–7 matcha gelato.", walk: "Near Asakusa Station", maps: "Suzukien Asakusa", pork: "Gelato. NO PORK." },
-    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Fresh Ningyo-yaki & Age-manju", why: "Warm temple-street sweets on Nakamise-dori.", walk: "On Nakamise-dori", maps: "Nakamise-dori Asakusa", pork: "Sweet fillings; skip any savory pork bun. NO PORK." },
-    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Melonpan Ice Cream", why: "Melonpan stuffed with ice cream near Kaminarimon.", walk: "Near Kaminarimon", maps: "Melon pan ice cream Kaminarimon Asakusa", pork: "Sweet snack. NO PORK." },
-    { area: "Asakusa", tags: ["Tech"], name: "Asakusa Hanayashiki", why: "Japan's oldest retro amusement park, right beside Senso-ji.", walk: "2 min from Senso-ji", maps: "Asakusa Hanayashiki", pork: "Park snacks: confirm no pork. NO PORK." },
-    { area: "Asakusa", tags: ["Tech"], name: "Don Quijote Asakusa", why: "Four floors of gadgets, toys, and snacks.", walk: "Near Asakusa Station", maps: "Don Quijote Asakusa", pork: "Skip pork snacks. NO PORK." }
+    { area: "Harajuku", tags: ["Fashion"], name: "Cat Street", why: "Car-free fashion lane from Harajuku toward Shibuya, with boutiques, vintage, and sneakers.", walk: "Starts a few minutes south of Harajuku Station", maps: "Cat Street Harajuku Tokyo" },
+    { area: "Harajuku", tags: ["Fashion"], name: "Laforet Harajuku", why: "Multi-floor iconic Tokyo fashion mall right by the station.", walk: "1 min from Harajuku Station", maps: "Laforet Harajuku" },
+    { area: "Harajuku", tags: ["Fashion"], name: "Takeshita Street boutiques", why: "6%DOKIDOKI, Paris Kids, and kawaii accessories packed onto one short street.", walk: "2 min from Harajuku Station", maps: "Takeshita Street Harajuku Tokyo" },
+    { area: "Harajuku", tags: ["Fashion"], name: "Tokyu Plaza Harajuku Harakado", why: "Design and fashion floors plus a rooftop terrace over Jingumae.", walk: "3 min from Harajuku Station", maps: "Tokyu Plaza Harajuku Harakado" },
+    { area: "Harajuku", tags: ["Pokémon"], name: "Kiddy Land Harajuku", why: "Four floors of Pokémon, Sanrio, Kirby, and Chiikawa — a huge hit for both kids.", walk: "2 min from Harajuku Station", maps: "Kiddy Land Harajuku" },
+    { area: "Harajuku", tags: ["Tech"], name: "Galaxy Harajuku", why: "Free interactive Samsung tech, gaming, and photo floors.", walk: "2 min from Harajuku Station", maps: "Galaxy Harajuku" },
+    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "Marion Crepes / Santa Monica Crepes", why: "Classic Takeshita crepe windows — fruit, cream, chocolate, or savory fillings.", walk: "On Takeshita Street", maps: "Marion Crepes Takeshita Street Harajuku" },
+    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "Totti Candy Factory", why: "Giant rainbow cotton candy that photographs as well as it eats.", walk: "On Takeshita Street", maps: "Totti Candy Factory Harajuku" },
+    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "I'm donut? Harajuku", why: "Viral brioche donuts near Harajuku Station.", walk: "Near Harajuku Station", maps: "I'm donut Harajuku" },
+    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "Long! Longer!! Longest!!!", why: "Tornado potato and extra-long churros — easy kid snack.", walk: "Takeshita / Harajuku", maps: "Long Longer Longest Harajuku" },
+    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "AFURI Harajuku", why: "Bright yuzu-shio ramen, a reliable sit-down lunch near the station.", walk: "~6 min from Harajuku Station", maps: "AFURI Harajuku" },
+    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "Harajuku Gyukatsu", why: "Crispy beef cutlets — a fun sit-down meal after Takeshita browsing.", walk: "Near Harajuku / Jingumae", maps: "Gyukatsu Motomura Harajuku" },
+    { area: "Shibuya", tags: ["Pokémon"], name: "Pokémon Center Shibuya", why: "PARCO 6F with the animatronic Mewtwo. Pokémon Design Lab custom tees take ~30 min (~¥3,000) — do that first if interested.", walk: "5 min from Shibuya Station", maps: "Pokemon Center Shibuya PARCO 15-1 Udagawa-cho" },
+    { area: "Shibuya", tags: ["Pokémon"], name: "Nintendo TOKYO", why: "Official Nintendo store on the same PARCO 6F as Pokémon Center.", walk: "Shibuya PARCO 6F", maps: "Nintendo TOKYO Shibuya PARCO" },
+    { area: "Shibuya", tags: ["Pokémon"], name: "CAPCOM STORE", why: "Capcom merch on PARCO 6F, easy add-on after Pokémon.", walk: "Shibuya PARCO 6F", maps: "CAPCOM STORE Shibuya PARCO" },
+    { area: "Shibuya", tags: ["Pokémon"], name: "JUMP SHOP", why: "Shonen Jump goods on PARCO 6F — same floor as Pokémon Center.", walk: "Shibuya PARCO 6F", maps: "JUMP SHOP Shibuya PARCO" },
+    { area: "Shibuya", tags: ["Tech"], name: "Bic Camera Shibuya East", why: "Giant Japanese electronics, camera, and gadget megastore.", walk: "3 min from Shibuya Station east exit", maps: "Bic Camera Shibuya East" },
+    { area: "Shibuya", tags: ["Tech"], name: "Shibuya Loft", why: "Six floors of Japanese design gadgets and stationery.", walk: "5 min from Shibuya Station", maps: "Shibuya Loft" },
+    { area: "Shibuya", tags: ["Tech"], name: "Casetify Studio", why: "Japan-exclusive phone cases on PARCO 4F/5F.", walk: "Shibuya PARCO", maps: "CASETiFY Studio Shibuya PARCO" },
+    { area: "Shibuya", tags: ["Tech"], name: "Apple Shibuya", why: "Flagship Apple store a short walk from the crossing.", walk: "4 min from Shibuya Crossing", maps: "Apple Shibuya" },
+    { area: "Shibuya", tags: ["Fashion"], name: "SHIBUYA109", why: "Eight floors of youth fashion, accessories, and cosmetics.", walk: "2 min from Shibuya Crossing", maps: "SHIBUYA109" },
+    { area: "Shibuya", tags: ["Fashion"], name: "Miyashita Park", why: "Rooftop park plus boutiques and food stalls on the north side of Shibuya Station.", walk: "4 min from Shibuya Station", maps: "Miyashita Park Shibuya" },
+    { area: "Shibuya", tags: ["Fashion"], name: "Shibuya Scramble Square", why: "Tall mall with fashion floors and upper-level dining views.", walk: "Directly at Shibuya Station", maps: "Shibuya Scramble Square" },
+    { area: "Shibuya", tags: ["Fashion"], name: "Shibuya Hikarie", why: "Department-store fashion, design, and a busy depachika next to the station.", walk: "2 min from Shibuya Station", maps: "Shibuya Hikarie" },
+    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "MEGA Don Quijote Shibuya", why: "24-hour sensory overload of snacks, gadgets, and souvenirs.", walk: "5 min from Shibuya Station", maps: "MEGA Don Quijote Shibuya" },
+    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "Shibuya Scramble Crossing view", why: "Watch the scramble from MAGNET by Shibuya109 or Starbucks Tsutaya.", walk: "At the crossing", maps: "MAGNET by Shibuya109" },
+    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "Hachiko Statue", why: "The classic meeting-point photo outside Shibuya Station.", walk: "1 min from Shibuya Station Hachiko exit", maps: "Hachiko Statue Shibuya" },
+    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "Uobei Shibuya Dogenzaka", why: "Bullet-train sushi that kids love, fast and casual.", walk: "~6 min from Shibuya Station", maps: "Uobei Shibuya Dogenzaka" },
+    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "Ichiran Shibuya", why: "Classic solo-booth tonkotsu ramen, easy even with a crowd.", walk: "Near Shibuya Station", maps: "Ichiran Shibuya" },
+    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "Maisen Aoyama tonkatsu", why: "Famous Tokyo tonkatsu a short hop from Shibuya / Omotesando.", walk: "Aoyama, ~15 min walk or 1 stop from Shibuya", maps: "Maisen Aoyama tonkatsu" },
+    { area: "Asakusa", tags: ["Pokémon"], name: "Pokémon Center Skytree Town", why: "Tokyo Solamachi 4F, one stop across the Sumida River — an easy bonus Pokémon stop.", walk: "Tobu Skytree Line 1 stop from Asakusa, or ~20 min walk", maps: "Pokemon Center Skytree Town Tokyo Solamachi" },
+    { area: "Asakusa", tags: ["Fashion"], name: "Nakamise-dori & Shin-Nakamise", why: "Tenugui towels, kanzashi hairpins, cute socks, origami, and street snacks on the temple approach.", walk: "At Senso-ji", maps: "Nakamise-dori Asakusa" },
+    { area: "Asakusa", tags: ["Fashion"], name: "Asakusa Nishisando", why: "Cypress-wood covered arcade just west of Senso-ji.", walk: "3 min from Senso-ji", maps: "Asakusa Nishisando" },
+    { area: "Asakusa", tags: ["Fashion"], name: "Kappabashi Kitchen Street", why: "Japanese knives, ceramics, and hyper-realistic plastic food replicas.", walk: "Just west of Nishi-Asakusa, ~8 min from the Samurai museum", maps: "Kappabashi Kitchen Street Tokyo" },
+    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Asakusa Kagetsudo", why: "Giant crispy jumbo melonpan — a classic Asakusa photo snack.", walk: "Near Kaminarimon", maps: "Kagetsudo Asakusa Honten" },
+    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Suzukien Asakusa", why: "World-famous Level 1–7 matcha gelato.", walk: "Near Asakusa Station", maps: "Suzukien Asakusa" },
+    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Fresh Ningyo-yaki & Age-manju", why: "Warm temple-street sweets on Nakamise-dori.", walk: "On Nakamise-dori", maps: "Nakamise-dori Asakusa" },
+    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Melonpan Ice Cream", why: "Melonpan stuffed with ice cream near Kaminarimon.", walk: "Near Kaminarimon", maps: "Melon pan ice cream Kaminarimon Asakusa" },
+    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Nakamise menchi-katsu", why: "Classic Asakusa street croquette — a beloved savory bite on the temple approach.", walk: "On Nakamise-dori", maps: "Nakamise menchi katsu Asakusa" },
+    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Daikokuya Tempura", why: "Old-school Asakusa tempura, a classic sit-down lunch near Senso-ji.", walk: "Near Senso-ji / Kaminarimon", maps: "Daikokuya Tempura Asakusa" },
+    { area: "Asakusa", tags: ["Tech"], name: "Asakusa Hanayashiki", why: "Japan's oldest retro amusement park, right beside Senso-ji.", walk: "2 min from Senso-ji", maps: "Asakusa Hanayashiki" },
+    { area: "Asakusa", tags: ["Tech"], name: "Don Quijote Asakusa", why: "Four floors of gadgets, toys, and snacks.", walk: "Near Asakusa Station", maps: "Don Quijote Asakusa" }
   ];
 
   const BACKUPS = [
@@ -846,9 +853,10 @@
       title: "Dec 30 · Harajuku lunch backup",
       why: "If the first walk-in lunch near Takeshita is closed or packed.",
       items: [
-        { name: "AFURI Harajuku", walk: "~6 min from Harajuku Station", maps: "AFURI Harajuku", note: "Yuzu shio ramen. Request chicken chashu and no pork. NO PORK." },
-        { name: "Kura Sushi Harajuku", walk: "Flagship near Harajuku Station", maps: "Kura Sushi Harajuku", note: "Conveyor sushi, easy with kids. NO PORK." },
-        { name: "Tokyu Plaza Harakado food hall", walk: "3 min from Harajuku Station", maps: "Tokyu Plaza Harajuku Harakado", note: "Several counters; show the No Pork card." }
+        { name: "AFURI Harajuku", walk: "~6 min from Harajuku Station", maps: "AFURI Harajuku", note: "Yuzu shio ramen, easy with kids." },
+        { name: "Kura Sushi Harajuku", walk: "Flagship near Harajuku Station", maps: "Kura Sushi Harajuku", note: "Conveyor sushi, easy with kids." },
+        { name: "Harajuku gyoza / izakaya counters", walk: "Around Harajuku Station and Takeshita", maps: "Harajuku gyoza Tokyo", note: "Casual pan-fried gyoza if you want a hot walk-in plate." },
+        { name: "Tokyu Plaza Harakado food hall", walk: "3 min from Harajuku Station", maps: "Tokyu Plaza Harajuku Harakado", note: "Several counters under one roof." }
       ]
     },
     {
@@ -857,10 +865,11 @@
       title: "Dec 30 · Shibuya dinner backup",
       why: "If Kura Sushi or Syabu-Yo has a huge wait.",
       items: [
-        { name: "Uobei Shibuya Dogenzaka", walk: "~6 min from Shibuya Station", maps: "Uobei Shibuya Dogenzaka", note: "Bullet-train sushi. Kids love it. Zero pork. NO PORK." },
-        { name: "Sushiro Shibuya", walk: "Near Shibuya Station", maps: "Sushiro Shibuya", note: "Conveyor sushi backup. NO PORK." },
-        { name: "Shibuya PARCO B1F Chaos Kitchen", walk: "Downstairs from Pokémon Center", maps: "Shibuya PARCO Chaos Kitchen", note: "Right under PARCO 6F. Confirm each stall. NO PORK." },
-        { name: "Shibuya Scramble Square 12–13F dining", walk: "At Shibuya Station", maps: "Shibuya Scramble Square dining", note: "Many restaurants; show the No Pork card." }
+        { name: "Uobei Shibuya Dogenzaka", walk: "~6 min from Shibuya Station", maps: "Uobei Shibuya Dogenzaka", note: "Bullet-train sushi. Kids love it." },
+        { name: "Sushiro Shibuya", walk: "Near Shibuya Station", maps: "Sushiro Shibuya", note: "Conveyor sushi backup." },
+        { name: "Ichiran Shibuya", walk: "Near Shibuya Station", maps: "Ichiran Shibuya", note: "Tonkotsu ramen in solo booths." },
+        { name: "Shibuya PARCO B1F Chaos Kitchen", walk: "Downstairs from Pokémon Center", maps: "Shibuya PARCO Chaos Kitchen", note: "Right under PARCO 6F, lots of walk-in counters." },
+        { name: "Shibuya Scramble Square 12–13F dining", walk: "At Shibuya Station", maps: "Shibuya Scramble Square dining", note: "Many restaurants with a view." }
       ]
     },
     {
@@ -869,9 +878,9 @@
       title: "Dec 31 · Yokosuka dinner backup",
       why: "If Gorkha Palace is slammed or closed on New Year's Eve.",
       items: [
-        { name: "Tsunami", walk: "Dobuita Street, ~8 min from Womble Gate", maps: "Tsunami Dobuita Street Yokosuka", note: "Famous Yokosuka Navy burgers. Order beef, no pork. NO PORK." },
-        { name: "Honey Bee", walk: "Classic diner near the base gate", maps: "Honey Bee Yokosuka", note: "Reliable diner plates. Ask for no bacon/ham. NO PORK." },
-        { name: "Coaska Bayside Stores", walk: "Mall dining ~5 min from the base gate", maps: "Coaska Bayside Stores Yokosuka", note: "Super reliable on NYE. Show the No Pork card." }
+        { name: "Tsunami", walk: "Dobuita Street, ~8 min from Womble Gate", maps: "Tsunami Dobuita Street Yokosuka", note: "Famous Yokosuka Navy burgers." },
+        { name: "Honey Bee", walk: "Classic diner near the base gate", maps: "Honey Bee Yokosuka", note: "Reliable diner plates." },
+        { name: "Coaska Bayside Stores", walk: "Mall dining ~5 min from the base gate", maps: "Coaska Bayside Stores Yokosuka", note: "Super reliable on NYE." }
       ]
     },
     {
@@ -880,9 +889,10 @@
       title: "Jan 2 · Fukagawa / Kiyosumi-Shirakawa backup",
       why: "If the museum is crowded or you need lunch nearby.",
       items: [
-        { name: "Kiyosumi Garden", walk: "3 min walk", maps: "Kiyosumi Garden Tokyo", note: "Traditional stroll garden. No meal." },
-        { name: "Blue Bottle Coffee Kiyosumi-Shirakawa", walk: "5 min walk", maps: "Blue Bottle Coffee Kiyosumi Shirakawa", note: "Flagship roastery. Coffee and pastries. NO PORK." },
-        { name: "Fukagawa-meshi", walk: "Around Kiyosumi / Fukagawa", maps: "Fukagawa meshi Kiyosumi Shirakawa", note: "Traditional clam rice. Confirm no pork dashi. NO PORK." }
+        { name: "Kiyosumi Garden", walk: "3 min walk", maps: "Kiyosumi Garden Tokyo", note: "Traditional stroll garden if the museum is packed." },
+        { name: "Blue Bottle Coffee Kiyosumi-Shirakawa", walk: "5 min walk", maps: "Blue Bottle Coffee Kiyosumi Shirakawa", note: "Flagship roastery. Coffee and pastries." },
+        { name: "Fukagawa-meshi", walk: "Around Kiyosumi / Fukagawa", maps: "Fukagawa meshi Kiyosumi Shirakawa", note: "Traditional clam rice, a local lunch classic." },
+        { name: "Kiyosumi ramen / teishoku shops", walk: "Around Kiyosumi-Shirakawa Station", maps: "Kiyosumi Shirakawa ramen", note: "Casual neighborhood lunch if you want noodles or a set meal." }
       ]
     },
     {
@@ -891,9 +901,10 @@
       title: "Jan 3 · Asakusa lunch backup",
       why: "Between Samurai Ninja Museum and Sumo Club.",
       items: [
-        { name: "Kaminarimon Sansada", walk: "Right at Kaminarimon", maps: "Sansada Kaminarimon Asakusa", note: "Historic Edomae shrimp and veg tempura. NO PORK." },
-        { name: "Magurobito", walk: "On Shin-Nakamise", maps: "Magurobito Asakusa Shin-Nakamise", note: "Casual sushi. NO PORK." },
-        { name: "Asakusa ROX", walk: "Near Asakusa Station", maps: "Asakusa ROX", note: "Mall restaurants that stay reliable over New Year's. Show the No Pork card." }
+        { name: "Kaminarimon Sansada", walk: "Right at Kaminarimon", maps: "Sansada Kaminarimon Asakusa", note: "Historic Edomae tempura." },
+        { name: "Magurobito", walk: "On Shin-Nakamise", maps: "Magurobito Asakusa Shin-Nakamise", note: "Casual sushi." },
+        { name: "Nakamise menchi-katsu", walk: "On Nakamise-dori", maps: "Nakamise menchi katsu Asakusa", note: "Classic street croquette between the two bookings." },
+        { name: "Asakusa ROX", walk: "Near Asakusa Station", maps: "Asakusa ROX", note: "Mall restaurants that stay reliable over New Year's." }
       ]
     },
     {
@@ -902,8 +913,8 @@
       title: "Jan 5 · Nihombashi / Pokémon Center DX backup",
       why: "If the Pokémon Center line is long or you need a fast lunch.",
       items: [
-        { name: "Nihombashi Takashimaya S.C. B1F depachika", walk: "Right downstairs from Pokémon Center DX", maps: "Nihombashi Takashimaya depachika", note: "Grab bento with zero wait. Skip pork tonkatsu. NO PORK." },
-        { name: "COREDO Muromachi", walk: "2 min walk", maps: "COREDO Muromachi Nihombashi", note: "Restaurants and craft shops. Show the No Pork card." }
+        { name: "Nihombashi Takashimaya S.C. B1F depachika", walk: "Right downstairs from Pokémon Center DX", maps: "Nihombashi Takashimaya depachika", note: "Grab bento, tonkatsu, or sushi with almost no wait." },
+        { name: "COREDO Muromachi", walk: "2 min walk", maps: "COREDO Muromachi Nihombashi", note: "Restaurants, ramen, and craft shops." }
       ]
     }
   ];
@@ -917,7 +928,6 @@
     "teamLab: shorts or rollable pants for knee-deep water exhibits",
     "Cashless cards that work in Japan; New Sanno front desk is cashless",
     "Navy Lodge Yokosuka: no cash accepted",
-    "No Pork card saved offline / screenshot",
     "Hotel taxi cards screenshotted",
     "Visit Japan Web completed before landing",
     "Tokyo Disney Resort App installed for Jan 4 tickets",
@@ -1314,21 +1324,11 @@
         </div>
       </article>`).join("");
     return `<section class="hero">
-        <p class="kicker">Show to server / taxi</p>
+        <p class="kicker">Show to taxi / driver</p>
         <h2>Big cards for Japan</h2>
         <p class="lede">Hold the phone out. Japanese first, English second, high contrast.</p>
       </section>
       <div class="show-grid">
-        <article class="show-card pork">
-          <p class="kicker">Dietary</p>
-          <h2>No Pork</h2>
-          <p class="big-jp jp">豚肉は<br>食べられません</p>
-          <p class="big-en">No Pork — including pork broth / tonkotsu, bacon, ham, lard / <span class="nowrap">ラード</span></p>
-          <p class="jp">豚骨スープ、ベーコン、<br>ハム、ラードも不可です。</p>
-          <div class="actions">
-            <button type="button" class="btn" data-pork>Show full screen</button>
-          </div>
-        </article>
         ${hotelCards}
       </div>`;
   }
@@ -1471,13 +1471,19 @@
     }
   }
 
-  function offsetLatLng(lat, lng, index, seen) {
-    const key = lat.toFixed(4) + "," + lng.toFixed(4);
-    const n = seen[key] || 0;
-    seen[key] = n + 1;
-    if (!n) return [lat, lng];
-    const angle = (n * 50) * Math.PI / 180;
-    return [lat + Math.sin(angle) * 0.0011, lng + Math.cos(angle) * 0.0011];
+  function spreadLatLng(lat, lng, placed) {
+    let nextLat = lat;
+    let nextLng = lng;
+    let tries = 0;
+    while (placed.some((p) => Math.hypot(p[0] - nextLat, p[1] - nextLng) < 0.0045) && tries < 16) {
+      const angle = (tries * 55) * Math.PI / 180;
+      const radius = 0.0038 + tries * 0.0007;
+      nextLat = lat + Math.sin(angle) * radius;
+      nextLng = lng + Math.cos(angle) * radius;
+      tries += 1;
+    }
+    placed.push([nextLat, nextLng]);
+    return [nextLat, nextLng];
   }
 
   function routeStops(dayId) {
@@ -1533,7 +1539,12 @@
     const stops = dayId === "all"
       ? MAP_DAYS.flatMap((d) => ROUTES[d.id].stops.map((s, i) => ({ ...s, num: i + 1, day: d })))
       : ROUTES[dayId].stops.map((s, i) => ({ ...s, num: i + 1 }));
-    const pts = stops.map((s) => PLACES[s.place]);
+    const placed = [];
+    const pts = stops.map((s) => {
+      const p = PLACES[s.place];
+      const ll = spreadLatLng(p.lat, p.lng, placed);
+      return { ...p, lat: ll[0], lng: ll[1] };
+    });
     const lats = pts.map((p) => p.lat);
     const lngs = pts.map((p) => p.lng);
     const minLat = Math.min(...lats);
@@ -1565,14 +1576,9 @@
     const el = $("#routeMap");
     if (!el || typeof L === "undefined") return false;
     destroyRouteMap();
-    const dark = document.documentElement.getAttribute("data-theme") === "dark";
-    const tiles = dark
-      ? "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
-      : "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png";
     routeMap = L.map(el, { scrollWheelZoom: false, attributionControl: true });
-    const layer = L.tileLayer(tiles, {
-      attribution: "&copy; OpenStreetMap &copy; CARTO",
-      subdomains: "abcd",
+    const layer = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: "&copy; OpenStreetMap",
       maxZoom: 19
     });
     let tileFails = 0;
@@ -1587,30 +1593,58 @@
     layer.addTo(routeMap);
 
     const bounds = [];
-    const seen = {};
     const dayIds = dayId === "all" ? MAP_DAYS.map((d) => d.id) : [dayId];
+    const drawn = [];
     dayIds.forEach((id, dayIndex) => {
       const route = ROUTES[id];
       if (!route) return;
-      const latlngs = [];
+      const markers = [];
       route.stops.forEach((stop, i) => {
         const place = PLACES[stop.place];
-        const ll = offsetLatLng(place.lat, place.lng, i, seen);
-        latlngs.push(ll);
+        const ll = [place.lat, place.lng];
         bounds.push(ll);
-        const marker = L.marker(ll, { icon: numberedIcon(i + 1, place.kind) }).addTo(routeMap);
-        marker.bindPopup(mapsPopupHtml(stop, i + 1));
-      });
-      if (latlngs.length > 1) {
-        L.polyline(latlngs, {
-          color: dayId === "all" ? ["#b22a1e", "#1b365d", "#1f6b45", "#b08948", "#8c1f16", "#3d5a80", "#6b4c2a", "#2f6f6a"][dayIndex % 8] : "#b22a1e",
-          weight: 3,
-          opacity: 0.85
+        const marker = L.marker(ll, {
+          icon: numberedIcon(i + 1, place.kind),
+          zIndexOffset: i * 10
         }).addTo(routeMap);
-      }
+        marker.bindPopup(mapsPopupHtml(stop, i + 1), { autoPan: false, closeButton: true });
+        markers.push(marker);
+      });
+      const line = L.polyline(markers.map((m) => m.getLatLng()), {
+        color: dayId === "all" ? ["#b22a1e", "#1b365d", "#1f6b45", "#b08948", "#8c1f16", "#3d5a80", "#6b4c2a", "#2f6f6a"][dayIndex % 8] : "#b22a1e",
+        weight: 3,
+        opacity: 0.85
+      });
+      if (markers.length > 1) line.addTo(routeMap);
+      drawn.push({ markers, line });
     });
-    if (bounds.length) routeMap.fitBounds(bounds, { padding: [28, 28], maxZoom: 15 });
-    setTimeout(() => { if (routeMap) routeMap.invalidateSize(); }, 80);
+    if (bounds.length) routeMap.fitBounds(bounds, { padding: [36, 36], maxZoom: 15 });
+    const settle = () => {
+      if (!routeMap) return;
+      routeMap.invalidateSize();
+      const placedPx = [];
+      const size = routeMap.getSize();
+      const clamp = (pt) => L.point(
+        Math.max(18, Math.min(size.x - 18, pt.x)),
+        Math.max(18, Math.min(size.y - 18, pt.y))
+      );
+      drawn.forEach(({ markers, line }) => {
+        markers.forEach((marker) => {
+          let pt = clamp(routeMap.latLngToContainerPoint(marker.getLatLng()));
+          let tries = 0;
+          while (placedPx.some((p) => Math.hypot(p.x - pt.x, p.y - pt.y) < 30) && tries < 24) {
+            const angle = tries * 0.85;
+            const radius = 20 + tries * 3;
+            pt = clamp(L.point(pt.x + Math.cos(angle) * radius, pt.y + Math.sin(angle) * radius));
+            tries += 1;
+          }
+          placedPx.push(pt);
+          marker.setLatLng(routeMap.containerPointToLatLng(pt));
+        });
+        if (markers.length > 1) line.setLatLngs(markers.map((m) => m.getLatLng()));
+      });
+    };
+    setTimeout(settle, 90);
     return true;
   }
 
@@ -1715,7 +1749,6 @@
             <h3>${escapeHtml(s.name)}</h3>
             <p>${escapeHtml(s.why)}</p>
             <p class="muted">${escapeHtml(s.walk)}</p>
-            <div class="pills"><span class="pill warn">${escapeHtml(s.pork)}</span></div>
             <div class="actions">
               <a class="btn maps" href="${mapsUrl(s.maps)}" target="_blank" rel="noopener noreferrer">Google Maps</a>
             </div>
@@ -1805,21 +1838,6 @@
     }
   }
 
-  function openPorkCard() {
-    overlay.hidden = false;
-    overlay.innerHTML = `<div class="sheet fullscreen" role="dialog" aria-modal="true">
-      <p class="kicker">Please read</p>
-      <p class="big-jp jp">豚肉は<br>食べられません</p>
-      <p class="big-en">No Pork</p>
-      <p>Including pork broth / tonkotsu, bacon, ham, lard / <span class="nowrap">ラード</span></p>
-      <p class="jp">豚骨スープ、ベーコン、<br>ハム、ラードも不可です。</p>
-      <p>We cannot eat pork.</p>
-      <div class="actions" style="justify-content:center;margin-top:24px">
-        <button type="button" class="btn" data-close-overlay>Close</button>
-      </div>
-    </div>`;
-  }
-
   function openTaxiCard(id) {
     const h = HOTELS[id];
     if (!h) return;
@@ -1884,8 +1902,6 @@
       if (copy) copyText(copy.dataset.copy);
       const taxi = e.target.closest("[data-taxi]");
       if (taxi) openTaxiCard(taxi.dataset.taxi);
-      const pork = e.target.closest("[data-pork]");
-      if (pork) openPorkCard();
       const mapDay = e.target.closest("[data-map-day]");
       if (mapDay) {
         state.mapDay = mapDay.dataset.mapDay;

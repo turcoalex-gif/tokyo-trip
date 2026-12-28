@@ -361,7 +361,6 @@ body {
 
 .show-grid { display: grid; gap: 12px; }
 .show-card { padding: 16px; }
-.show-card.pork { border-color: var(--vermillion); }
 .show-card .big-jp {
   font-size: clamp(26px, 7vw, 40px);
   line-height: 1.35;
@@ -423,7 +422,7 @@ body {
 .overlay {
   position: fixed;
   inset: 0;
-  z-index: 50;
+  z-index: 80;
   background: rgba(16, 12, 10, 0.55);
   display: grid;
   place-items: end center;
@@ -589,6 +588,9 @@ body {
 }
 
 .map-shell {
+  position: relative;
+  z-index: 0;
+  isolation: isolate;
   background: var(--paper-2);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -597,12 +599,16 @@ body {
   margin-bottom: 14px;
 }
 #routeMap {
-  height: min(58vh, 520px);
-  min-height: 280px;
+  height: min(52vh, 480px);
+  min-height: 300px;
   width: 100%;
   background: #d9e2ea;
 }
-.leaflet-container { font: inherit; }
+.leaflet-container { font: inherit; z-index: 0; }
+[data-theme="dark"] .leaflet-tile {
+  filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.9);
+}
+[data-theme="dark"] .leaflet-container { background: #1e1b18; }
 .leaflet-popup-content { margin: 10px 12px; min-width: 180px; }
 .leaflet-popup-content h3 {
   font-family: var(--font-serif);

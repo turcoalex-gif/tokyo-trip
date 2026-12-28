@@ -1,4 +1,4 @@
-const CACHE = "japan-trip-v8";
+const CACHE = "japan-trip-v10";
 const ASSETS = [
   "./",
   "./index.html",
