@@ -565,13 +565,15 @@
           sort: 11 * 60,
           title: "cafe capyba ASAKUSA",
           venue: "cafe capyba ASAKUSA",
-          area: "Higashi-Komagata / Asakusa",
-          address: "1-31-3 Higashi-Komagata, Sumida-ku, Tokyo",
-          maps: "cafe capyba 1-31-3 Higashi-Komagata Sumida",
+          area: "Senzoku / Asakusa",
+          address: "1-1-4 Senzoku, Amenity Funahashi 1F, Taito-ku, Tokyo 111-0031",
+          addressJp: "〒111-0031 東京都台東区千束1-1-4 アメニティ船橋1F",
+          maps: "cafe capyba ASAKUSA 1-1-4 Senzoku Taito Tokyo",
           web: "https://capyba.jp/",
+          tel: "03-5808-7377",
           pills: ["4 guests", "¥9,200 paid at café"],
-          notes: "Capybara café. Arrive on time.",
-          transit: "From Hiroo: Hibiya Line → Ueno → Ginza Line → Asakusa, then walk across Azuma Bridge ~8 min. Or Toei Asakusa Line → Honjo-Azumabashi.",
+          notes: "Capybara café on the Asakusa / Iriya side, west of Senso-ji. This is cafe capyba ASAKUSA, not the Hikifune store. Arrive on time.",
+          transit: "From Hiroo: Hibiya Line → Ueno → Ginza Line → Asakusa, then ~12 min walk. Tsukuba Express Asakusa Station is ~8 min walk; Asakusa and Iriya stations are ~12 min walk.",
           cancel: "50% within 48h, 100% within 24h.",
           pay: "Pay at café · ¥9,200.",
           pii: "capyba"
@@ -587,7 +589,7 @@
           web: "https://www.pokemon.co.jp/shop/en/pokecen/tokyodx/",
           pills: ["Walk-in"],
           notes: "Souvenir stop. Set a leave-by time so Harry Potter Cafe stays on schedule.",
-          transit: "Toei Asakusa Line from Honjo-Azumabashi or Asakusa → Nihombashi Station (~15 min).",
+          transit: "Toei Asakusa Line from Asakusa → Nihombashi Station (~15 min).",
           branch: { flavor: "backup", group: "jan5-nihonbashi" }
         },
         {
@@ -633,30 +635,30 @@
   };
 
   const PLACES = {
-    nrt: { name: "Narita Airport (NRT)", lat: 35.7720, lng: 140.3929, kind: "transit", maps: "Narita International Airport" },
-    nikko: { name: "Hotel Nikko Narita", lat: 35.7885, lng: 140.3863, kind: "hotel", maps: HOTELS.nikko.maps },
-    sanno: { name: "The New Sanno", lat: 35.6508, lng: 139.7236, kind: "hotel", maps: HOTELS.sanno.maps },
-    takeshita: { name: "Takeshita Street / Harajuku", lat: 35.6715, lng: 139.7031, kind: "explore", maps: "Takeshita Street Harajuku Tokyo" },
-    mipig: { name: "mipig cafe harajuku", lat: 35.6698, lng: 139.7063, kind: "booked", maps: "mipig cafe harajuku 1-15-4 Jingumae Shibuya" },
-    meiji: { name: "Meiji Jingu", lat: 35.6764, lng: 139.6993, kind: "explore", maps: "Meiji Jingu Shrine Tokyo" },
-    pokemonShibuya: { name: "Pokémon Center Shibuya", lat: 35.6620, lng: 139.6987, kind: "explore", maps: "Pokemon Center Shibuya PARCO 15-1 Udagawa-cho" },
-    crossing: { name: "Shibuya Crossing", lat: 35.6595, lng: 139.7004, kind: "explore", maps: "Shibuya Crossing Tokyo" },
-    shibuyaDinner: { name: "Shibuya walk-in dinner", lat: 35.6591, lng: 139.7006, kind: "dining", maps: "Shibuya Station Tokyo" },
-    yokosukaChuo: { name: "Yokosuka-Chuo Station", lat: 35.2786, lng: 139.6702, kind: "transit", maps: "Yokosuka-Chuo Station" },
-    navy: { name: "Navy Lodge Yokosuka", lat: 35.2869, lng: 139.6717, kind: "hotel", maps: HOTELS.navy.maps },
-    gorkha: { name: "Gorkha Palace Yokosuka", lat: 35.2816, lng: 139.6700, kind: "dining", maps: "Gorkha Palace Yokosuka 1-21 Otakicho" },
-    dobuita: { name: "Dobuita Street & Verny Park", lat: 35.2818, lng: 139.6648, kind: "explore", maps: "Dobuita Street Yokosuka" },
-    teamlab: { name: "teamLab Planets TOKYO", lat: 35.6491, lng: 139.7898, kind: "booked", maps: "teamLab Planets TOKYO 6-1-16 Toyosu" },
-    karaoke: { name: "Karaoke Pasela Roppongi", lat: 35.6627, lng: 139.7336, kind: "booked", maps: "Karaoke Pasela Roppongi 5-16-3 Roppongi" },
-    fukagawa: { name: "Fukagawa Edo Museum", lat: 35.6808, lng: 139.8007, kind: "explore", maps: "Fukagawa Edo Museum 1-3-28 Shirakawa Koto-ku" },
-    gonpachi: { name: "Gonpachi Nishi-Azabu", lat: 35.6595, lng: 139.7234, kind: "dining", maps: "Gonpachi Nishi-Azabu 1-13-11 Nishiazabu" },
-    samurai: { name: "Asakusa Samurai Ninja Museum", lat: 35.7131, lng: 139.7924, kind: "booked", maps: "Asakusa Samurai Ninja Museum 1-8-13 Nishi-Asakusa" },
-    sensoji: { name: "Senso-ji / Nakamise", lat: 35.7148, lng: 139.7967, kind: "explore", maps: "Senso-ji Temple Asakusa" },
-    sumo: { name: "Asakusa Sumo Club", lat: 35.7155, lng: 139.7946, kind: "booked", maps: "Asakusa Sumo Club 2-10-12 Asakusa" },
-    disney: { name: "Tokyo Disneyland", lat: 35.6329, lng: 139.8804, kind: "booked", maps: "Tokyo Disneyland 1-1 Maihama Urayasu" },
-    capyba: { name: "cafe capyba ASAKUSA", lat: 35.7097, lng: 139.8024, kind: "booked", maps: "cafe capyba 1-31-3 Higashi-Komagata Sumida" },
-    pokemonDx: { name: "Pokémon Center Tokyo DX", lat: 35.6810, lng: 139.7734, kind: "explore", maps: "Pokemon Center Tokyo DX Nihombashi Takashimaya" },
-    hpcafe: { name: "Harry Potter Cafe Tokyo", lat: 35.6725, lng: 139.7365, kind: "booked", maps: "Harry Potter Cafe Tokyo Akasaka Biz Tower" }
+    nrt: { name: "Narita Airport (NRT)", lat: 35.763557, lng: 140.385684, kind: "transit", maps: "Narita International Airport" },
+    nikko: { name: "Hotel Nikko Narita", lat: 35.784219, lng: 140.379526, kind: "hotel", maps: HOTELS.nikko.maps },
+    sanno: { name: "The New Sanno", lat: 35.647188, lng: 139.724867, kind: "hotel", maps: HOTELS.sanno.maps },
+    takeshita: { name: "Takeshita Street / Harajuku", lat: 35.671605, lng: 139.703017, kind: "explore", maps: "Takeshita Street Harajuku Tokyo" },
+    mipig: { name: "mipig cafe harajuku", lat: 35.671000, lng: 139.704314, kind: "booked", maps: "mipig cafe harajuku 1-15-4 Jingumae Shibuya" },
+    meiji: { name: "Meiji Jingu", lat: 35.675797, lng: 139.699653, kind: "explore", maps: "Meiji Jingu Shrine Tokyo" },
+    pokemonShibuya: { name: "Pokémon Center Shibuya", lat: 35.661965, lng: 139.698418, kind: "explore", maps: "Pokemon Center Shibuya PARCO 15-1 Udagawa-cho" },
+    crossing: { name: "Shibuya Crossing", lat: 35.659522, lng: 139.700497, kind: "explore", maps: "Shibuya Crossing Tokyo" },
+    shibuyaDinner: { name: "Shibuya walk-in dinner", lat: 35.660121, lng: 139.699490, kind: "dining", maps: "Shibuya Station Tokyo" },
+    yokosukaChuo: { name: "Yokosuka-Chuo Station", lat: 35.278524, lng: 139.670386, kind: "transit", maps: "Yokosuka-Chuo Station" },
+    navy: { name: "Navy Lodge Yokosuka", lat: 35.300160, lng: 139.671262, kind: "hotel", maps: HOTELS.navy.maps },
+    gorkha: { name: "Gorkha Palace Yokosuka", lat: 35.283127, lng: 139.668785, kind: "dining", maps: "Gorkha Palace Yokosuka 1-21 Otakicho" },
+    dobuita: { name: "Dobuita Street & Verny Park", lat: 35.281885, lng: 139.665744, kind: "explore", maps: "Dobuita Street Yokosuka" },
+    teamlab: { name: "teamLab Planets TOKYO", lat: 35.649380, lng: 139.789728, kind: "booked", maps: "teamLab Planets TOKYO 6-1-16 Toyosu" },
+    karaoke: { name: "Karaoke Pasela Roppongi", lat: 35.661827, lng: 139.735347, kind: "booked", maps: "Karaoke Pasela Roppongi 5-16-3 Roppongi" },
+    fukagawa: { name: "Fukagawa Edo Museum", lat: 35.681052, lng: 139.800548, kind: "explore", maps: "Fukagawa Edo Museum 1-3-28 Shirakawa Koto-ku" },
+    gonpachi: { name: "Gonpachi Nishi-Azabu", lat: 35.660198, lng: 139.723574, kind: "dining", maps: "Gonpachi Nishi-Azabu 1-13-11 Nishiazabu" },
+    samurai: { name: "Asakusa Samurai Ninja Museum", lat: 35.711573, lng: 139.791783, kind: "booked", maps: "Asakusa Samurai Ninja Museum 1-8-13 Nishi-Asakusa" },
+    sensoji: { name: "Senso-ji / Nakamise", lat: 35.714711, lng: 139.796653, kind: "explore", maps: "Senso-ji Temple Asakusa" },
+    sumo: { name: "Asakusa Sumo Club", lat: 35.714241, lng: 139.793239, kind: "booked", maps: "Asakusa Sumo Club 2-10-12 Asakusa" },
+    disney: { name: "Tokyo Disneyland", lat: 35.635292, lng: 139.879639, kind: "booked", maps: "Tokyo Disneyland 1-1 Maihama Urayasu" },
+    capyba: { name: "cafe capyba ASAKUSA", lat: 35.717633, lng: 139.791975, kind: "booked", maps: "cafe capyba ASAKUSA 1-1-4 Senzoku Taito Tokyo" },
+    pokemonDx: { name: "Pokémon Center Tokyo DX", lat: 35.680535, lng: 139.774413, kind: "explore", maps: "Pokemon Center Tokyo DX Nihombashi Takashimaya" },
+    hpcafe: { name: "Harry Potter Cafe Tokyo", lat: 35.672775, lng: 139.736026, kind: "booked", maps: "Harry Potter Cafe Tokyo Akasaka Biz Tower" }
   };
 
   const ROUTES = {
@@ -1466,12 +1468,16 @@
 
   function destroyRouteMap() {
     if (routeMap) {
+      const el = routeMap.getContainer && routeMap.getContainer();
+      if (el && el._tripMap === routeMap) el._tripMap = null;
       routeMap.remove();
       routeMap = null;
     }
   }
 
   function spreadLatLng(lat, lng, placed) {
+    // Display-only offsets for the offline SVG sketch. Never write these
+    // values back onto PLACES or Leaflet markers.
     let nextLat = lat;
     let nextLng = lng;
     let tries = 0;
@@ -1486,31 +1492,82 @@
     return [nextLat, nextLng];
   }
 
-  function routeStops(dayId) {
-    if (dayId === "all") {
-      return MAP_DAYS.flatMap((d) => (ROUTES[d.id] ? ROUTES[d.id].stops.map((s) => ({ ...s, dayId: d.id })) : []));
-    }
-    return (ROUTES[dayId] && ROUTES[dayId].stops) || [];
+  function placeLatLng(placeId) {
+    const place = PLACES[placeId];
+    return [place.lat, place.lng];
   }
 
-  function mapsPopupHtml(stop, num) {
-    const place = PLACES[stop.place];
+  function numberedStops(dayId) {
+    if (dayId === "all") {
+      const entries = [];
+      let n = 0;
+      MAP_DAYS.forEach((d) => {
+        const route = ROUTES[d.id];
+        if (!route) return;
+        route.stops.forEach((stop) => {
+          n += 1;
+          entries.push({
+            stop,
+            num: n,
+            dayId: d.id,
+            dayLabel: `${d.month} ${d.short}`
+          });
+        });
+      });
+      return entries;
+    }
+    return ((ROUTES[dayId] && ROUTES[dayId].stops) || []).map((stop, i) => ({
+      stop,
+      num: i + 1,
+      dayId,
+      dayLabel: ""
+    }));
+  }
+
+  function groupStopsByPlace(entries) {
+    const groups = [];
+    const index = new Map();
+    entries.forEach((entry) => {
+      const key = entry.stop.place;
+      if (!index.has(key)) {
+        const group = { place: key, items: [] };
+        index.set(key, group);
+        groups.push(group);
+      }
+      index.get(key).items.push(entry);
+    });
+    return groups;
+  }
+
+  function badgeLabel(items) {
+    if (items.length > 3) return String(items.length);
+    return items.map((item) => item.num).join("·");
+  }
+
+  function mapsPopupHtml(place, items) {
+    const rows = items.map((item) => {
+      const dayBit = item.dayLabel ? `${escapeHtml(item.dayLabel)} · ` : "";
+      return `<p class="kicker">${dayBit}${escapeHtml(item.stop.time || "")} · Stop ${item.num}</p>
+      <p>${escapeHtml(item.stop.note || "")}</p>`;
+    }).join("");
     return `<div>
-      <p class="kicker">${escapeHtml(stop.time || "")} · Stop ${num}</p>
       <h3>${escapeHtml(place.name)}</h3>
-      <p>${escapeHtml(stop.note || "")}</p>
+      ${rows}
       <a class="btn maps" href="${mapsUrl(place.maps)}" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
     </div>`;
   }
 
-  function numberedIcon(num, kind) {
+  function numberedIcon(label, kind) {
+    const text = String(label);
     const color = KIND_COLOR[kind] || KIND_COLOR.explore;
+    const multi = text.indexOf("·") !== -1;
+    const width = Math.max(28, 12 + text.length * 8);
     return L.divIcon({
-      className: "",
-      html: `<div class="map-pin" style="background:${color}">${num}</div>`,
-      iconSize: [28, 28],
-      iconAnchor: [14, 14],
-      popupAnchor: [0, -12]
+      className: "map-pin-icon",
+      html: `<div class="map-pin${multi ? " is-multi" : ""}" style="background:${color}">${escapeHtml(text)}</div>`,
+      iconSize: [width, 28],
+      iconAnchor: [width / 2, 14],
+      popupAnchor: [0, -14]
     });
   }
 
@@ -1593,58 +1650,40 @@
     layer.addTo(routeMap);
 
     const bounds = [];
+    const entries = numberedStops(dayId);
+    const groups = groupStopsByPlace(entries);
+    const markers = [];
+    groups.forEach((group, i) => {
+      const place = PLACES[group.place];
+      const ll = placeLatLng(group.place);
+      bounds.push(ll);
+      const marker = L.marker(ll, {
+        icon: numberedIcon(badgeLabel(group.items), place.kind),
+        zIndexOffset: i * 10
+      }).addTo(routeMap);
+      marker._tripPlace = group.place;
+      marker.bindPopup(mapsPopupHtml(place, group.items), { autoPan: false, closeButton: true });
+      markers.push(marker);
+    });
+
     const dayIds = dayId === "all" ? MAP_DAYS.map((d) => d.id) : [dayId];
-    const drawn = [];
     dayIds.forEach((id, dayIndex) => {
       const route = ROUTES[id];
-      if (!route) return;
-      const markers = [];
-      route.stops.forEach((stop, i) => {
-        const place = PLACES[stop.place];
-        const ll = [place.lat, place.lng];
-        bounds.push(ll);
-        const marker = L.marker(ll, {
-          icon: numberedIcon(i + 1, place.kind),
-          zIndexOffset: i * 10
-        }).addTo(routeMap);
-        marker.bindPopup(mapsPopupHtml(stop, i + 1), { autoPan: false, closeButton: true });
-        markers.push(marker);
-      });
-      const line = L.polyline(markers.map((m) => m.getLatLng()), {
+      if (!route || route.stops.length < 2) return;
+      const latlngs = route.stops.map((stop) => placeLatLng(stop.place));
+      L.polyline(latlngs, {
         color: dayId === "all" ? ["#b22a1e", "#1b365d", "#1f6b45", "#b08948", "#8c1f16", "#3d5a80", "#6b4c2a", "#2f6f6a"][dayIndex % 8] : "#b22a1e",
         weight: 3,
         opacity: 0.85
-      });
-      if (markers.length > 1) line.addTo(routeMap);
-      drawn.push({ markers, line });
+      }).addTo(routeMap);
     });
+
     if (bounds.length) routeMap.fitBounds(bounds, { padding: [36, 36], maxZoom: 15 });
-    const settle = () => {
-      if (!routeMap) return;
-      routeMap.invalidateSize();
-      const placedPx = [];
-      const size = routeMap.getSize();
-      const clamp = (pt) => L.point(
-        Math.max(18, Math.min(size.x - 18, pt.x)),
-        Math.max(18, Math.min(size.y - 18, pt.y))
-      );
-      drawn.forEach(({ markers, line }) => {
-        markers.forEach((marker) => {
-          let pt = clamp(routeMap.latLngToContainerPoint(marker.getLatLng()));
-          let tries = 0;
-          while (placedPx.some((p) => Math.hypot(p.x - pt.x, p.y - pt.y) < 30) && tries < 24) {
-            const angle = tries * 0.85;
-            const radius = 20 + tries * 3;
-            pt = clamp(L.point(pt.x + Math.cos(angle) * radius, pt.y + Math.sin(angle) * radius));
-            tries += 1;
-          }
-          placedPx.push(pt);
-          marker.setLatLng(routeMap.containerPointToLatLng(pt));
-        });
-        if (markers.length > 1) line.setLatLngs(markers.map((m) => m.getLatLng()));
-      });
-    };
-    setTimeout(settle, 90);
+    el._tripMap = routeMap;
+    routeMap._tripMarkers = markers;
+    setTimeout(() => {
+      if (routeMap) routeMap.invalidateSize();
+    }, 90);
     return true;
   }
 
