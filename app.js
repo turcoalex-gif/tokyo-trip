@@ -182,9 +182,10 @@
           area: "Harajuku",
           address: "Takeshita Street, Jingumae, Shibuya-ku, Tokyo",
           maps: "Takeshita Street Harajuku Tokyo",
-          pills: ["Walk-in lunch", "NO PORK"],
-          notes: "Casual lunch near Harajuku or Takeshita Street before mipig. Show the No Pork card.",
-          transit: "Walk around Harajuku and Takeshita Street."
+          pills: ["Walk-in lunch"],
+          notes: "Casual lunch near Harajuku or Takeshita Street before mipig.",
+          transit: "Walk around Harajuku and Takeshita Street.",
+          branch: { flavor: "backup", group: "dec30-harajuku-lunch" }
         },
         {
           time: "1:00–1:55 PM JST",
@@ -212,7 +213,8 @@
           web: "https://www.meijijingu.or.jp/en/",
           pills: ["Right after mipig", "Open until ~4:00 PM in late December"],
           notes: "Visit Meiji Jingu right after mipig for the forest walk, then browse Harajuku and Takeshita Street. Late-December closing is around 4:00 PM.",
-          transit: "Walk from mipig / Harajuku to Meiji Jingu, then back toward Takeshita Street."
+          transit: "Walk from mipig / Harajuku to Meiji Jingu, then back toward Takeshita Street.",
+          branch: { flavor: "explore", area: "Harajuku" }
         },
         {
           time: "3:30–4:00 PM JST",
@@ -238,7 +240,8 @@
           tel: "03-5422-3522",
           pills: ["Walk-in", "Open 10:00–21:00", "Shibuya Crossing"],
           notes: "Browse Pokémon Center Shibuya on Shibuya PARCO 6F, then see Shibuya Crossing.",
-          transit: "About a 5 min walk from Shibuya Station to Shibuya PARCO."
+          transit: "About a 5 min walk from Shibuya Station to Shibuya PARCO.",
+          branch: { flavor: "explore", area: "Shibuya" }
         },
         {
           time: "5:15–6:45 PM JST",
@@ -248,10 +251,11 @@
           area: "Shibuya",
           address: "Shibuya Station area, Shibuya-ku, Tokyo",
           maps: "Shibuya Station Tokyo",
-          pills: ["Walk-in", "NO PORK"],
-          notes: "Casual walk-in dinner in Shibuya, for example Kura Sushi Shibuya or Syabu-Yo Shibuya Ekimae. Show the No Pork card — especially at shabu-shabu.",
+          pills: ["Walk-in"],
+          notes: "Casual walk-in dinner in Shibuya, for example Kura Sushi Shibuya or Syabu-Yo Shibuya Ekimae.",
           transit: "Walk around Shibuya Station.",
-          pay: "Pay at venue."
+          pay: "Pay at venue.",
+          branch: { flavor: "backup", group: "dec30-shibuya-dinner" }
         },
         {
           time: "6:45–7:30 PM JST",
@@ -309,6 +313,24 @@
           pay: "No cash accepted · $125.00 USD leisure rate.",
           taxi: "navy",
           pii: "navy"
+        },
+        {
+          time: "6:00–8:00 PM JST",
+          sort: 18 * 60,
+          title: "Dinner · Gorkha Palace Yokosuka",
+          venue: "Gorkha Palace Yokosuka",
+          area: "Otakicho · by Womble Gate",
+          address: "1F Juness Yokosuka, 1-21 Otakicho, Yokosuka, Kanagawa 238-0008",
+          addressJp: "〒238-0008\n神奈川県横須賀市大滝町1-21\nジュネス横須賀 1F",
+          maps: "Gorkha Palace Yokosuka 1-21 Otakicho",
+          web: "https://gorkhapalaceyokosuka.owst.jp/en/",
+          tel: "046-874-8528",
+          pills: ["Nepalese & Indian", "1 min from Womble Gate", "Cards + Suica/PASMO"],
+          notes: "Nepalese and Indian dinner literally a 1-minute walk outside Yokosuka Naval Base Womble Gate. English menu and child-friendly.",
+          transit: "Walk out Womble Gate about 1 minute to Juness Yokosuka 1F. Keep military ID handy to re-enter the base.",
+          pay: "Cards + Suica/PASMO accepted.",
+          tip: "Open 11:00 AM–10:00 PM. Open Dec 31; closed Jan 1.",
+          branch: { flavor: "backup", group: "dec31-yokosuka-dinner" }
         },
         {
           time: "Evening",
@@ -374,7 +396,7 @@
           maps: "Karaoke Pasela Roppongi 5-16-3 Roppongi",
           web: "https://www.pasela.co.jp/shop/roppongi/",
           pills: ["4 guests", "1-hr Standard room", "Pay at venue"],
-          notes: "Private karaoke room. Food and drinks available; remind staff NO PORK.",
+          notes: "Private karaoke room. Food and drinks available.",
           transit: "1 stop on Hibiya Line (Hiroo → Roppongi) or 5 min taxi.",
           pay: "Pay at venue.",
           pii: "karaoke"
@@ -402,7 +424,8 @@
           pills: ["Walk-in", "New Year Special Opening", "Kids love this"],
           notes: "Life-size indoor Edo-period neighborhood. Easy win for ages 8 and 9.",
           transit: "Hibiya Line (Hiroo → Ningyocho) → Hanzomon Line → Kiyosumi-shirakawa (Exit A3, 3 min walk).",
-          pay: "Pay at venue."
+          pay: "Pay at venue.",
+          branch: { flavor: "backup", group: "jan2-fukagawa" }
         },
         {
           time: "5:30 PM JST",
@@ -414,8 +437,8 @@
           maps: "Gonpachi Nishi-Azabu 1-13-11 Nishiazabu",
           web: "https://gonpachi.jp/nishi-azabu/",
           tel: "+81 050-5443-1691",
-          pills: ["4 guests", "Seat-only", "Cashless", "NO PORK"],
-          notes: "Show the No Pork card. Ask staff to confirm broth, tare, and toppings.",
+          pills: ["4 guests", "Seat-only", "Cashless"],
+          notes: "Classic izakaya-style dinner near the hotel. Seat-only reservation.",
           transit: "~10–12 min walk or 5 min taxi from The New Sanno.",
           pay: "Cashless · pay at venue.",
           pii: "gonpachi"
@@ -455,7 +478,8 @@
           pills: ["4 guests", "Basic Ticket · English", "¥12,540 paid"],
           notes: "Hands-on samurai and ninja experience. Good for kids.",
           pay: "Already paid.",
-          pii: "samurai"
+          pii: "samurai",
+          branch: { flavor: "backup", group: "jan3-asakusa-lunch" }
         },
         {
           time: "Afternoon",
@@ -467,8 +491,9 @@
           maps: "Senso-ji Temple Asakusa",
           web: "https://www.senso-ji.jp/",
           pills: ["Walk", "Next door to both bookings"],
-          notes: "Explore Senso-ji and Nakamise-dori between or after the reserved activities. Watch for pork in snacks.",
-          transit: "~5 min walk from the Samurai Ninja Museum and Sumo Club."
+          notes: "Explore Senso-ji and Nakamise-dori between or after the reserved activities. Street snacks are part of the fun.",
+          transit: "~5 min walk from the Samurai Ninja Museum and Sumo Club.",
+          branch: { flavor: "explore", area: "Asakusa" }
         },
         {
           time: "3:00 PM JST",
@@ -508,7 +533,7 @@
           notes: "2 Adults ¥9,900 each + 2 Children ¥5,600 each = ¥31,000. Show tickets in the Tokyo Disney Resort App (or the electronic ticket code in email). Dinner Priority Seating is managed in the app.",
           transit: "Hibiya Line (Hiroo → Hatchobori) → JR Keiyo Line (Hatchobori → Maihama Station), ~35–40 min total.",
           pay: "Already paid.",
-          tip: "Charge phones. Park food: confirm no pork broth or bacon toppings.",
+          tip: "Charge phones. Park food lines move faster if you pick a nearby counter.",
           pii: "disney"
         }
       ]
@@ -562,7 +587,8 @@
           web: "https://www.pokemon.co.jp/shop/en/pokecen/tokyodx/",
           pills: ["Walk-in"],
           notes: "Souvenir stop. Set a leave-by time so Harry Potter Cafe stays on schedule.",
-          transit: "Toei Asakusa Line from Honjo-Azumabashi or Asakusa → Nihombashi Station (~15 min)."
+          transit: "Toei Asakusa Line from Honjo-Azumabashi or Asakusa → Nihombashi Station (~15 min).",
+          branch: { flavor: "backup", group: "jan5-nihonbashi" }
         },
         {
           time: "2:00 PM JST",
@@ -573,8 +599,8 @@
           address: "Akasaka Biz Tower 1F, 5-3-1 Akasaka, Minato-ku, Tokyo",
           maps: "Harry Potter Cafe Tokyo Akasaka Biz Tower",
           web: "https://hpcafe.jp/",
-          pills: ["4 guests", "Meal auto-charged", "NO PORK"],
-          notes: "Meal auto-charged via TableCheck Pay. Show the No Pork card.",
+          pills: ["4 guests", "Meal auto-charged"],
+          notes: "Meal auto-charged via TableCheck Pay.",
           transit: "Ginza Line (Nihombashi → Tameike-Sanno) or Chiyoda Line → Akasaka Station (~15 min).",
           cancel: "Free until day before; ¥500 per person same-day.",
           pay: "Auto-charged.",
@@ -598,6 +624,301 @@
     }
   ];
 
+  const KIND_COLOR = {
+    hotel: "#1b365d",
+    booked: "#b22a1e",
+    dining: "#b08948",
+    explore: "#1f6b45",
+    transit: "#5b5348"
+  };
+
+  const PLACES = {
+    nrt: { name: "Narita Airport (NRT)", lat: 35.7720, lng: 140.3929, kind: "transit", maps: "Narita International Airport" },
+    nikko: { name: "Hotel Nikko Narita", lat: 35.7885, lng: 140.3863, kind: "hotel", maps: HOTELS.nikko.maps },
+    sanno: { name: "The New Sanno", lat: 35.6508, lng: 139.7236, kind: "hotel", maps: HOTELS.sanno.maps },
+    takeshita: { name: "Takeshita Street / Harajuku", lat: 35.6715, lng: 139.7031, kind: "explore", maps: "Takeshita Street Harajuku Tokyo" },
+    mipig: { name: "mipig cafe harajuku", lat: 35.6698, lng: 139.7063, kind: "booked", maps: "mipig cafe harajuku 1-15-4 Jingumae Shibuya" },
+    meiji: { name: "Meiji Jingu", lat: 35.6764, lng: 139.6993, kind: "explore", maps: "Meiji Jingu Shrine Tokyo" },
+    pokemonShibuya: { name: "Pokémon Center Shibuya", lat: 35.6620, lng: 139.6987, kind: "explore", maps: "Pokemon Center Shibuya PARCO 15-1 Udagawa-cho" },
+    crossing: { name: "Shibuya Crossing", lat: 35.6595, lng: 139.7004, kind: "explore", maps: "Shibuya Crossing Tokyo" },
+    shibuyaDinner: { name: "Shibuya walk-in dinner", lat: 35.6591, lng: 139.7006, kind: "dining", maps: "Shibuya Station Tokyo" },
+    yokosukaChuo: { name: "Yokosuka-Chuo Station", lat: 35.2786, lng: 139.6702, kind: "transit", maps: "Yokosuka-Chuo Station" },
+    navy: { name: "Navy Lodge Yokosuka", lat: 35.2869, lng: 139.6717, kind: "hotel", maps: HOTELS.navy.maps },
+    gorkha: { name: "Gorkha Palace Yokosuka", lat: 35.2816, lng: 139.6700, kind: "dining", maps: "Gorkha Palace Yokosuka 1-21 Otakicho" },
+    dobuita: { name: "Dobuita Street & Verny Park", lat: 35.2818, lng: 139.6648, kind: "explore", maps: "Dobuita Street Yokosuka" },
+    teamlab: { name: "teamLab Planets TOKYO", lat: 35.6491, lng: 139.7898, kind: "booked", maps: "teamLab Planets TOKYO 6-1-16 Toyosu" },
+    karaoke: { name: "Karaoke Pasela Roppongi", lat: 35.6627, lng: 139.7336, kind: "booked", maps: "Karaoke Pasela Roppongi 5-16-3 Roppongi" },
+    fukagawa: { name: "Fukagawa Edo Museum", lat: 35.6808, lng: 139.8007, kind: "explore", maps: "Fukagawa Edo Museum 1-3-28 Shirakawa Koto-ku" },
+    gonpachi: { name: "Gonpachi Nishi-Azabu", lat: 35.6595, lng: 139.7234, kind: "dining", maps: "Gonpachi Nishi-Azabu 1-13-11 Nishiazabu" },
+    samurai: { name: "Asakusa Samurai Ninja Museum", lat: 35.7131, lng: 139.7924, kind: "booked", maps: "Asakusa Samurai Ninja Museum 1-8-13 Nishi-Asakusa" },
+    sensoji: { name: "Senso-ji / Nakamise", lat: 35.7148, lng: 139.7967, kind: "explore", maps: "Senso-ji Temple Asakusa" },
+    sumo: { name: "Asakusa Sumo Club", lat: 35.7155, lng: 139.7946, kind: "booked", maps: "Asakusa Sumo Club 2-10-12 Asakusa" },
+    disney: { name: "Tokyo Disneyland", lat: 35.6329, lng: 139.8804, kind: "booked", maps: "Tokyo Disneyland 1-1 Maihama Urayasu" },
+    capyba: { name: "cafe capyba ASAKUSA", lat: 35.7097, lng: 139.8024, kind: "booked", maps: "cafe capyba 1-31-3 Higashi-Komagata Sumida" },
+    pokemonDx: { name: "Pokémon Center Tokyo DX", lat: 35.6810, lng: 139.7734, kind: "explore", maps: "Pokemon Center Tokyo DX Nihombashi Takashimaya" },
+    hpcafe: { name: "Harry Potter Cafe Tokyo", lat: 35.6725, lng: 139.7365, kind: "booked", maps: "Harry Potter Cafe Tokyo Akasaka Biz Tower" }
+  };
+
+  const ROUTES = {
+    "2026-12-29": {
+      label: "Dec 29",
+      stops: [
+        { place: "nrt", time: "3:45 PM JST", note: "Land, customs, Suica / PASMO" },
+        { place: "nikko", time: "Evening", note: "Hotel shuttle, check in, rest" }
+      ],
+      legs: [{ hop: "1 → 2", text: "Free Nikko shuttle ~10m" }]
+    },
+    "2026-12-30": {
+      label: "Dec 30",
+      stops: [
+        { place: "nikko", time: "8:30 AM JST", note: "Check out and pay at hotel" },
+        { place: "nrt", time: "9:00 AM JST", note: "Free shuttle to Terminal 1/2" },
+        { place: "sanno", time: "10:45 AM JST", note: "Drop bags at The New Sanno" },
+        { place: "takeshita", time: "11:45 AM JST", note: "Walk-in lunch" },
+        { place: "mipig", time: "1:00 PM JST", note: "Booked micro pig café" },
+        { place: "meiji", time: "2:00 PM JST", note: "Forest walk, then Takeshita" },
+        { place: "pokemonShibuya", time: "4:00 PM JST", note: "PARCO 6F walk-in" },
+        { place: "crossing", time: "4:40 PM JST", note: "Shibuya Crossing" },
+        { place: "shibuyaDinner", time: "5:15 PM JST", note: "Walk-in dinner" },
+        { place: "sanno", time: "6:45 PM JST", note: "Evening room check-in" }
+      ],
+      legs: [
+        { hop: "1 → 2", text: "Hotel shuttle ~10m" },
+        { hop: "2 → 3", text: "N'EX + Taxi ~90m" },
+        { hop: "3 → 4", text: "Hibiya + JR ~35m" },
+        { hop: "4 → 5", text: "Walk ~8m" },
+        { hop: "5 → 6", text: "Walk ~12m" },
+        { hop: "6 → 7", text: "Walk or JR ~25m" },
+        { hop: "7 → 8", text: "Walk ~5m" },
+        { hop: "8 → 9", text: "Walk ~5m" },
+        { hop: "9 → 10", text: "JR + Hibiya ~30m" }
+      ]
+    },
+    "2026-12-31": {
+      label: "Dec 31",
+      stops: [
+        { place: "sanno", time: "Morning", note: "Check out with overnight bag" },
+        { place: "yokosukaChuo", time: "Midday", note: "Keikyu Limited Express" },
+        { place: "navy", time: "4:00 PM JST", note: "Navy Lodge check-in" },
+        { place: "gorkha", time: "6:00 PM JST", note: "Dinner by Womble Gate" },
+        { place: "dobuita", time: "Evening", note: "NYE walk and temple bells" },
+        { place: "navy", time: "Night", note: "Back on base" }
+      ],
+      legs: [
+        { hop: "1 → 2", text: "Taxi + Keikyu ~70m" },
+        { hop: "2 → 3", text: "Walk or taxi ~15m" },
+        { hop: "3 → 4", text: "Walk out Womble Gate ~8m" },
+        { hop: "4 → 5", text: "Walk ~6m" },
+        { hop: "5 → 6", text: "Walk back to base ~10m" }
+      ]
+    },
+    "2027-01-01": {
+      label: "Jan 1",
+      stops: [
+        { place: "navy", time: "By 11:00 AM JST", note: "Check out Navy Lodge" },
+        { place: "sanno", time: "Midday", note: "Drop bags in Hiroo" },
+        { place: "teamlab", time: "2:00 PM JST", note: "Booked · water exhibits" },
+        { place: "karaoke", time: "7:00 PM JST", note: "Private karaoke room" },
+        { place: "sanno", time: "Evening", note: "Back to The New Sanno" }
+      ],
+      legs: [
+        { hop: "1 → 2", text: "Keikyu + JR/Hibiya ~80m" },
+        { hop: "2 → 3", text: "Hibiya + Yurakucho ~40m" },
+        { hop: "3 → 4", text: "Train or taxi ~35m" },
+        { hop: "4 → 5", text: "Hibiya 1 stop or taxi ~10m" }
+      ]
+    },
+    "2027-01-02": {
+      label: "Jan 2",
+      stops: [
+        { place: "sanno", time: "Morning", note: "Leave from Hiroo" },
+        { place: "fukagawa", time: "9:30 AM JST", note: "Walk-in Edo museum" },
+        { place: "gonpachi", time: "5:30 PM JST", note: "Seat-only dinner" },
+        { place: "sanno", time: "Evening", note: "Walk or taxi home" }
+      ],
+      legs: [
+        { hop: "1 → 2", text: "Hibiya + Hanzomon ~40m" },
+        { hop: "2 → 3", text: "Train or taxi ~40m" },
+        { hop: "3 → 4", text: "Walk ~12m or taxi ~5m" }
+      ]
+    },
+    "2027-01-03": {
+      label: "Jan 3",
+      stops: [
+        { place: "sanno", time: "Morning", note: "Hiroo to Asakusa" },
+        { place: "samurai", time: "12:00 PM JST", note: "Booked samurai / ninja" },
+        { place: "sensoji", time: "Afternoon", note: "Temple and Nakamise" },
+        { place: "sumo", time: "3:00 PM JST", note: "Booked sumo club" },
+        { place: "sanno", time: "Evening", note: "Back to Hiroo" }
+      ],
+      legs: [
+        { hop: "1 → 2", text: "Hibiya + Ginza ~35m" },
+        { hop: "2 → 3", text: "Walk ~5m" },
+        { hop: "3 → 4", text: "Walk ~5m" },
+        { hop: "4 → 5", text: "Ginza + Hibiya ~35m" }
+      ]
+    },
+    "2027-01-04": {
+      label: "Jan 4",
+      stops: [
+        { place: "sanno", time: "Morning", note: "Leave from Hiroo" },
+        { place: "disney", time: "All day", note: "Tokyo Disneyland, not DisneySea" },
+        { place: "sanno", time: "Evening", note: "Back to Hiroo" }
+      ],
+      legs: [
+        { hop: "1 → 2", text: "Hibiya + JR Keiyo ~40m" },
+        { hop: "2 → 3", text: "JR Keiyo + Hibiya ~40m" }
+      ]
+    },
+    "2027-01-05": {
+      label: "Jan 5",
+      stops: [
+        { place: "sanno", time: "Morning", note: "Check out, leave bags" },
+        { place: "capyba", time: "11:00 AM JST", note: "Capybara café" },
+        { place: "pokemonDx", time: "Midday", note: "Nihombashi souvenir stop" },
+        { place: "hpcafe", time: "2:00 PM JST", note: "Booked café" },
+        { place: "sanno", time: "Late afternoon", note: "Pick up bags" },
+        { place: "nrt", time: "~5:00 PM JST", note: "ANA check-in, fly home" }
+      ],
+      legs: [
+        { hop: "1 → 2", text: "Hibiya + Ginza ~40m" },
+        { hop: "2 → 3", text: "Toei Asakusa ~15m" },
+        { hop: "3 → 4", text: "Ginza or Chiyoda ~15m" },
+        { hop: "4 → 5", text: "Taxi ~10m" },
+        { hop: "5 → 6", text: "N'EX or limousine ~70m" }
+      ]
+    }
+  };
+
+  const MAP_DAYS = [
+    { id: "2026-12-29", short: "29", month: "Dec" },
+    { id: "2026-12-30", short: "30", month: "Dec" },
+    { id: "2026-12-31", short: "31", month: "Dec" },
+    { id: "2027-01-01", short: "1", month: "Jan" },
+    { id: "2027-01-02", short: "2", month: "Jan" },
+    { id: "2027-01-03", short: "3", month: "Jan" },
+    { id: "2027-01-04", short: "4", month: "Jan" },
+    { id: "2027-01-05", short: "5", month: "Jan" }
+  ];
+
+  const EXPLORE_SPOTS = [
+    { area: "Harajuku", tags: ["Fashion"], name: "Cat Street", why: "Car-free fashion lane from Harajuku toward Shibuya, with boutiques, vintage, and sneakers.", walk: "Starts a few minutes south of Harajuku Station", maps: "Cat Street Harajuku Tokyo" },
+    { area: "Harajuku", tags: ["Fashion"], name: "Laforet Harajuku", why: "Multi-floor iconic Tokyo fashion mall right by the station.", walk: "1 min from Harajuku Station", maps: "Laforet Harajuku" },
+    { area: "Harajuku", tags: ["Fashion"], name: "Takeshita Street boutiques", why: "6%DOKIDOKI, Paris Kids, and kawaii accessories packed onto one short street.", walk: "2 min from Harajuku Station", maps: "Takeshita Street Harajuku Tokyo" },
+    { area: "Harajuku", tags: ["Fashion"], name: "Tokyu Plaza Harajuku Harakado", why: "Design and fashion floors plus a rooftop terrace over Jingumae.", walk: "3 min from Harajuku Station", maps: "Tokyu Plaza Harajuku Harakado" },
+    { area: "Harajuku", tags: ["Pokémon"], name: "Kiddy Land Harajuku", why: "Four floors of Pokémon, Sanrio, Kirby, and Chiikawa — a huge hit for both kids.", walk: "2 min from Harajuku Station", maps: "Kiddy Land Harajuku" },
+    { area: "Harajuku", tags: ["Tech"], name: "Galaxy Harajuku", why: "Free interactive Samsung tech, gaming, and photo floors.", walk: "2 min from Harajuku Station", maps: "Galaxy Harajuku" },
+    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "Marion Crepes / Santa Monica Crepes", why: "Classic Takeshita crepe windows — fruit, cream, chocolate, or savory fillings.", walk: "On Takeshita Street", maps: "Marion Crepes Takeshita Street Harajuku" },
+    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "Totti Candy Factory", why: "Giant rainbow cotton candy that photographs as well as it eats.", walk: "On Takeshita Street", maps: "Totti Candy Factory Harajuku" },
+    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "I'm donut? Harajuku", why: "Viral brioche donuts near Harajuku Station.", walk: "Near Harajuku Station", maps: "I'm donut Harajuku" },
+    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "Long! Longer!! Longest!!!", why: "Tornado potato and extra-long churros — easy kid snack.", walk: "Takeshita / Harajuku", maps: "Long Longer Longest Harajuku" },
+    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "AFURI Harajuku", why: "Bright yuzu-shio ramen, a reliable sit-down lunch near the station.", walk: "~6 min from Harajuku Station", maps: "AFURI Harajuku" },
+    { area: "Harajuku", tags: ["Viral / Must-Try"], name: "Harajuku Gyukatsu", why: "Crispy beef cutlets — a fun sit-down meal after Takeshita browsing.", walk: "Near Harajuku / Jingumae", maps: "Gyukatsu Motomura Harajuku" },
+    { area: "Shibuya", tags: ["Pokémon"], name: "Pokémon Center Shibuya", why: "PARCO 6F with the animatronic Mewtwo. Pokémon Design Lab custom tees take ~30 min (~¥3,000) — do that first if interested.", walk: "5 min from Shibuya Station", maps: "Pokemon Center Shibuya PARCO 15-1 Udagawa-cho" },
+    { area: "Shibuya", tags: ["Pokémon"], name: "Nintendo TOKYO", why: "Official Nintendo store on the same PARCO 6F as Pokémon Center.", walk: "Shibuya PARCO 6F", maps: "Nintendo TOKYO Shibuya PARCO" },
+    { area: "Shibuya", tags: ["Pokémon"], name: "CAPCOM STORE", why: "Capcom merch on PARCO 6F, easy add-on after Pokémon.", walk: "Shibuya PARCO 6F", maps: "CAPCOM STORE Shibuya PARCO" },
+    { area: "Shibuya", tags: ["Pokémon"], name: "JUMP SHOP", why: "Shonen Jump goods on PARCO 6F — same floor as Pokémon Center.", walk: "Shibuya PARCO 6F", maps: "JUMP SHOP Shibuya PARCO" },
+    { area: "Shibuya", tags: ["Tech"], name: "Bic Camera Shibuya East", why: "Giant Japanese electronics, camera, and gadget megastore.", walk: "3 min from Shibuya Station east exit", maps: "Bic Camera Shibuya East" },
+    { area: "Shibuya", tags: ["Tech"], name: "Shibuya Loft", why: "Six floors of Japanese design gadgets and stationery.", walk: "5 min from Shibuya Station", maps: "Shibuya Loft" },
+    { area: "Shibuya", tags: ["Tech"], name: "Casetify Studio", why: "Japan-exclusive phone cases on PARCO 4F/5F.", walk: "Shibuya PARCO", maps: "CASETiFY Studio Shibuya PARCO" },
+    { area: "Shibuya", tags: ["Tech"], name: "Apple Shibuya", why: "Flagship Apple store a short walk from the crossing.", walk: "4 min from Shibuya Crossing", maps: "Apple Shibuya" },
+    { area: "Shibuya", tags: ["Fashion"], name: "SHIBUYA109", why: "Eight floors of youth fashion, accessories, and cosmetics.", walk: "2 min from Shibuya Crossing", maps: "SHIBUYA109" },
+    { area: "Shibuya", tags: ["Fashion"], name: "Miyashita Park", why: "Rooftop park plus boutiques and food stalls on the north side of Shibuya Station.", walk: "4 min from Shibuya Station", maps: "Miyashita Park Shibuya" },
+    { area: "Shibuya", tags: ["Fashion"], name: "Shibuya Scramble Square", why: "Tall mall with fashion floors and upper-level dining views.", walk: "Directly at Shibuya Station", maps: "Shibuya Scramble Square" },
+    { area: "Shibuya", tags: ["Fashion"], name: "Shibuya Hikarie", why: "Department-store fashion, design, and a busy depachika next to the station.", walk: "2 min from Shibuya Station", maps: "Shibuya Hikarie" },
+    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "MEGA Don Quijote Shibuya", why: "24-hour sensory overload of snacks, gadgets, and souvenirs.", walk: "5 min from Shibuya Station", maps: "MEGA Don Quijote Shibuya" },
+    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "Shibuya Scramble Crossing view", why: "Watch the scramble from MAGNET by Shibuya109 or Starbucks Tsutaya.", walk: "At the crossing", maps: "MAGNET by Shibuya109" },
+    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "Hachiko Statue", why: "The classic meeting-point photo outside Shibuya Station.", walk: "1 min from Shibuya Station Hachiko exit", maps: "Hachiko Statue Shibuya" },
+    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "Uobei Shibuya Dogenzaka", why: "Bullet-train sushi that kids love, fast and casual.", walk: "~6 min from Shibuya Station", maps: "Uobei Shibuya Dogenzaka" },
+    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "Ichiran Shibuya", why: "Classic solo-booth tonkotsu ramen, easy even with a crowd.", walk: "Near Shibuya Station", maps: "Ichiran Shibuya" },
+    { area: "Shibuya", tags: ["Viral / Must-Try"], name: "Maisen Aoyama tonkatsu", why: "Famous Tokyo tonkatsu a short hop from Shibuya / Omotesando.", walk: "Aoyama, ~15 min walk or 1 stop from Shibuya", maps: "Maisen Aoyama tonkatsu" },
+    { area: "Asakusa", tags: ["Pokémon"], name: "Pokémon Center Skytree Town", why: "Tokyo Solamachi 4F, one stop across the Sumida River — an easy bonus Pokémon stop.", walk: "Tobu Skytree Line 1 stop from Asakusa, or ~20 min walk", maps: "Pokemon Center Skytree Town Tokyo Solamachi" },
+    { area: "Asakusa", tags: ["Fashion"], name: "Nakamise-dori & Shin-Nakamise", why: "Tenugui towels, kanzashi hairpins, cute socks, origami, and street snacks on the temple approach.", walk: "At Senso-ji", maps: "Nakamise-dori Asakusa" },
+    { area: "Asakusa", tags: ["Fashion"], name: "Asakusa Nishisando", why: "Cypress-wood covered arcade just west of Senso-ji.", walk: "3 min from Senso-ji", maps: "Asakusa Nishisando" },
+    { area: "Asakusa", tags: ["Fashion"], name: "Kappabashi Kitchen Street", why: "Japanese knives, ceramics, and hyper-realistic plastic food replicas.", walk: "Just west of Nishi-Asakusa, ~8 min from the Samurai museum", maps: "Kappabashi Kitchen Street Tokyo" },
+    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Asakusa Kagetsudo", why: "Giant crispy jumbo melonpan — a classic Asakusa photo snack.", walk: "Near Kaminarimon", maps: "Kagetsudo Asakusa Honten" },
+    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Suzukien Asakusa", why: "World-famous Level 1–7 matcha gelato.", walk: "Near Asakusa Station", maps: "Suzukien Asakusa" },
+    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Fresh Ningyo-yaki & Age-manju", why: "Warm temple-street sweets on Nakamise-dori.", walk: "On Nakamise-dori", maps: "Nakamise-dori Asakusa" },
+    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Melonpan Ice Cream", why: "Melonpan stuffed with ice cream near Kaminarimon.", walk: "Near Kaminarimon", maps: "Melon pan ice cream Kaminarimon Asakusa" },
+    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Nakamise menchi-katsu", why: "Classic Asakusa street croquette — a beloved savory bite on the temple approach.", walk: "On Nakamise-dori", maps: "Nakamise menchi katsu Asakusa" },
+    { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Daikokuya Tempura", why: "Old-school Asakusa tempura, a classic sit-down lunch near Senso-ji.", walk: "Near Senso-ji / Kaminarimon", maps: "Daikokuya Tempura Asakusa" },
+    { area: "Asakusa", tags: ["Tech"], name: "Asakusa Hanayashiki", why: "Japan's oldest retro amusement park, right beside Senso-ji.", walk: "2 min from Senso-ji", maps: "Asakusa Hanayashiki" },
+    { area: "Asakusa", tags: ["Tech"], name: "Don Quijote Asakusa", why: "Four floors of gadgets, toys, and snacks.", walk: "Near Asakusa Station", maps: "Don Quijote Asakusa" }
+  ];
+
+  const BACKUPS = [
+    {
+      id: "dec30-harajuku-lunch",
+      dayId: "2026-12-30",
+      title: "Dec 30 · Harajuku lunch backup",
+      why: "If the first walk-in lunch near Takeshita is closed or packed.",
+      items: [
+        { name: "AFURI Harajuku", walk: "~6 min from Harajuku Station", maps: "AFURI Harajuku", note: "Yuzu shio ramen, easy with kids." },
+        { name: "Kura Sushi Harajuku", walk: "Flagship near Harajuku Station", maps: "Kura Sushi Harajuku", note: "Conveyor sushi, easy with kids." },
+        { name: "Harajuku gyoza / izakaya counters", walk: "Around Harajuku Station and Takeshita", maps: "Harajuku gyoza Tokyo", note: "Casual pan-fried gyoza if you want a hot walk-in plate." },
+        { name: "Tokyu Plaza Harakado food hall", walk: "3 min from Harajuku Station", maps: "Tokyu Plaza Harajuku Harakado", note: "Several counters under one roof." }
+      ]
+    },
+    {
+      id: "dec30-shibuya-dinner",
+      dayId: "2026-12-30",
+      title: "Dec 30 · Shibuya dinner backup",
+      why: "If Kura Sushi or Syabu-Yo has a huge wait.",
+      items: [
+        { name: "Uobei Shibuya Dogenzaka", walk: "~6 min from Shibuya Station", maps: "Uobei Shibuya Dogenzaka", note: "Bullet-train sushi. Kids love it." },
+        { name: "Sushiro Shibuya", walk: "Near Shibuya Station", maps: "Sushiro Shibuya", note: "Conveyor sushi backup." },
+        { name: "Ichiran Shibuya", walk: "Near Shibuya Station", maps: "Ichiran Shibuya", note: "Tonkotsu ramen in solo booths." },
+        { name: "Shibuya PARCO B1F Chaos Kitchen", walk: "Downstairs from Pokémon Center", maps: "Shibuya PARCO Chaos Kitchen", note: "Right under PARCO 6F, lots of walk-in counters." },
+        { name: "Shibuya Scramble Square 12–13F dining", walk: "At Shibuya Station", maps: "Shibuya Scramble Square dining", note: "Many restaurants with a view." }
+      ]
+    },
+    {
+      id: "dec31-yokosuka-dinner",
+      dayId: "2026-12-31",
+      title: "Dec 31 · Yokosuka dinner backup",
+      why: "If Gorkha Palace is slammed or closed on New Year's Eve.",
+      items: [
+        { name: "Tsunami", walk: "Dobuita Street, ~8 min from Womble Gate", maps: "Tsunami Dobuita Street Yokosuka", note: "Famous Yokosuka Navy burgers." },
+        { name: "Honey Bee", walk: "Classic diner near the base gate", maps: "Honey Bee Yokosuka", note: "Reliable diner plates." },
+        { name: "Coaska Bayside Stores", walk: "Mall dining ~5 min from the base gate", maps: "Coaska Bayside Stores Yokosuka", note: "Super reliable on NYE." }
+      ]
+    },
+    {
+      id: "jan2-fukagawa",
+      dayId: "2027-01-02",
+      title: "Jan 2 · Fukagawa / Kiyosumi-Shirakawa backup",
+      why: "If the museum is crowded or you need lunch nearby.",
+      items: [
+        { name: "Kiyosumi Garden", walk: "3 min walk", maps: "Kiyosumi Garden Tokyo", note: "Traditional stroll garden if the museum is packed." },
+        { name: "Blue Bottle Coffee Kiyosumi-Shirakawa", walk: "5 min walk", maps: "Blue Bottle Coffee Kiyosumi Shirakawa", note: "Flagship roastery. Coffee and pastries." },
+        { name: "Fukagawa-meshi", walk: "Around Kiyosumi / Fukagawa", maps: "Fukagawa meshi Kiyosumi Shirakawa", note: "Traditional clam rice, a local lunch classic." },
+        { name: "Kiyosumi ramen / teishoku shops", walk: "Around Kiyosumi-Shirakawa Station", maps: "Kiyosumi Shirakawa ramen", note: "Casual neighborhood lunch if you want noodles or a set meal." }
+      ]
+    },
+    {
+      id: "jan3-asakusa-lunch",
+      dayId: "2027-01-03",
+      title: "Jan 3 · Asakusa lunch backup",
+      why: "Between Samurai Ninja Museum and Sumo Club.",
+      items: [
+        { name: "Kaminarimon Sansada", walk: "Right at Kaminarimon", maps: "Sansada Kaminarimon Asakusa", note: "Historic Edomae tempura." },
+        { name: "Magurobito", walk: "On Shin-Nakamise", maps: "Magurobito Asakusa Shin-Nakamise", note: "Casual sushi." },
+        { name: "Nakamise menchi-katsu", walk: "On Nakamise-dori", maps: "Nakamise menchi katsu Asakusa", note: "Classic street croquette between the two bookings." },
+        { name: "Asakusa ROX", walk: "Near Asakusa Station", maps: "Asakusa ROX", note: "Mall restaurants that stay reliable over New Year's." }
+      ]
+    },
+    {
+      id: "jan5-nihonbashi",
+      dayId: "2027-01-05",
+      title: "Jan 5 · Nihombashi / Pokémon Center DX backup",
+      why: "If the Pokémon Center line is long or you need a fast lunch.",
+      items: [
+        { name: "Nihombashi Takashimaya S.C. B1F depachika", walk: "Right downstairs from Pokémon Center DX", maps: "Nihombashi Takashimaya depachika", note: "Grab bento, tonkatsu, or sushi with almost no wait." },
+        { name: "COREDO Muromachi", walk: "2 min walk", maps: "COREDO Muromachi Nihombashi", note: "Restaurants, ramen, and craft shops." }
+      ]
+    }
+  ];
+
   const CHECKS = [
     "Passports for all four travelers",
     "Military ID for The New Sanno and Navy Lodge Yokosuka",
@@ -607,7 +928,6 @@
     "teamLab: shorts or rollable pants for knee-deep water exhibits",
     "Cashless cards that work in Japan; New Sanno front desk is cashless",
     "Navy Lodge Yokosuka: no cash accepted",
-    "No Pork card saved offline / screenshot",
     "Hotel taxi cards screenshotted",
     "Visit Japan Web completed before landing",
     "Tokyo Disney Resort App installed for Jan 4 tickets",
@@ -621,8 +941,15 @@
     unlocked: false,
     pii: null,
     pin: "",
-    rate: Number(localStorage.getItem(STORE.rate) || 155)
+    rate: Number(localStorage.getItem(STORE.rate) || 155),
+    mapDay: "2026-12-30",
+    exploreFlavor: "nearby",
+    exploreArea: "all",
+    exploreTag: "all",
+    backupFocus: null
   };
+
+  let routeMap = null;
 
   const $ = (sel, root = document) => root.querySelector(sel);
   const main = $("#main");
@@ -868,6 +1195,10 @@
     if (ev.web) actions.push(`<a class="btn secondary" href="${escapeHtml(ev.web)}" target="_blank" rel="noopener noreferrer">Website</a>`);
     if (ev.tel) actions.push(`<a class="btn secondary" href="${telHref(ev.tel)}">Call ${escapeHtml(ev.tel)}</a>`);
     if (ev.taxi) actions.push(`<button type="button" class="btn secondary" data-taxi="${ev.taxi}">Taxi card</button>`);
+    if (ev.branch) {
+      const label = ev.branch.flavor === "backup" ? "Plan B backups" : "Explore nearby";
+      actions.push(`<button type="button" class="btn secondary" data-open-branch="${escapeHtml(ev.branch.flavor)}" data-area="${escapeHtml(ev.branch.area || "")}" data-group="${escapeHtml(ev.branch.group || "")}">${label}</button>`);
+    }
     return `<article class="event${isNext ? " is-next" : ""}">
       <span class="event-time">${escapeHtml(ev.time)}</span>
       ${isNext ? `<span class="pill warn">Next up</span>` : ""}
@@ -962,7 +1293,7 @@
         <p class="lede">${escapeHtml(day.subtitle)} · Stay: ${escapeHtml(day.stay)}</p>
         ${next ? `<p><strong>Next up:</strong> ${escapeHtml(next.time)} · ${escapeHtml(next.title)}</p>` : ""}
       </section>`;
-      body = day.events.map((ev) => eventCard(ev, next && ev === next)).join("");
+      body = dayBranchLinks(day.id) + day.events.map((ev) => eventCard(ev, next && ev === next)).join("");
     }
     main.innerHTML = hero + `<h2 class="section-title">Today / Next Up</h2>` + body + converterCard();
     bindConverter();
@@ -977,7 +1308,7 @@
       <p class="kicker">${day.dow} · ${day.month} ${day.short}</p>
       <h2>${escapeHtml(day.title)}</h2>
       <p class="lede">${escapeHtml(day.subtitle)} · ${escapeHtml(day.stay)}</p>
-    </section>` + day.events.map((ev) => eventCard(ev, next && ev === next)).join("");
+    </section>` + dayBranchLinks(day.id) + day.events.map((ev) => eventCard(ev, next && ev === next)).join("");
   }
 
   function showCardsHtml() {
@@ -993,21 +1324,11 @@
         </div>
       </article>`).join("");
     return `<section class="hero">
-        <p class="kicker">Show to server / taxi</p>
+        <p class="kicker">Show to taxi / driver</p>
         <h2>Big cards for Japan</h2>
         <p class="lede">Hold the phone out. Japanese first, English second, high contrast.</p>
       </section>
       <div class="show-grid">
-        <article class="show-card pork">
-          <p class="kicker">Dietary</p>
-          <h2>No Pork</h2>
-          <p class="big-jp jp">豚肉は<br>食べられません</p>
-          <p class="big-en">No Pork — including pork broth / tonkotsu, bacon, ham, lard / <span class="nowrap">ラード</span></p>
-          <p class="jp">豚骨スープ、ベーコン、<br>ハム、ラードも不可です。</p>
-          <div class="actions">
-            <button type="button" class="btn" data-pork>Show full screen</button>
-          </div>
-        </article>
         ${hotelCards}
       </div>`;
   }
@@ -1143,13 +1464,333 @@
       ].join(""))}`;
   }
 
+  function destroyRouteMap() {
+    if (routeMap) {
+      routeMap.remove();
+      routeMap = null;
+    }
+  }
+
+  function spreadLatLng(lat, lng, placed) {
+    let nextLat = lat;
+    let nextLng = lng;
+    let tries = 0;
+    while (placed.some((p) => Math.hypot(p[0] - nextLat, p[1] - nextLng) < 0.0045) && tries < 16) {
+      const angle = (tries * 55) * Math.PI / 180;
+      const radius = 0.0038 + tries * 0.0007;
+      nextLat = lat + Math.sin(angle) * radius;
+      nextLng = lng + Math.cos(angle) * radius;
+      tries += 1;
+    }
+    placed.push([nextLat, nextLng]);
+    return [nextLat, nextLng];
+  }
+
+  function routeStops(dayId) {
+    if (dayId === "all") {
+      return MAP_DAYS.flatMap((d) => (ROUTES[d.id] ? ROUTES[d.id].stops.map((s) => ({ ...s, dayId: d.id })) : []));
+    }
+    return (ROUTES[dayId] && ROUTES[dayId].stops) || [];
+  }
+
+  function mapsPopupHtml(stop, num) {
+    const place = PLACES[stop.place];
+    return `<div>
+      <p class="kicker">${escapeHtml(stop.time || "")} · Stop ${num}</p>
+      <h3>${escapeHtml(place.name)}</h3>
+      <p>${escapeHtml(stop.note || "")}</p>
+      <a class="btn maps" href="${mapsUrl(place.maps)}" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+    </div>`;
+  }
+
+  function numberedIcon(num, kind) {
+    const color = KIND_COLOR[kind] || KIND_COLOR.explore;
+    return L.divIcon({
+      className: "",
+      html: `<div class="map-pin" style="background:${color}">${num}</div>`,
+      iconSize: [28, 28],
+      iconAnchor: [14, 14],
+      popupAnchor: [0, -12]
+    });
+  }
+
+  function legendHtml() {
+    return `<div class="map-legend">
+      <div class="legend-row"><span class="swatch kind-hotel"></span><span>Hotels</span></div>
+      <div class="legend-row"><span class="swatch kind-booked"></span><span>Booked activities</span></div>
+      <div class="legend-row"><span class="swatch kind-dining"></span><span>Dining</span></div>
+      <div class="legend-row"><span class="swatch kind-explore"></span><span>Walk-in / explore</span></div>
+      <div class="legend-row"><span class="swatch kind-transit"></span><span>Airport / transit hubs</span></div>
+    </div>`;
+  }
+
+  function legsHtml(dayId) {
+    if (dayId === "all") {
+      return `<div class="route-legs"><strong>All Days overview</strong><p class="muted">Each day is drawn in sequence. Pick a day pill for numbered hops and transit times.</p></div>`;
+    }
+    const route = ROUTES[dayId];
+    if (!route) return "";
+    return `<div class="route-legs"><strong>Route legs</strong>${route.legs.map((leg) =>
+      `<div class="leg-row"><strong>${escapeHtml(leg.hop)}</strong><span>${escapeHtml(leg.text)}</span></div>`
+    ).join("")}</div>`;
+  }
+
+  function offlineRouteHtml(dayId) {
+    const stops = dayId === "all"
+      ? MAP_DAYS.flatMap((d) => ROUTES[d.id].stops.map((s, i) => ({ ...s, num: i + 1, day: d })))
+      : ROUTES[dayId].stops.map((s, i) => ({ ...s, num: i + 1 }));
+    const placed = [];
+    const pts = stops.map((s) => {
+      const p = PLACES[s.place];
+      const ll = spreadLatLng(p.lat, p.lng, placed);
+      return { ...p, lat: ll[0], lng: ll[1] };
+    });
+    const lats = pts.map((p) => p.lat);
+    const lngs = pts.map((p) => p.lng);
+    const minLat = Math.min(...lats);
+    const maxLat = Math.max(...lats);
+    const minLng = Math.min(...lngs);
+    const maxLng = Math.max(...lngs);
+    const pad = 28;
+    const w = 360;
+    const h = 240;
+    const x = (lng) => pad + ((lng - minLng) / Math.max(0.01, maxLng - minLng)) * (w - pad * 2);
+    const y = (lat) => pad + ((maxLat - lat) / Math.max(0.01, maxLat - minLat)) * (h - pad * 2);
+    const line = pts.map((p) => `${x(p.lng).toFixed(1)},${y(p.lat).toFixed(1)}`).join(" ");
+    const dots = pts.map((p, i) => {
+      const cx = x(p.lng).toFixed(1);
+      const cy = y(p.lat).toFixed(1);
+      return `<circle cx="${cx}" cy="${cy}" r="11" fill="${KIND_COLOR[p.kind]}"></circle>
+        <text x="${cx}" y="${cy}" text-anchor="middle" dominant-baseline="central" fill="#fff" font-size="10" font-weight="700">${stops[i].num}</text>`;
+    }).join("");
+    const list = stops.map((s) => {
+      const p = PLACES[s.place];
+      return `<div class="leg-row"><strong>${s.num}</strong><span>${escapeHtml(s.time || "")} · ${escapeHtml(p.name)} — ${escapeHtml(s.note || "")}</span></div>`;
+    }).join("");
+    return `<p class="offline-note">Offline route view — map tiles need a signal. Numbered stops and legs still work on the subway.</p>
+      <svg class="offline-svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="Offline route sketch">${pts.length > 1 ? `<polyline fill="none" stroke="#b22a1e" stroke-width="2.5" points="${line}"></polyline>` : ""}${dots}</svg>
+      <div class="offline-route">${list}</div>`;
+  }
+
+  function drawLeafletRoute(dayId) {
+    const el = $("#routeMap");
+    if (!el || typeof L === "undefined") return false;
+    destroyRouteMap();
+    routeMap = L.map(el, { scrollWheelZoom: false, attributionControl: true });
+    const layer = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: "&copy; OpenStreetMap",
+      maxZoom: 19
+    });
+    let tileFails = 0;
+    layer.on("tileerror", () => {
+      tileFails += 1;
+      if (tileFails > 4 && routeMap) {
+        destroyRouteMap();
+        const shell = $("#mapShell");
+        if (shell) shell.innerHTML = offlineRouteHtml(dayId) + legendHtml() + legsHtml(dayId);
+      }
+    });
+    layer.addTo(routeMap);
+
+    const bounds = [];
+    const dayIds = dayId === "all" ? MAP_DAYS.map((d) => d.id) : [dayId];
+    const drawn = [];
+    dayIds.forEach((id, dayIndex) => {
+      const route = ROUTES[id];
+      if (!route) return;
+      const markers = [];
+      route.stops.forEach((stop, i) => {
+        const place = PLACES[stop.place];
+        const ll = [place.lat, place.lng];
+        bounds.push(ll);
+        const marker = L.marker(ll, {
+          icon: numberedIcon(i + 1, place.kind),
+          zIndexOffset: i * 10
+        }).addTo(routeMap);
+        marker.bindPopup(mapsPopupHtml(stop, i + 1), { autoPan: false, closeButton: true });
+        markers.push(marker);
+      });
+      const line = L.polyline(markers.map((m) => m.getLatLng()), {
+        color: dayId === "all" ? ["#b22a1e", "#1b365d", "#1f6b45", "#b08948", "#8c1f16", "#3d5a80", "#6b4c2a", "#2f6f6a"][dayIndex % 8] : "#b22a1e",
+        weight: 3,
+        opacity: 0.85
+      });
+      if (markers.length > 1) line.addTo(routeMap);
+      drawn.push({ markers, line });
+    });
+    if (bounds.length) routeMap.fitBounds(bounds, { padding: [36, 36], maxZoom: 15 });
+    const settle = () => {
+      if (!routeMap) return;
+      routeMap.invalidateSize();
+      const placedPx = [];
+      const size = routeMap.getSize();
+      const clamp = (pt) => L.point(
+        Math.max(18, Math.min(size.x - 18, pt.x)),
+        Math.max(18, Math.min(size.y - 18, pt.y))
+      );
+      drawn.forEach(({ markers, line }) => {
+        markers.forEach((marker) => {
+          let pt = clamp(routeMap.latLngToContainerPoint(marker.getLatLng()));
+          let tries = 0;
+          while (placedPx.some((p) => Math.hypot(p.x - pt.x, p.y - pt.y) < 30) && tries < 24) {
+            const angle = tries * 0.85;
+            const radius = 20 + tries * 3;
+            pt = clamp(L.point(pt.x + Math.cos(angle) * radius, pt.y + Math.sin(angle) * radius));
+            tries += 1;
+          }
+          placedPx.push(pt);
+          marker.setLatLng(routeMap.containerPointToLatLng(pt));
+        });
+        if (markers.length > 1) line.setLatLngs(markers.map((m) => m.getLatLng()));
+      });
+    };
+    setTimeout(settle, 90);
+    return true;
+  }
+
+  function mapDayPills() {
+    const pills = MAP_DAYS.map((d) => `
+      <button type="button" class="chip${state.mapDay === d.id ? " is-active" : ""}" data-map-day="${d.id}">
+        <small>${d.month}</small>
+        <strong>${d.short}</strong>
+      </button>`).join("");
+    return `<div class="day-tabs" role="tablist" aria-label="Map days">
+      ${pills}
+      <button type="button" class="chip${state.mapDay === "all" ? " is-active" : ""}" data-map-day="all">
+        <small>Trip</small>
+        <strong>All</strong>
+      </button>
+    </div>`;
+  }
+
+  function renderMap() {
+    destroyRouteMap();
+    if (!state.mapDay) state.mapDay = "2026-12-30";
+    const day = DAYS.find((d) => d.id === state.mapDay);
+    const title = state.mapDay === "all" ? "All Days overview" : `${day.dow} · ${day.month} ${day.short}`;
+    const subtitle = state.mapDay === "all"
+      ? "Every plotted stop from arrival through the flight home."
+      : `${day.title} · ${day.subtitle}`;
+    const online = navigator.onLine && typeof L !== "undefined";
+    main.innerHTML = `<section class="hero">
+        <p class="kicker">Day-by-day routes</p>
+        <h2>${escapeHtml(title)}</h2>
+        <p class="lede">${escapeHtml(subtitle)}</p>
+      </section>
+      ${mapDayPills()}
+      <div class="map-shell" id="mapShell">
+        ${online ? `<div id="routeMap" role="application" aria-label="Route map"></div>` : offlineRouteHtml(state.mapDay)}
+        ${legendHtml()}
+        ${legsHtml(state.mapDay)}
+      </div>`;
+    if (online) {
+      const ok = drawLeafletRoute(state.mapDay);
+      if (!ok) {
+        const shell = $("#mapShell");
+        if (shell) shell.innerHTML = offlineRouteHtml(state.mapDay) + legendHtml() + legsHtml(state.mapDay);
+      }
+    }
+  }
+
+  function openBranch(flavor, area, group) {
+    state.view = "explore";
+    state.exploreFlavor = flavor === "backup" ? "backup" : "nearby";
+    if (area) state.exploreArea = area;
+    state.backupFocus = group || null;
+    render();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (group) {
+      const target = document.getElementById("backup-" + group);
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  function dayBranchLinks(dayId) {
+    const links = [];
+    if (dayId === "2026-12-30") {
+      links.push(`<button type="button" class="btn secondary" data-open-branch="nearby" data-area="Harajuku">Explore Harajuku</button>`);
+      links.push(`<button type="button" class="btn secondary" data-open-branch="nearby" data-area="Shibuya">Explore Shibuya</button>`);
+      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="dec30-harajuku-lunch">Harajuku Plan B</button>`);
+      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="dec30-shibuya-dinner">Shibuya Plan B</button>`);
+    } else if (dayId === "2026-12-31") {
+      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="dec31-yokosuka-dinner">Yokosuka dinner Plan B</button>`);
+    } else if (dayId === "2027-01-02") {
+      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan2-fukagawa">Fukagawa Plan B</button>`);
+    } else if (dayId === "2027-01-03") {
+      links.push(`<button type="button" class="btn secondary" data-open-branch="nearby" data-area="Asakusa">Explore Asakusa</button>`);
+      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan3-asakusa-lunch">Asakusa Plan B</button>`);
+    } else if (dayId === "2027-01-05") {
+      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan5-nihonbashi">Nihombashi Plan B</button>`);
+    }
+    if (!links.length) return "";
+    return `<div class="branch-links">${links.join("")}</div>`;
+  }
+
+  function renderExplore() {
+    const flavor = state.exploreFlavor === "backup" ? "backup" : "nearby";
+    const areas = ["all", "Harajuku", "Shibuya", "Asakusa"];
+    const tags = ["all", "Tech", "Pokémon", "Fashion", "Viral / Must-Try"];
+    let body = "";
+    if (flavor === "nearby") {
+      const spots = EXPLORE_SPOTS.filter((s) =>
+        (state.exploreArea === "all" || s.area === state.exploreArea) &&
+        (state.exploreTag === "all" || s.tags.includes(state.exploreTag))
+      );
+      body = `
+        <div class="filter-row" aria-label="Area filters">
+          ${areas.map((a) => `<button type="button" class="filter-chip${state.exploreArea === a ? " is-active" : ""}" data-area-filter="${a}">${a === "all" ? "All areas" : a}</button>`).join("")}
+        </div>
+        <div class="filter-row" aria-label="Interest filters">
+          ${tags.map((t) => `<button type="button" class="filter-chip${state.exploreTag === t ? " is-active" : ""}" data-tag-filter="${escapeHtml(t)}">${t === "all" ? "All interests" : escapeHtml(t)}</button>`).join("")}
+        </div>
+        <div class="spot-grid">${spots.map((s) => `
+          <article class="spot-card">
+            <p class="kicker">${escapeHtml(s.area)} · ${s.tags.map(escapeHtml).join(" · ")}</p>
+            <h3>${escapeHtml(s.name)}</h3>
+            <p>${escapeHtml(s.why)}</p>
+            <p class="muted">${escapeHtml(s.walk)}</p>
+            <div class="actions">
+              <a class="btn maps" href="${mapsUrl(s.maps)}" target="_blank" rel="noopener noreferrer">Google Maps</a>
+            </div>
+          </article>`).join("") || `<p class="muted">No spots match those filters.</p>`}</div>`;
+    } else {
+      body = BACKUPS.map((group) => `
+        <section class="backup-group" id="backup-${group.id}">
+          <p class="kicker">${escapeHtml(group.title)}</p>
+          <h3>${escapeHtml(group.why)}</h3>
+          ${group.items.map((item) => `
+            <article class="spot-card">
+              <h3>${escapeHtml(item.name)}</h3>
+              <p class="muted">${escapeHtml(item.walk)}</p>
+              <p>${escapeHtml(item.note)}</p>
+              <div class="actions">
+                <a class="btn maps" href="${mapsUrl(item.maps)}" target="_blank" rel="noopener noreferrer">Google Maps</a>
+              </div>
+            </article>`).join("")}
+        </section>`).join("");
+    }
+    main.innerHTML = `<section class="hero">
+        <p class="kicker">Branch plans</p>
+        <h2>Explore nearby & Plan B</h2>
+        <p class="lede">Area ideas for Harajuku, Shibuya, and Asakusa, plus close-by backups if a walk-in is closed or the wait is long. New Year crowds are real.</p>
+      </section>
+      <div class="subtabs">
+        <button type="button" class="subtab${flavor === "nearby" ? " is-active" : ""}" data-explore-flavor="nearby">Explore Nearby</button>
+        <button type="button" class="subtab${flavor === "backup" ? " is-active" : ""}" data-explore-flavor="backup">Plan B Backups</button>
+      </div>
+      ${body}`;
+  }
+
   function render() {
     document.querySelectorAll(".nav-btn").forEach((btn) => {
       btn.classList.toggle("is-active", btn.dataset.view === state.view);
     });
     $("#dayTabsWrap").hidden = !(state.view === "today" || state.view === "days");
+    if (state.view !== "map") destroyRouteMap();
     if (state.view === "today") renderToday();
     else if (state.view === "days") renderDays();
+    else if (state.view === "map") renderMap();
+    else if (state.view === "explore") renderExplore();
     else if (state.view === "cards") renderCards();
     else if (state.view === "hub") renderHub();
     else renderFamily();
@@ -1197,21 +1838,6 @@
     }
   }
 
-  function openPorkCard() {
-    overlay.hidden = false;
-    overlay.innerHTML = `<div class="sheet fullscreen" role="dialog" aria-modal="true">
-      <p class="kicker">Please read</p>
-      <p class="big-jp jp">豚肉は<br>食べられません</p>
-      <p class="big-en">No Pork</p>
-      <p>Including pork broth / tonkotsu, bacon, ham, lard / <span class="nowrap">ラード</span></p>
-      <p class="jp">豚骨スープ、ベーコン、<br>ハム、ラードも不可です。</p>
-      <p>We cannot eat pork.</p>
-      <div class="actions" style="justify-content:center;margin-top:24px">
-        <button type="button" class="btn" data-close-overlay>Close</button>
-      </div>
-    </div>`;
-  }
-
   function openTaxiCard(id) {
     const h = HOTELS[id];
     if (!h) return;
@@ -1240,6 +1866,7 @@
     $("#themeToggle").addEventListener("click", () => {
       const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
       applyTheme(next);
+      if (state.view === "map") render();
     });
     $("#lockToggle").addEventListener("click", () => {
       if (state.unlocked) lockNow();
@@ -1252,6 +1879,11 @@
       if (state.view === "days" && !state.dayId) {
         const phase = tripPhase();
         state.dayId = phase.kind === "during" ? phase.jst.iso : DAYS[0].id;
+      }
+      if (state.view === "map") {
+        const phase = tripPhase();
+        if (phase.kind === "during" && ROUTES[phase.jst.iso]) state.mapDay = phase.jst.iso;
+        else if (!state.mapDay) state.mapDay = "2026-12-30";
       }
       render();
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1270,8 +1902,34 @@
       if (copy) copyText(copy.dataset.copy);
       const taxi = e.target.closest("[data-taxi]");
       if (taxi) openTaxiCard(taxi.dataset.taxi);
-      const pork = e.target.closest("[data-pork]");
-      if (pork) openPorkCard();
+      const mapDay = e.target.closest("[data-map-day]");
+      if (mapDay) {
+        state.mapDay = mapDay.dataset.mapDay;
+        render();
+        return;
+      }
+      const flavorBtn = e.target.closest("[data-explore-flavor]");
+      if (flavorBtn) {
+        state.exploreFlavor = flavorBtn.dataset.exploreFlavor;
+        render();
+        return;
+      }
+      const areaFilter = e.target.closest("[data-area-filter]");
+      if (areaFilter) {
+        state.exploreArea = areaFilter.dataset.areaFilter;
+        render();
+        return;
+      }
+      const tagFilter = e.target.closest("[data-tag-filter]");
+      if (tagFilter) {
+        state.exploreTag = tagFilter.dataset.tagFilter;
+        render();
+        return;
+      }
+      const branch = e.target.closest("[data-open-branch]");
+      if (branch) {
+        openBranch(branch.dataset.openBranch, branch.dataset.area, branch.dataset.group);
+      }
     });
     overlay.addEventListener("click", async (e) => {
       if (e.target === overlay || e.target.closest("[data-close-overlay]")) {
@@ -1307,6 +1965,9 @@
     await restoreUnlock();
     const phase = tripPhase();
     state.dayId = phase.kind === "during" ? phase.jst.iso : DAYS[0].id;
+    state.mapDay = phase.kind === "during" && ROUTES[phase.jst.iso] ? phase.jst.iso : "2026-12-30";
+    window.addEventListener("online", () => { if (state.view === "map") render(); });
+    window.addEventListener("offline", () => { if (state.view === "map") render(); });
     render();
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register("./sw.js").catch(() => {});

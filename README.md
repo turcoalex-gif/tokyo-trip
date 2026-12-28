@@ -7,9 +7,11 @@ No build step. Serve the repository root.
 ## What is public
 
 - Day-by-day schedule with JST times, venues, addresses, Google Maps links, transit, payment notes, and cancellation reminders
+- Day-by-day route map with numbered stops, connecting legs, OpenStreetMap tiles, and an offline SVG/list fallback
+- Branch plans: Explore Nearby ideas for Harajuku, Shibuya, and Asakusa, plus Plan B backups if a walk-in is closed
 - Live Tokyo (JST) and Honolulu (HST) clocks
 - JPY ↔ USD converter (editable rate, default 155)
-- No Pork card and hotel taxi address cards
+- Hotel taxi address cards
 - Transit cheatsheet, packing/rules checklist, emergency numbers, and hotel public phones
 
 ## What stays locked
@@ -32,4 +34,4 @@ Then open `http://127.0.0.1:8080`.
 
 ## Offline / iPhone
 
-Open the site in Safari, tap Share, then **Add to Home Screen**. The service worker caches the itinerary for Metro use.
+Open the site in Safari, tap Share, then **Add to Home Screen**. The service worker caches the itinerary for Metro use. The Map tab falls back to a numbered SVG/list route when tiles cannot load.

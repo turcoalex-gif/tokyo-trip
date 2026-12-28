@@ -13,6 +13,7 @@
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to itinerary</a>
@@ -56,6 +57,8 @@
   <nav class="bottom-nav" aria-label="Primary">
     <button type="button" data-view="today" class="nav-btn is-active">Today</button>
     <button type="button" data-view="days" class="nav-btn">Days</button>
+    <button type="button" data-view="map" class="nav-btn">Map</button>
+    <button type="button" data-view="explore" class="nav-btn">Plan</button>
     <button type="button" data-view="cards" class="nav-btn">Cards</button>
     <button type="button" data-view="hub" class="nav-btn">Hub</button>
     <button type="button" data-view="family" class="nav-btn">Family</button>
@@ -68,6 +71,7 @@
     <p class="noscript">Enable JavaScript to use the live clock, converter, offline cache, and locked family details.</p>
   </noscript>
 
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script src="app.js"></script>
 </body>
 </html>
