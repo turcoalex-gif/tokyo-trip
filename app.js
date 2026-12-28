@@ -281,25 +281,106 @@
       short: "31",
       month: "Dec",
       title: "New Year's Eve",
-      subtitle: "Tokyo → Yokosuka",
+      subtitle: "Kamakura → Higashi-Zushi → Yokosuka",
       stay: "Navy Lodge Yokosuka",
       events: [
         {
-          time: "Morning / midday",
+          time: "8:30–9:00 AM JST",
+          sort: 8 * 60 + 30,
+          title: "Check out The New Sanno · leave big bags",
+          venue: "The New Sanno",
+          area: "Hiroo",
+          address: HOTELS.sanno.address,
+          addressJp: HOTELS.sanno.addressJp,
+          maps: HOTELS.sanno.maps,
+          web: HOTELS.sanno.web,
+          tel: HOTELS.sanno.tel,
+          pills: ["Leave big bags", "Overnight bags only", "Stay resumes Jan 1"],
+          notes: "Check out of The New Sanno. Leave the big bags at the hotel and carry overnight bags only. The New Sanno stay resumes Jan 1.",
+          transit: "Hiroo → Shinagawa by taxi, or Hibiya Line → Ebisu → JR Yamanote → Shinagawa. Then JR Yokosuka Line from Shinagawa to Kamakura Station (~50 min, arrive ~10:00 AM).",
+          taxi: "sanno"
+        },
+        {
+          time: "~10:00 AM JST",
           sort: 10 * 60,
-          title: "Check out New Sanno · Keikyu to Yokosuka",
-          venue: "Yokosuka-Chuo Station",
+          title: "Arrive Kamakura Station",
+          venue: "Kamakura Station",
+          area: "Kamakura",
+          address: "Kamakura Station, Kamakura, Kanagawa",
+          maps: "Kamakura Station Kanagawa",
+          pills: ["JR Yokosuka Line", "~50 min from Shinagawa"],
+          notes: "Arrive around 10:00 AM. Use the Enoden for Hase. Avoid buses and taxis: Dec 31–Jan 3 NYE road closures around Kotoku-in.",
+          transit: "From Kamakura Station, take the Enoden to Hase Station for the Great Buddha."
+        },
+        {
+          time: "10:00 AM–12:00 PM JST",
+          sort: 10 * 60 + 15,
+          title: "Great Buddha · Kotoku-in & optional Hase-dera",
+          venue: "Kotoku-in · Great Buddha of Kamakura",
+          area: "Hase",
+          address: "4-2-28 Hase, Kamakura, Kanagawa 248-0016",
+          maps: "Kotoku-in Great Buddha Kamakura 4-2-28 Hase",
+          web: "https://www.kotoku-in.jp/en/",
+          pills: ["Kotoku-in 8:00 AM–5:00 PM", "Hase-dera 8:00 AM–4:30 PM", "Enoden to Hase"],
+          notes: "Visit the Great Buddha at Kotoku-in (open 8:00 AM–5:00 PM). Hase-dera is optional and open 8:00 AM–4:30 PM. After Hase, continue toward Komachi-dori and Tsurugaoka Hachimangu.",
+          transit: "Enoden Kamakura → Hase. Walk between Hase Station, Kotoku-in, and Hase-dera. Avoid buses and taxis during the NYE road closures around Kotoku-in."
+        },
+        {
+          time: "11:15 AM–1:00 PM JST",
+          sort: 11 * 60 + 15,
+          title: "Kamakura lunch · BRISK STAND KAMAKURA",
+          venue: "BRISK STAND KAMAKURA",
+          area: "Yukinoshita · off Komachi-dori",
+          address: "1-5-37 Yukinoshita, Kamakura, Kanagawa 248-0005",
+          maps: "BRISK STAND KAMAKURA 1-5-37 Yukinoshita",
+          web: "https://www.brisk-stand.com/shoplist/brisk-stand-kamakura",
+          pills: ["Primary lunch", "Open Dec 31 10:30 AM–6:00 PM", "L.O. 5:30 PM", "Bring cash"],
+          notes: "Primary: BRISK STAND KAMAKURA, 5 min from Kamakura Station off Komachi-dori. Famous Kitta Yatsu halved griddle-seared burgers. Confirmed open Dec 31. Aim to arrive before 1:00 PM. Option 2: Good Mellows, 27-39 Sakanoshita near Hase Station / Great Buddha — California charcoal-grilled burgers and hot dogs; regular Thu 10:30 AM–6:30 PM, cash only, check NYE hours day-of. Option 3: The Factory Kamakura, 1-5-38 Yukinoshita, next door to BRISK STAND — American/Southwestern burgers, tacos, and hearty plates; Thu 11:00 AM–7:00 PM. Confirmed-open NYE backup: KUA'AINA Kamakura, 4-3-9 Yuigahama 2F — officially open Dec 31 10:00 AM–6:00 PM, L.O. 5:30 PM, cards accepted. Garden House Kamakura and Latteria BeBe are closed Dec 31–Jan 1.",
+          transit: "From Hase, Enoden back toward Kamakura, then walk to Komachi-dori / Yukinoshita. Good Mellows is the Hase-side option if you eat before leaving the Great Buddha area.",
+          pay: "BRISK STAND and Good Mellows: bring cash. KUA'AINA: cards accepted.",
+          branch: { flavor: "backup", group: "dec31-kamakura-lunch" }
+        },
+        {
+          time: "1:00–1:30 PM JST",
+          sort: 13 * 60,
+          title: "Komachi-dori & Tsurugaoka Hachimangu",
+          venue: "Tsurugaoka Hachimangu",
+          area: "Yukinoshita",
+          address: "2-1-31 Yukinoshita, Kamakura, Kanagawa 248-8588",
+          maps: "Tsurugaoka Hachimangu Kamakura",
+          web: "https://www.hachimangu.or.jp/en/",
+          pills: ["Komachi-dori stroll", "Tsurugaoka Hachimangu"],
+          notes: "Walk Komachi-dori and visit Tsurugaoka Hachimangu before heading to Higashi-Zushi.",
+          transit: "Walk Komachi-dori from the Yukinoshita lunch area up to Tsurugaoka Hachimangu, then walk back to Kamakura Station."
+        },
+        {
+          time: "1:45–2:45 PM JST",
+          sort: 13 * 60 + 45,
+          title: "Higashi-Zushi · family's old house",
+          venue: "Higashi-Zushi Station",
+          area: "Zushi",
+          address: "Higashi-Zushi Station, Zushi, Kanagawa",
+          maps: "Higashi-Zushi Station",
+          pills: ["JR Yokosuka Line", "~8 min · 2 stops", "Walk up the hill"],
+          notes: "Ride to Higashi-Zushi Station, then walk up the hill to visit the family's old house. No street address is listed here.",
+          transit: "JR Yokosuka Line Kamakura → Higashi-Zushi (~8 min, 2 stops). If the train terminates at Zushi, make a quick cross-platform hop to the connecting train."
+        },
+        {
+          time: "~3:00 PM JST",
+          sort: 15 * 60,
+          title: "Yokosuka Station · Verny Park & Dobuita Street",
+          venue: "Yokosuka Station",
           area: "Yokosuka",
-          address: "Yokosuka-Chuo Station, Yokosuka, Kanagawa",
-          maps: "Yokosuka-Chuo Station",
-          pills: ["Overnight bag", "Military ID"],
-          notes: "Pack an overnight bag. The New Sanno stay resumes Jan 1.",
-          transit: "Hiroo → Shinagawa by taxi, or Hibiya Line → Ebisu → JR Yamanote → Shinagawa. Then Keikyu Main Line Limited Express to Yokosuka-Chuo (~45–50 min). Walk ~15 min or short taxi to Yokosuka Naval Base main gate."
+          address: "Yokosuka Station, Yokosuka, Kanagawa",
+          maps: "Yokosuka Station Kanagawa",
+          pills: ["JR Yokosuka Line ~10 min", "Verny Park", "Dobuita Street"],
+          notes: "From Higashi-Zushi, ride to Yokosuka Station and stroll Verny Park and Dobuita Street. Optional: Yokosuka Port Market gelato, open until 6:00 PM Dec 31. Yokosuka Naval Port Cruise runs on the hour 11:00 AM–3:00 PM from Coaska Bayside Stores 2F if you arrive early. Memorial Ship Mikasa boarding is closed Dec 28–31; Mikasa Park is open.",
+          transit: "JR Yokosuka Line Higashi-Zushi → Yokosuka Station (~10 min). Walk from Yokosuka Station to Verny Park, Coaska Bayside, Dobuita Street, Mikasa Park, and Port Market."
         },
         {
           time: "4:00 PM JST",
           sort: 16 * 60,
-          title: "Check in · Navy Lodge Yokosuka",
+          title: "Check in · Navy Lodge Yokosuka · USNH Yokosuka",
           venue: "Navy Lodge Yokosuka",
           area: "Yokosuka Naval Base",
           address: HOTELS.navy.address,
@@ -307,42 +388,31 @@
           maps: HOTELS.navy.maps,
           web: HOTELS.navy.web,
           tel: HOTELS.navy.tel,
-          pills: ["Standard Room w/ Kitchen", "2 adults & 2 kids", "$125.00 USD leisure", "No cash accepted"],
-          notes: "Bring military ID. Check-in 4:00 PM JST, check-out 11:00 AM JST.",
+          pills: ["Bldg 4807", "$125.00 USD", "No cash accepted", "USNH Yokosuka"],
+          notes: "Check in at Navy Lodge Yokosuka, Building 4807, at 4:00 PM. Rate is $125.00 USD; no cash. Then walk to USNH Yokosuka (Naval Hospital) on base. Bring military ID. Check-out is 11:00 AM JST.",
           cancel: "Free cancel before 4:00 PM JST Dec 31.",
-          pay: "No cash accepted · $125.00 USD leisure rate.",
+          pay: "No cash accepted · $125.00 USD.",
+          transit: "Enter the base with military ID, check in at Navy Lodge Bldg 4807, then walk to USNH Yokosuka.",
           taxi: "navy",
           pii: "navy"
         },
         {
-          time: "6:00–8:00 PM JST",
+          time: "Dinner",
           sort: 18 * 60,
           title: "Dinner · Gorkha Palace Yokosuka",
           venue: "Gorkha Palace Yokosuka",
           area: "Otakicho · by Womble Gate",
-          address: "1F Juness Yokosuka, 1-21 Otakicho, Yokosuka, Kanagawa 238-0008",
+          address: "1-21 Otakicho, Yokosuka, Kanagawa 238-0008",
           addressJp: "〒238-0008\n神奈川県横須賀市大滝町1-21\nジュネス横須賀 1F",
           maps: "Gorkha Palace Yokosuka 1-21 Otakicho",
           web: "https://gorkhapalaceyokosuka.owst.jp/en/",
           tel: "046-874-8528",
-          pills: ["Nepalese & Indian", "1 min from Womble Gate", "Cards + Suica/PASMO"],
-          notes: "Nepalese and Indian dinner literally a 1-minute walk outside Yokosuka Naval Base Womble Gate. English menu and child-friendly.",
-          transit: "Walk out Womble Gate about 1 minute to Juness Yokosuka 1F. Keep military ID handy to re-enter the base.",
+          pills: ["1 min outside Womble Gate", "Open 11:00 AM–10:00 PM Dec 31", "Closed Jan 1"],
+          notes: "Dinner at Gorkha Palace Yokosuka, 1-21 Otakicho, about 1 minute outside Womble Gate. Open 11:00 AM–10:00 PM on Dec 31; closed Jan 1.",
+          transit: "Walk out Womble Gate about 1 minute. Keep military ID handy to re-enter the base.",
           pay: "Cards + Suica/PASMO accepted.",
-          tip: "Open 11:00 AM–10:00 PM. Open Dec 31; closed Jan 1.",
+          tip: "Open 11:00 AM–10:00 PM Dec 31. Closed Jan 1.",
           branch: { flavor: "backup", group: "dec31-yokosuka-dinner" }
-        },
-        {
-          time: "Evening",
-          sort: 19 * 60,
-          title: "New Year's Eve in Yokosuka",
-          venue: "Dobuita Street & Verny Park",
-          area: "Yokosuka",
-          address: "Dobuita Street, Yokosuka, Kanagawa",
-          maps: "Dobuita Street Yokosuka",
-          pills: ["Hatsumode", "Midnight temple bell"],
-          notes: "Walk Dobuita Street and Verny Park. Join midnight temple bells / Hatsumode if you want a local New Year start.",
-          transit: "Short taxi or walk from the base gate area; keep military ID handy to re-enter."
         }
       ]
     },
@@ -352,23 +422,50 @@
       short: "1",
       month: "Jan",
       title: "New Year's Day",
-      subtitle: "Yokosuka → Toyosu & Roppongi",
+      subtitle: "Yokohama Chinatown → teamLab Planets",
       stay: "The New Sanno",
       events: [
         {
-          time: "By 11:00 AM JST",
+          time: "9:00–9:30 AM JST",
+          sort: 9 * 60,
+          title: "Check out Navy Lodge · Keikyu + Minatomirai to Chinatown",
+          venue: "Navy Lodge Yokosuka",
+          area: "Yokosuka Naval Base",
+          address: HOTELS.navy.address,
+          addressJp: HOTELS.navy.addressJp,
+          maps: HOTELS.navy.maps,
+          web: HOTELS.navy.web,
+          tel: HOTELS.navy.tel,
+          pills: ["Checkout deadline 11:00 AM", "Overnight bags", "Military ID"],
+          notes: "Check out of Navy Lodge Yokosuka around 9:00–9:30 AM. Checkout deadline is 11:00 AM. Carry the overnight bags; big bags stay at The New Sanno. From Jan 1, 2027 JST, ANA carry-on power banks max out at 100Wh.",
+          transit: "Leave the base, then Keikyu + Minatomirai Line to Motomachi-Chukagai (~50 min) for Yokohama Chinatown.",
+          taxi: "navy",
+          pii: "navy"
+        },
+        {
+          time: "10:00 AM–12:30 PM JST",
           sort: 10 * 60,
-          title: "Check out Navy Lodge · back to Hiroo",
-          venue: "The New Sanno",
-          area: "Hiroo",
-          address: HOTELS.sanno.address,
-          addressJp: HOTELS.sanno.addressJp,
-          maps: HOTELS.sanno.maps,
-          web: HOTELS.sanno.web,
-          pills: ["ANA power-bank rule starts today", "Front desk cashless"],
-          notes: "Check out of Navy Lodge Yokosuka by 11:00 AM JST. Reconfirmed New Sanno arrival today. From Jan 1, 2027 JST, ANA carry-on power banks max out at 100Wh.",
-          transit: "Keikyu Line Yokosuka-Chuo → Shinagawa, then taxi or JR Yamanote → Ebisu → Hibiya Line → Hiroo. Drop bags at The New Sanno.",
-          taxi: "sanno"
+          title: "Yokohama Chinatown & early lunch",
+          venue: "Yokohama Sichuan Mapo",
+          area: "Motomachi-Chukagai · Chinatown",
+          address: "147 Yamashitacho, Naka-ku, Yokohama, Kanagawa 231-0023",
+          maps: "Yokohama Sichuan Mapo 147 Yamashitacho",
+          pills: ["Primary lunch", "Opens 10:30 AM–10:30 PM", "All 3 options open Jan 1"],
+          notes: "Walk Yokohama Chinatown after arriving at Motomachi-Chukagai. Primary lunch: Yokohama Sichuan Mapo, 147 Yamashitacho — opens earliest at 10:30 AM–10:30 PM; Sichuan dishes and xiaolongbao. Option 2: Keitokuchin, 190 Yamashitacho — confirmed open Jan 1 11:00 AM–10:00 PM; classic Sichuan spot (Mapo Tofu) with dim sum / xiaolongbao. Option 3: Houtenkaku, 192-15 Yamashitacho — opens 10:00 AM–10:00 PM; main-street steamed xiaolongbao and pan-fried yaki-shoronpo, a good snack stop before or after sit-down Sichuan lunch. Leave Chinatown by 12:30 PM for teamLab Planets.",
+          transit: "Motomachi-Chukagai Station is the Chinatown stop. Walk the main street and Ichiba-dori for the three lunch options.",
+          branch: { flavor: "backup", group: "jan1-chinatown-lunch" }
+        },
+        {
+          time: "12:30–2:00 PM JST",
+          sort: 12 * 60 + 30,
+          title: "Chinatown to teamLab Planets",
+          venue: "teamLab Planets TOKYO",
+          area: "Toyosu",
+          address: "6-1-16 Toyosu, Koto-ku, Tokyo",
+          maps: "teamLab Planets TOKYO 6-1-16 Toyosu",
+          pills: ["Leave Chinatown by 12:30 PM", "~60 min", "Paid"],
+          notes: "Recommended flow: leave Chinatown by 12:30 PM and go straight to teamLab Planets in Toyosu (~60 min, paid). Big bags are already at The New Sanno. Small daypacks fit teamLab's free lockers (23 × 34 × 37 cm). Larger overnight bags can use Toyosu Station coin lockers or teamLab's outdoor wire-lock stroller area. Plan B: eat right at 10:30 AM, leave Chinatown by 11:45 AM, drop bags at The New Sanno ~12:50 PM, then taxi ~20–25 min to teamLab Planets.",
+          transit: "Minatomirai / JR / Metro toward Toyosu, about 60 min. Plan B taxi from The New Sanno is ~20–25 min."
         },
         {
           time: "2:00 PM JST",
@@ -380,11 +477,27 @@
           maps: "teamLab Planets TOKYO 6-1-16 Toyosu",
           web: "https://teamlabplanets.dmm.com/en",
           pills: ["4 guests", "2 adults · 2 kids", "¥14,200 paid"],
-          notes: "Wear shorts or rollable pants — some exhibits are knee-deep water. Barefoot areas; lockers on site.",
-          transit: "Hibiya Line → Tsukiji / Shintomicho → Yurakucho Line → Toyosu. Or Yurikamome to Shin-Toyosu, 1 min walk. Taxi ~20 min.",
+          notes: "Wear shorts or rollable pants — some exhibits are knee-deep water. Barefoot areas. Free lockers fit small daypacks (23 × 34 × 37 cm). Larger overnight bags: Toyosu Station coin lockers or the outdoor wire-lock stroller area.",
+          transit: "Already in Toyosu after the 12:30 PM departure from Chinatown. Yurikamome to Shin-Toyosu is a 1 min walk.",
           pay: "Already paid.",
           tip: "Roll pants above the knee. Bring a small towel if you have one.",
           pii: "teamlab"
+        },
+        {
+          time: "~4:30 PM JST",
+          sort: 16 * 60 + 30,
+          title: "Check in · The New Sanno",
+          venue: "The New Sanno",
+          area: "Hiroo",
+          address: HOTELS.sanno.address,
+          addressJp: HOTELS.sanno.addressJp,
+          maps: HOTELS.sanno.maps,
+          web: HOTELS.sanno.web,
+          tel: HOTELS.sanno.tel,
+          pills: ["Check-in ~4:30 PM", "Freshen up", "Front desk cashless"],
+          notes: "Check into The New Sanno around 4:30 PM and freshen up. Big bags should already be at the hotel from Dec 31.",
+          transit: "From Toyosu: Yurakucho Line toward the Hibiya Line, or taxi to Hiroo.",
+          taxi: "sanno"
         },
         {
           time: "7:00 PM JST",
@@ -396,7 +509,7 @@
           maps: "Karaoke Pasela Roppongi 5-16-3 Roppongi",
           web: "https://www.pasela.co.jp/shop/roppongi/",
           pills: ["4 guests", "1-hr Standard room", "Pay at venue"],
-          notes: "Private karaoke room. Food and drinks available.",
+          notes: "Private karaoke room. Food and drinks available. Pay at the venue.",
           transit: "1 stop on Hibiya Line (Hiroo → Roppongi) or 5 min taxi.",
           pay: "Pay at venue.",
           pii: "karaoke"
@@ -645,9 +758,30 @@
     crossing: { name: "Shibuya Crossing", lat: 35.659522, lng: 139.700497, kind: "explore", maps: "Shibuya Crossing Tokyo" },
     shibuyaDinner: { name: "Shibuya walk-in dinner", lat: 35.660121, lng: 139.699490, kind: "dining", maps: "Shibuya Station Tokyo" },
     yokosukaChuo: { name: "Yokosuka-Chuo Station", lat: 35.278524, lng: 139.670386, kind: "transit", maps: "Yokosuka-Chuo Station" },
-    navy: { name: "Navy Lodge Yokosuka", lat: 35.300160, lng: 139.671262, kind: "hotel", maps: HOTELS.navy.maps },
-    gorkha: { name: "Gorkha Palace Yokosuka", lat: 35.283127, lng: 139.668785, kind: "dining", maps: "Gorkha Palace Yokosuka 1-21 Otakicho" },
-    dobuita: { name: "Dobuita Street & Verny Park", lat: 35.281885, lng: 139.665744, kind: "explore", maps: "Dobuita Street Yokosuka" },
+    kamakura: { name: "Kamakura Station", lat: 35.319003, lng: 139.5506805, kind: "transit", maps: "Kamakura Station Kanagawa" },
+    kotokuin: { name: "Great Buddha / Kotoku-in", lat: 35.3168482, lng: 139.5357212, kind: "explore", maps: "Kotoku-in Great Buddha Kamakura 4-2-28 Hase" },
+    hasedera: { name: "Hase-dera", lat: 35.3122687, lng: 139.5333092, kind: "explore", maps: "Hase-dera Kamakura" },
+    brisk: { name: "BRISK STAND KAMAKURA", lat: 35.322647, lng: 139.552887, kind: "dining", maps: "BRISK STAND KAMAKURA 1-5-37 Yukinoshita" },
+    goodMellows: { name: "Good Mellows", lat: 35.3078736, lng: 139.5335013, kind: "dining", maps: "Good Mellows 27-39 Sakanoshita Kamakura" },
+    factory: { name: "The Factory Kamakura", lat: 35.3226939, lng: 139.5525477, kind: "dining", maps: "The Factory Kamakura 1-5-38 Yukinoshita" },
+    kuaaina: { name: "KUA'AINA Kamakura", lat: 35.3108799, lng: 139.5468059, kind: "dining", maps: "KUA AINA Kamakura 4-3-9 Yuigahama" },
+    komachi: { name: "Komachi-dori", lat: 35.3207763, lng: 139.5519605, kind: "explore", maps: "Komachi-dori Kamakura" },
+    tsurugaoka: { name: "Tsurugaoka Hachimangu", lat: 35.3251836, lng: 139.5561787, kind: "explore", maps: "Tsurugaoka Hachimangu Kamakura" },
+    higashiZushi: { name: "Higashi-Zushi Station", lat: 35.2988167, lng: 139.6016477, kind: "transit", maps: "Higashi-Zushi Station" },
+    yokosukaStation: { name: "Yokosuka Station", lat: 35.2841570, lng: 139.6552299, kind: "transit", maps: "Yokosuka Station Kanagawa" },
+    verny: { name: "Verny Park", lat: 35.2834283, lng: 139.6589781, kind: "explore", maps: "Verny Park Yokosuka" },
+    dobuita: { name: "Dobuita Street", lat: 35.2818854, lng: 139.6657539, kind: "explore", maps: "Dobuita Street Yokosuka" },
+    portMarket: { name: "Yokosuka Port Market", lat: 35.2830115, lng: 139.6756985, kind: "explore", maps: "Yokosuka Port Market" },
+    coaska: { name: "Coaska Bayside / Naval Port Cruise", lat: 35.2829837, lng: 139.6622133, kind: "explore", maps: "Coaska Bayside Stores Yokosuka" },
+    mikasa: { name: "Mikasa Park", lat: 35.2853818, lng: 139.6740469, kind: "explore", maps: "Mikasa Park Yokosuka" },
+    navy: { name: "Navy Lodge Yokosuka", lat: 35.3001603, lng: 139.6712624, kind: "hotel", maps: HOTELS.navy.maps },
+    usnh: { name: "USNH Yokosuka", lat: 35.2866922, lng: 139.6712784, kind: "explore", maps: "US Naval Hospital Yokosuka" },
+    gorkha: { name: "Gorkha Palace Yokosuka", lat: 35.2831271, lng: 139.6687852, kind: "dining", maps: "Gorkha Palace Yokosuka 1-21 Otakicho" },
+    chukagai: { name: "Motomachi-Chukagai Station", lat: 35.4421165, lng: 139.6509129, kind: "transit", maps: "Motomachi-Chukagai Station Yokohama" },
+    chinatown: { name: "Yokohama Chinatown", lat: 35.4426638, lng: 139.6451907, kind: "explore", maps: "Yokohama Chinatown" },
+    sichuanMapo: { name: "Yokohama Sichuan Mapo", lat: 35.443027, lng: 139.645950, kind: "dining", maps: "Yokohama Sichuan Mapo 147 Yamashitacho" },
+    keitokuchin: { name: "Keitokuchin", lat: 35.4427419, lng: 139.6463743, kind: "dining", maps: "Keitokuchin 190 Yamashitacho Yokohama" },
+    houtenkaku: { name: "Houtenkaku", lat: 35.4434696, lng: 139.6467671, kind: "dining", maps: "Houtenkaku 192-15 Yamashitacho Yokohama" },
     teamlab: { name: "teamLab Planets TOKYO", lat: 35.649380, lng: 139.789728, kind: "booked", maps: "teamLab Planets TOKYO 6-1-16 Toyosu" },
     karaoke: { name: "Karaoke Pasela Roppongi", lat: 35.661827, lng: 139.735347, kind: "booked", maps: "Karaoke Pasela Roppongi 5-16-3 Roppongi" },
     fukagawa: { name: "Fukagawa Edo Museum", lat: 35.681052, lng: 139.800548, kind: "explore", maps: "Fukagawa Edo Museum 1-3-28 Shirakawa Koto-ku" },
@@ -699,35 +833,75 @@
     "2026-12-31": {
       label: "Dec 31",
       stops: [
-        { place: "sanno", time: "Morning", note: "Check out with overnight bag" },
-        { place: "yokosukaChuo", time: "Midday", note: "Keikyu Limited Express" },
-        { place: "navy", time: "4:00 PM JST", note: "Navy Lodge check-in" },
-        { place: "gorkha", time: "6:00 PM JST", note: "Dinner by Womble Gate" },
-        { place: "dobuita", time: "Evening", note: "NYE walk and temple bells" },
+        { place: "sanno", time: "8:30 AM JST", note: "Check out · leave big bags" },
+        { place: "kamakura", time: "~10:00 AM JST", note: "JR Yokosuka Line from Shinagawa" },
+        { place: "kotokuin", time: "10:00 AM JST", note: "Great Buddha · Enoden to Hase" },
+        { place: "hasedera", time: "Late morning", note: "Optional Hase-dera" },
+        { place: "goodMellows", time: "Lunch option 2", note: "Near Hase · cash only" },
+        { place: "kuaaina", time: "NYE backup", note: "Confirmed open Dec 31 · cards" },
+        { place: "brisk", time: "Lunch primary", note: "Before 1:00 PM · cash" },
+        { place: "factory", time: "Lunch option 3", note: "Next door to BRISK STAND" },
+        { place: "komachi", time: "1:00 PM JST", note: "Komachi-dori stroll" },
+        { place: "tsurugaoka", time: "1:15 PM JST", note: "Tsurugaoka Hachimangu" },
+        { place: "higashiZushi", time: "1:45 PM JST", note: "Walk up the hill to the old house" },
+        { place: "yokosukaStation", time: "~3:00 PM JST", note: "JR Yokosuka Line ~10 min" },
+        { place: "verny", time: "Afternoon", note: "Verny Park stroll" },
+        { place: "coaska", time: "If early", note: "Naval Port Cruise 11:00 AM–3:00 PM" },
+        { place: "dobuita", time: "Afternoon", note: "Dobuita Street" },
+        { place: "mikasa", time: "Afternoon", note: "Park open · ship boarding closed" },
+        { place: "portMarket", time: "Until 6:00 PM", note: "Optional gelato" },
+        { place: "navy", time: "4:00 PM JST", note: "Navy Lodge Bldg 4807 check-in" },
+        { place: "usnh", time: "After check-in", note: "USNH Yokosuka on base" },
+        { place: "gorkha", time: "Dinner", note: "1 min outside Womble Gate" },
         { place: "navy", time: "Night", note: "Back on base" }
       ],
       legs: [
-        { hop: "1 → 2", text: "Taxi + Keikyu ~70m" },
-        { hop: "2 → 3", text: "Walk or taxi ~15m" },
-        { hop: "3 → 4", text: "Walk out Womble Gate ~8m" },
-        { hop: "4 → 5", text: "Walk ~6m" },
-        { hop: "5 → 6", text: "Walk back to base ~10m" }
+        { hop: "1 → 2", text: "Taxi/JR to Shinagawa + JR Yokosuka ~70m" },
+        { hop: "2 → 3", text: "Enoden to Hase ~5m" },
+        { hop: "3 → 4", text: "Walk ~8m" },
+        { hop: "4 → 5", text: "Walk ~5m" },
+        { hop: "5 → 6", text: "Walk or Enoden ~15m" },
+        { hop: "6 → 7", text: "Walk or Enoden ~12m" },
+        { hop: "7 → 8", text: "Next door" },
+        { hop: "8 → 9", text: "Walk ~3m" },
+        { hop: "9 → 10", text: "Walk ~8m" },
+        { hop: "10 → 11", text: "JR Yokosuka ~8m" },
+        { hop: "11 → 12", text: "JR Yokosuka ~10m" },
+        { hop: "12 → 13", text: "Walk ~8m" },
+        { hop: "13 → 14", text: "Walk ~5m" },
+        { hop: "14 → 15", text: "Walk ~6m" },
+        { hop: "15 → 16", text: "Walk ~10m" },
+        { hop: "16 → 17", text: "Walk ~5m" },
+        { hop: "17 → 18", text: "Taxi or bus/walk to base" },
+        { hop: "18 → 19", text: "Walk on base" },
+        { hop: "19 → 20", text: "Walk out Womble Gate" },
+        { hop: "20 → 21", text: "Walk back to base" }
       ]
     },
     "2027-01-01": {
       label: "Jan 1",
       stops: [
-        { place: "navy", time: "By 11:00 AM JST", note: "Check out Navy Lodge" },
-        { place: "sanno", time: "Midday", note: "Drop bags in Hiroo" },
+        { place: "navy", time: "9:00 AM JST", note: "Check out Navy Lodge" },
+        { place: "chukagai", time: "~10:00 AM JST", note: "Keikyu + Minatomirai ~50 min" },
+        { place: "chinatown", time: "10:00 AM JST", note: "Yokohama Chinatown" },
+        { place: "sichuanMapo", time: "Lunch primary", note: "Opens 10:30 AM" },
+        { place: "keitokuchin", time: "Lunch option 2", note: "Open Jan 1 11:00 AM" },
+        { place: "houtenkaku", time: "Lunch option 3", note: "Xiaolongbao from 10:00 AM" },
         { place: "teamlab", time: "2:00 PM JST", note: "Booked · water exhibits" },
+        { place: "sanno", time: "~4:30 PM JST", note: "Check in and freshen up" },
         { place: "karaoke", time: "7:00 PM JST", note: "Private karaoke room" },
         { place: "sanno", time: "Evening", note: "Back to The New Sanno" }
       ],
       legs: [
-        { hop: "1 → 2", text: "Keikyu + JR/Hibiya ~80m" },
-        { hop: "2 → 3", text: "Hibiya + Yurakucho ~40m" },
-        { hop: "3 → 4", text: "Train or taxi ~35m" },
-        { hop: "4 → 5", text: "Hibiya 1 stop or taxi ~10m" }
+        { hop: "1 → 2", text: "Keikyu + Minatomirai ~50m" },
+        { hop: "2 → 3", text: "Walk ~8m" },
+        { hop: "3 → 4", text: "Walk ~3m" },
+        { hop: "4 → 5", text: "Walk ~2m" },
+        { hop: "5 → 6", text: "Walk ~2m" },
+        { hop: "6 → 7", text: "Train ~60m" },
+        { hop: "7 → 8", text: "Train or taxi ~35m" },
+        { hop: "8 → 9", text: "Hibiya 1 stop or taxi ~10m" },
+        { hop: "9 → 10", text: "Hibiya 1 stop or taxi ~10m" }
       ]
     },
     "2027-01-02": {
@@ -875,6 +1049,17 @@
       ]
     },
     {
+      id: "dec31-kamakura-lunch",
+      dayId: "2026-12-31",
+      title: "Dec 31 · Kamakura lunch options",
+      why: "Primary is BRISK STAND KAMAKURA. Use these if the line is long or you want a Hase-side or cards-accepted backup. Garden House Kamakura and Latteria BeBe are closed Dec 31–Jan 1.",
+      items: [
+        { name: "Good Mellows", walk: "27-39 Sakanoshita · near Hase Station / Great Buddha", maps: "Good Mellows 27-39 Sakanoshita Kamakura", note: "California surf-shack charcoal-grilled burgers and hot dogs. Regular Thu 10:30 AM–6:30 PM, cash only. Check NYE hours day-of." },
+        { name: "The Factory Kamakura", walk: "1-5-38 Yukinoshita · next door to BRISK STAND", maps: "The Factory Kamakura 1-5-38 Yukinoshita", note: "American/Southwestern burgers, tacos, and hearty plates. Thu 11:00 AM–7:00 PM." },
+        { name: "KUA'AINA Kamakura", walk: "4-3-9 Yuigahama 2F", maps: "KUA AINA Kamakura 4-3-9 Yuigahama", note: "Confirmed-open NYE backup. Officially open Dec 31 10:00 AM–6:00 PM, L.O. 5:30 PM. Cards accepted." }
+      ]
+    },
+    {
       id: "dec31-yokosuka-dinner",
       dayId: "2026-12-31",
       title: "Dec 31 · Yokosuka dinner backup",
@@ -883,6 +1068,27 @@
         { name: "Tsunami", walk: "Dobuita Street, ~8 min from Womble Gate", maps: "Tsunami Dobuita Street Yokosuka", note: "Famous Yokosuka Navy burgers." },
         { name: "Honey Bee", walk: "Classic diner near the base gate", maps: "Honey Bee Yokosuka", note: "Reliable diner plates." },
         { name: "Coaska Bayside Stores", walk: "Mall dining ~5 min from the base gate", maps: "Coaska Bayside Stores Yokosuka", note: "Super reliable on NYE." }
+      ]
+    },
+    {
+      id: "jan1-chinatown-lunch",
+      dayId: "2027-01-01",
+      title: "Jan 1 · Yokohama Chinatown lunch options",
+      why: "All three are open Jan 1. Primary is Yokohama Sichuan Mapo, which opens earliest at 10:30 AM.",
+      items: [
+        { name: "Keitokuchin", walk: "190 Yamashitacho · Ichiba-dori", maps: "Keitokuchin 190 Yamashitacho Yokohama", note: "Confirmed open Jan 1 11:00 AM–10:00 PM. Classic authentic Sichuan spot (Mapo Tofu) with dim sum / xiaolongbao." },
+        { name: "Houtenkaku", walk: "192-15 Yamashitacho · main street", maps: "Houtenkaku 192-15 Yamashitacho Yokohama", note: "Opens 10:00 AM–10:00 PM. Steamed xiaolongbao and pan-fried yaki-shoronpo. Good snack stop before or after sit-down Sichuan lunch." }
+      ]
+    },
+    {
+      id: "jan1-teamlab-bags",
+      dayId: "2027-01-01",
+      title: "Jan 1 · teamLab bag Plan B",
+      why: "Recommended flow is Chinatown until 12:30 PM, then straight to teamLab Planets with overnight bags. Use Plan B if you want a New Sanno bag drop first.",
+      items: [
+        { name: "Plan B · New Sanno bag drop first", walk: "Eat at 10:30 AM, leave Chinatown by 11:45 AM", maps: "The New Sanno 4-12-20 Minami-Azabu Minato-ku Tokyo", note: "Drop bags at The New Sanno ~12:50 PM, then taxi ~20–25 min to teamLab Planets." },
+        { name: "Toyosu Station coin lockers", walk: "At Toyosu Station before teamLab", maps: "Toyosu Station Tokyo", note: "Use for larger overnight bags. teamLab free lockers fit 23 × 34 × 37 cm daypacks." },
+        { name: "teamLab outdoor wire-lock stroller area", walk: "At teamLab Planets", maps: "teamLab Planets TOKYO 6-1-16 Toyosu", note: "Larger overnight bags can use this outdoor wire-lock area if lockers are full." }
       ]
     },
     {
@@ -927,6 +1133,8 @@
     "ANA: 2 free checked bags per person, 50 lb / 23 kg each",
     "ANA from Jan 1, 2027 JST: carry-on power bank max 100Wh",
     "Suica or PASMO in Apple Wallet, plus a little cash",
+    "Dec 31 Kamakura lunch: cash for BRISK STAND and Good Mellows",
+    "Dec 31: leave big bags at The New Sanno; overnight bags only",
     "teamLab: shorts or rollable pants for knee-deep water exhibits",
     "Cashless cards that work in Japan; New Sanno front desk is cashless",
     "Navy Lodge Yokosuka: no cash accepted",
@@ -1353,7 +1561,10 @@
         <p><strong>Home base:</strong> Hiroo Station, Tokyo Metro Hibiya Line. The New Sanno is about a 7 min walk.</p>
         <p><strong>Narita Express N'EX:</strong> Narita ↔ Tokyo / Shinagawa, about 60 min. Useful Dec 30 morning and Jan 5 evening.</p>
         <p><strong>Keisei Skyliner:</strong> Narita ↔ Ueno, then Hibiya Line to Hiroo.</p>
-        <p><strong>Keikyu Line:</strong> Shinagawa ↔ Yokosuka-Chuo, Limited Express about 45–50 min.</p>
+        <p><strong>Keikyu Line:</strong> Shinagawa ↔ Yokosuka-Chuo, Limited Express about 45–50 min. Jan 1 continues toward Yokohama for the Minatomirai Line.</p>
+        <p><strong>JR Yokosuka Line:</strong> Shinagawa → Kamakura about 50 min on Dec 31. Then Kamakura → Higashi-Zushi about 8 min, and Higashi-Zushi → Yokosuka about 10 min. If a train terminates at Zushi, hop cross-platform.</p>
+        <p><strong>Enoden:</strong> Kamakura ↔ Hase for the Great Buddha. Use the train on Dec 31–Jan 3; NYE road closures around Kotoku-in make buses and taxis unreliable.</p>
+        <p><strong>Minatomirai Line:</strong> Connect from Keikyu for Motomachi-Chukagai and Yokohama Chinatown on Jan 1, about 50 min from Yokosuka.</p>
         <p><strong>JR Keiyo Line:</strong> Hatchobori → Maihama for Tokyo Disneyland. From Hiroo, Hibiya Line to Hatchobori first.</p>
         <p><strong>Suica / PASMO:</strong> Add to Apple Wallet before landing if you can. Tap in/out on JR, Metro, and Keikyu. Keep a backup card or cash for lockers and small shops.</p>
       </section>
@@ -1752,7 +1963,11 @@
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="dec30-harajuku-lunch">Harajuku Plan B</button>`);
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="dec30-shibuya-dinner">Shibuya Plan B</button>`);
     } else if (dayId === "2026-12-31") {
+      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="dec31-kamakura-lunch">Kamakura lunch Plan B</button>`);
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="dec31-yokosuka-dinner">Yokosuka dinner Plan B</button>`);
+    } else if (dayId === "2027-01-01") {
+      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan1-chinatown-lunch">Chinatown lunch Plan B</button>`);
+      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan1-teamlab-bags">teamLab bag Plan B</button>`);
     } else if (dayId === "2027-01-02") {
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan2-fukagawa">Fukagawa Plan B</button>`);
     } else if (dayId === "2027-01-03") {
