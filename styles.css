@@ -479,20 +479,47 @@ body {
   font-size: 22px;
   font-weight: 800;
 }
-.pin-dots {
+.pin-mask {
+  min-height: 56px;
+  margin: 12px 0 4px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
   display: flex;
+  align-items: center;
   justify-content: center;
-  gap: 10px;
-  margin: 12px 0;
+  overflow: hidden;
 }
-.pin-dots i {
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  border: 2px solid var(--ink);
+.pin-mask-placeholder {
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.pin-mask-dots {
   display: block;
+  max-width: 100%;
+  color: var(--ink);
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  line-height: 1;
+  text-align: center;
+  overflow-wrap: anywhere;
 }
-.pin-dots i.on { background: var(--ink); }
+.pin-key-aux {
+  font-size: 16px;
+  letter-spacing: 0.02em;
+}
+.pin-actions {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 8px;
+  margin-top: 12px;
+}
+.pin-unlock { width: 100%; }
+.pin-actions .btn { width: 100%; }
 .shake { animation: shake 0.35s linear; }
 @keyframes shake {
   25% { transform: translateX(-6px); }
