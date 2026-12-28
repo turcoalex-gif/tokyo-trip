@@ -14,7 +14,12 @@
     theme: "jtc.theme",
     unlock: "jtc.unlock.v1",
     rate: "jtc.fxrate",
-    checks: "jtc.checks"
+    checks: "jtc.checks",
+    hunt: "jtc.hunt.v2",
+    huntKid: "jtc.hunt.kid",
+    shop: "jtc.shop.v1",
+    shopCustom: "jtc.shop.custom.v1",
+    weather: "jtc.weather.live.v1"
   };
 
   const HOTELS = {
@@ -792,7 +797,11 @@
     disney: { name: "Tokyo Disneyland", lat: 35.635292, lng: 139.879639, kind: "booked", maps: "Tokyo Disneyland 1-1 Maihama Urayasu" },
     capyba: { name: "cafe capyba ASAKUSA", lat: 35.717633, lng: 139.791975, kind: "booked", maps: "cafe capyba ASAKUSA 1-1-4 Senzoku Taito Tokyo" },
     pokemonDx: { name: "Pokémon Center Tokyo DX", lat: 35.680535, lng: 139.774413, kind: "explore", maps: "Pokemon Center Tokyo DX Nihombashi Takashimaya" },
-    hpcafe: { name: "Harry Potter Cafe Tokyo", lat: 35.672775, lng: 139.736026, kind: "booked", maps: "Harry Potter Cafe Tokyo Akasaka Biz Tower" }
+    hpcafe: { name: "Harry Potter Cafe Tokyo", lat: 35.672775, lng: 139.736026, kind: "booked", maps: "Harry Potter Cafe Tokyo Akasaka Biz Tower" },
+    hasegawa: { name: "Liquors Hasegawa", lat: 35.679859, lng: 139.769608, kind: "explore", maps: "Liquors Hasegawa Yaesu Underground 2-1 Yaesu Chuo-ku Tokyo" },
+    shinanoya: { name: "Shinanoya Dogenzaka", lat: 35.656896, lng: 139.695824, kind: "explore", maps: "Shinanoya Dogenzaka 1-19-11 Dogenzaka Shibuya" },
+    liquorShibuya: { name: "Liquor Mountain SHIBUYA313", lat: 35.661318, lng: 139.697819, kind: "explore", maps: "Liquor Mountain SHIBUYA313 31-3 Udagawacho Shibuya" },
+    liquorGinza: { name: "Liquor Mountain Ginza 777", lat: 35.669144, lng: 139.762023, kind: "explore", maps: "Liquor Mountain Ginza 777 7-7-7 Ginza Chuo-ku Tokyo" }
   };
 
   const ROUTES = {
@@ -816,6 +825,8 @@
         { place: "pokemonShibuya", time: "4:00 PM JST", note: "PARCO 6F walk-in" },
         { place: "crossing", time: "4:40 PM JST", note: "Shibuya Crossing" },
         { place: "shibuyaDinner", time: "5:15 PM JST", note: "Walk-in dinner" },
+        { place: "shinanoya", time: "Optional evening", note: "Whiskey · Dogenzaka" },
+        { place: "liquorShibuya", time: "Optional evening", note: "Whiskey · Center Gai, open late" },
         { place: "sanno", time: "6:45 PM JST", note: "Evening room check-in" }
       ],
       legs: [
@@ -827,7 +838,9 @@
         { hop: "6 → 7", text: "Walk or JR ~25m" },
         { hop: "7 → 8", text: "Walk ~5m" },
         { hop: "8 → 9", text: "Walk ~5m" },
-        { hop: "9 → 10", text: "JR + Hibiya ~30m" }
+        { hop: "9 → 10", text: "Walk ~6m" },
+        { hop: "10 → 11", text: "Walk ~5m" },
+        { hop: "11 → 12", text: "JR + Hibiya ~30m" }
       ]
     },
     "2026-12-31": {
@@ -952,6 +965,8 @@
         { place: "sanno", time: "Morning", note: "Check out, leave bags" },
         { place: "capyba", time: "11:00 AM JST", note: "Capybara café" },
         { place: "pokemonDx", time: "Midday", note: "Nihombashi souvenir stop" },
+        { place: "hasegawa", time: "After Pokémon", note: "Whiskey · Yaesu underground, ~5 min walk" },
+        { place: "liquorGinza", time: "Optional", note: "Whiskey · Ginza 777 if time allows" },
         { place: "hpcafe", time: "2:00 PM JST", note: "Booked café" },
         { place: "sanno", time: "Late afternoon", note: "Pick up bags" },
         { place: "nrt", time: "~5:00 PM JST", note: "ANA check-in, fly home" }
@@ -959,9 +974,11 @@
       legs: [
         { hop: "1 → 2", text: "Hibiya + Ginza ~40m" },
         { hop: "2 → 3", text: "Toei Asakusa ~15m" },
-        { hop: "3 → 4", text: "Ginza or Chiyoda ~15m" },
-        { hop: "4 → 5", text: "Taxi ~10m" },
-        { hop: "5 → 6", text: "N'EX or limousine ~70m" }
+        { hop: "3 → 4", text: "Walk ~5m" },
+        { hop: "4 → 5", text: "Walk or Metro ~15m" },
+        { hop: "5 → 6", text: "Ginza or Chiyoda ~15m" },
+        { hop: "6 → 7", text: "Taxi ~10m" },
+        { hop: "7 → 8", text: "N'EX or limousine ~70m" }
       ]
     }
   };
@@ -1019,7 +1036,11 @@
     { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Nakamise menchi-katsu", why: "Classic Asakusa street croquette — a beloved savory bite on the temple approach.", walk: "On Nakamise-dori", maps: "Nakamise menchi katsu Asakusa" },
     { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Daikokuya Tempura", why: "Old-school Asakusa tempura, a classic sit-down lunch near Senso-ji.", walk: "Near Senso-ji / Kaminarimon", maps: "Daikokuya Tempura Asakusa" },
     { area: "Asakusa", tags: ["Tech"], name: "Asakusa Hanayashiki", why: "Japan's oldest retro amusement park, right beside Senso-ji.", walk: "2 min from Senso-ji", maps: "Asakusa Hanayashiki" },
-    { area: "Asakusa", tags: ["Tech"], name: "Don Quijote Asakusa", why: "Four floors of gadgets, toys, and snacks.", walk: "Near Asakusa Station", maps: "Don Quijote Asakusa" }
+    { area: "Asakusa", tags: ["Tech"], name: "Don Quijote Asakusa", why: "Four floors of gadgets, toys, and snacks.", walk: "Near Asakusa Station", maps: "Don Quijote Asakusa" },
+    { area: "Shibuya", tags: ["Whiskey"], name: "Shinanoya Dogenzaka", why: "Independent Scotch and Japanese whisky shop at 1-19-11 Dogenzaka. Tax-Free available. Handy on the Dec 30 Shibuya evening.", walk: "About 3 min from Shibuya Mark City Dogenzaka exit", maps: "Shinanoya Dogenzaka 1-19-11 Dogenzaka Shibuya", place: "shinanoya" },
+    { area: "Shibuya", tags: ["Whiskey"], name: "Liquor Mountain SHIBUYA313", why: "Center Gai whisky shop, open late. Tax-Free counter. Easy add-on after Pokémon Center or dinner.", walk: "31-3 Udagawacho, Center Gai", maps: "Liquor Mountain SHIBUYA313 31-3 Udagawacho Shibuya", place: "liquorShibuya" },
+    { area: "Tokyo Station", tags: ["Whiskey"], name: "Liquors Hasegawa", why: "Yaesu Underground main store at 2-1 Yaesu. Paid tasting pours and a huge Scotch and Japanese whisky wall. About 5 min from Pokémon Center Tokyo DX on Jan 5. Normal hours from Jan 3; closed Jan 1.", walk: "Yaesu Underground, JR Tokyo Station Yaesu side", maps: "Liquors Hasegawa Yaesu Underground 2-1 Yaesu Chuo-ku Tokyo", place: "hasegawa" },
+    { area: "Ginza", tags: ["Whiskey"], name: "Liquor Mountain Ginza 777", why: "About 800 whiskies, tastings from ¥100, and a Tax-Free counter at 7-7-7 Ginza. Optional if the Jan 5 schedule has slack.", walk: "Ginza 7-chome, short hop from Nihombashi or Akasaka", maps: "Liquor Mountain Ginza 777 7-7-7 Ginza Chuo-ku Tokyo", place: "liquorGinza" }
   ];
 
   const BACKUPS = [
@@ -1145,6 +1166,127 @@
     "Kids layers for late December / early January evenings"
   ];
 
+  const DAY_CASH = {
+    "2026-12-29": {
+      headline: "Hotel Nikko Narita ¥40,200 at checkout · card OK",
+      detail: "Pay at checkout. Card is fine. Keep a little cash for Narita snacks and lockers.",
+      cash: false
+    },
+    "2026-12-30": {
+      headline: "Cash needed ~¥25,000",
+      detail: "mipig cafe harajuku ¥19,800 is cash only, no card. Also bring cash for Harajuku snacks and shrine coins. The New Sanno front desk is strictly cashless.",
+      cash: true
+    },
+    "2026-12-31": {
+      headline: "Cash needed ~¥15,000–¥20,000",
+      detail: "BRISK STAND KAMAKURA and Good Mellows are cash. Also Komachi-dori snacks and Kotoku-in / Hase-dera admission. Navy Lodge Yokosuka ($125 USD) is strictly no cash. Gorkha Palace dinner takes card or cash.",
+      cash: true
+    },
+    "2027-01-01": {
+      headline: "Cash needed ~¥10,000–¥15,000",
+      detail: "Yokohama Chinatown street snacks and dumplings, plus coin lockers if used. teamLab Planets is already paid. Karaoke Pasela Roppongi is pay at venue, card OK. The New Sanno is cashless.",
+      cash: true
+    },
+    "2027-01-02": {
+      headline: "Small cash handy · Gonpachi is cashless",
+      detail: "Fukagawa Edo Museum walk-in admission is easier with small cash. Gonpachi Nishi-Azabu is strictly cashless.",
+      cash: true
+    },
+    "2027-01-03": {
+      headline: "Cash ~¥5,000–¥8,000",
+      detail: "Samurai Ninja Museum and Sumo Club are already paid. Bring cash for Senso-ji / Nakamise-dori snacks and omikuji.",
+      cash: true
+    },
+    "2027-01-04": {
+      headline: "Tokyo Disneyland · card / Apple Pay / app",
+      detail: "Park tickets are already paid. Use card, Apple Pay, or Disney Mobile Order. Keep small cash for popcorn and coin lockers.",
+      cash: false
+    },
+    "2027-01-05": {
+      headline: "cafe capyba ASAKUSA ¥9,200 · have cash ready",
+      detail: "Pay at the café; have cash ready just in case. Harry Potter Cafe is auto-charged. Pokémon Center DX and airport tax-free: card + passport.",
+      cash: true
+    }
+  };
+
+  const WEATHER_CACHE = {
+    "2026-12-29": { place: "Narita / Tokyo", sky: "Clear", loC: 0, hiC: 10, loF: 32, hiF: 50, rain: 0, tip: "Cool arrival evening; pack a light jacket." },
+    "2026-12-30": { place: "Tokyo", sky: "Clear", loC: 2, hiC: 9, loF: 36, hiF: 48, rain: 0, tip: "Clear and cool; layers for Harajuku and Shibuya." },
+    "2026-12-31": { place: "Kamakura / Yokosuka", sky: "Rain", loC: 4, hiC: 12, loF: 39, hiF: 54, rain: 78, tip: "Pack umbrellas and rain jackets." },
+    "2027-01-01": { place: "Yokosuka / Yokohama / Tokyo", sky: "Rain", loC: 4, hiC: 15, loF: 39, hiF: 59, rain: 91, tip: "Rain gear; teamLab is indoors. Tokyo 2–16°C, 88% rain." },
+    "2027-01-02": { place: "Tokyo", sky: "Clear", loC: -1, hiC: 8, loF: 30, hiF: 46, rain: 0, tip: "Coldest morning; warm layers." },
+    "2027-01-03": { place: "Tokyo", sky: "Mostly Clear", loC: 1, hiC: 8, loF: 34, hiF: 46, rain: 0, tip: "Cool temple day; bring a warm layer." },
+    "2027-01-04": { place: "Tokyo Disneyland", sky: "Clear", loC: 1, hiC: 11, loF: 34, hiF: 52, rain: 0, tip: "Sunny park day, cold after sunset." },
+    "2027-01-05": { place: "Tokyo", sky: "Mostly Cloudy", loC: 2, hiC: 10, loF: 36, hiF: 50, rain: 0, tip: "Mild last day; keep a compact umbrella handy." }
+  };
+
+  const WEATHER_POINTS = {
+    "2026-12-29": { lat: 35.772, lng: 140.393 },
+    "2026-12-30": { lat: 35.660, lng: 139.700 },
+    "2026-12-31": { lat: 35.319, lng: 139.550 },
+    "2027-01-01": { lat: 35.444, lng: 139.638 },
+    "2027-01-02": { lat: 35.681, lng: 139.767 },
+    "2027-01-03": { lat: 35.715, lng: 139.797 },
+    "2027-01-04": { lat: 35.632, lng: 139.880 },
+    "2027-01-05": { lat: 35.681, lng: 139.767 }
+  };
+
+  const STATION_EXITS = {
+    sanno: "Hiroo Station Exit 1 or 2",
+    mipig: "Meiji-Jingumae Exit 5 / JR Harajuku Takeshita Exit",
+    pokemonShibuya: "Shibuya Hachiko Exit",
+    teamlab: "Yurikamome Shin-Toyosu North Exit",
+    karaoke: "Roppongi Exit 3/5",
+    fukagawa: "Kiyosumi-Shirakawa Exit A3",
+    samurai: "Asakusa Exit 1 or A4",
+    sensoji: "Asakusa Exit 1 or A4",
+    pokemonDx: "Nihombashi Exit B2 / Tokyo Station Yaesu North",
+    hpcafe: "Akasaka Exit 3a"
+  };
+
+  const HUNT_KIDS = [
+    { id: "colette", name: "Colette" },
+    { id: "beckett", name: "Beckett" }
+  ];
+
+  const HUNT_ITEMS = [
+    "Ride the Enoden train in Kamakura",
+    "Spot a Pikachu (Pokémon Center or street)",
+    "Try a gachapon capsule machine",
+    "Eat a hot soup dumpling in Chinatown",
+    "Try melonpan or a konbini onigiri",
+    "Ring a temple/shrine bell and draw an omikuji fortune",
+    "Walk across Shibuya Crossing",
+    "Spot Mt. Fuji (train, plane, or clear morning)",
+    "Meet a micro pig at mipig cafe",
+    "Meet a capybara at cafe capyba",
+    "Ride the Disney Resort Line monorail",
+    "Sing a song at Karaoke Pasela"
+  ];
+
+  const SHOP_GROUPS = [
+    {
+      id: "pokemon",
+      title: "Pokémon / Beckett",
+      items: ["Pokémon Center exclusive plush", "Pokémon card pack or starter set", "Pikachu snack or stationery"]
+    },
+    {
+      id: "fashion",
+      title: "Harajuku & Fashion / Caroline & Colette",
+      items: ["Takeshita Street accessory", "Harajuku fashion find", "Cute socks or hair clip"]
+    },
+    {
+      id: "snacks",
+      title: "Snacks & Omiyage",
+      items: ["Tokyo Banana or regional kit", "Nakamise ningyo-yaki", "Konbini snack box for the flight"]
+    },
+    {
+      id: "whiskey",
+      title: "Whiskey / Alex",
+      items: ["Cask-strength Islay", "Sherry-cask Scotch", "Japanese whisky bottle"]
+    }
+  ];
+
   const state = {
     view: "today",
     dayId: null,
@@ -1156,7 +1298,9 @@
     exploreFlavor: "nearby",
     exploreArea: "all",
     exploreTag: "all",
-    backupFocus: null
+    backupFocus: null,
+    weatherLive: JSON.parse(localStorage.getItem(STORE.weather) || "null"),
+    huntKid: localStorage.getItem(STORE.huntKid) === "beckett" ? "beckett" : "colette"
   };
 
   let routeMap = null;
@@ -1168,6 +1312,45 @@
 
   function mapsUrl(q) {
     return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+  }
+
+  function placeByMaps(q) {
+    if (!q) return null;
+    return Object.values(PLACES).find((p) => p.maps === q) || null;
+  }
+
+  function eventPlaceId(ev) {
+    if (!ev) return "";
+    if (ev.place && PLACES[ev.place]) return ev.place;
+    return Object.keys(PLACES).find((id) => PLACES[id].maps === ev.maps) || "";
+  }
+
+  function eventPlace(ev) {
+    const id = eventPlaceId(ev);
+    return id ? PLACES[id] : null;
+  }
+
+  function googleDirUrl(lat, lng, fallback) {
+    if (lat != null && lng != null) {
+      return "https://www.google.com/maps/dir/?api=1&destination=" + encodeURIComponent(lat + "," + lng);
+    }
+    return mapsUrl(fallback || "");
+  }
+
+  function appleDirUrl(lat, lng, label, fallback) {
+    if (lat != null && lng != null) {
+      return "https://maps.apple.com/?daddr=" + encodeURIComponent(lat + "," + lng) + "&q=" + encodeURIComponent(label || fallback || "Destination");
+    }
+    return "https://maps.apple.com/?q=" + encodeURIComponent(fallback || label || "");
+  }
+
+  function dirButtons(place, mapsQuery, label) {
+    const lat = place && place.lat;
+    const lng = place && place.lng;
+    const q = mapsQuery || (place && place.maps) || label || "";
+    const name = label || (place && place.name) || q;
+    return `<a class="btn maps" href="${googleDirUrl(lat, lng, q)}" target="_blank" rel="noopener noreferrer">Google Maps</a>
+      <a class="btn apple" href="${appleDirUrl(lat, lng, name, q)}" target="_blank" rel="noopener noreferrer">Apple Maps</a>`;
   }
 
   function telHref(tel) {
@@ -1400,8 +1583,10 @@
   }
 
   function eventCard(ev, isNext) {
+    const place = eventPlace(ev);
+    const exit = ev.exit || STATION_EXITS[eventPlaceId(ev)] || "";
     const actions = [];
-    if (ev.maps) actions.push(`<a class="btn maps" href="${mapsUrl(ev.maps)}" target="_blank" rel="noopener noreferrer">Google Maps</a>`);
+    if (ev.maps || place) actions.push(dirButtons(place, ev.maps, ev.venue || ev.title));
     if (ev.web) actions.push(`<a class="btn secondary" href="${escapeHtml(ev.web)}" target="_blank" rel="noopener noreferrer">Website</a>`);
     if (ev.tel) actions.push(`<a class="btn secondary" href="${telHref(ev.tel)}">Call ${escapeHtml(ev.tel)}</a>`);
     if (ev.taxi) actions.push(`<button type="button" class="btn secondary" data-taxi="${ev.taxi}">Taxi card</button>`);
@@ -1418,6 +1603,7 @@
       ${ev.addressJp ? `<p class="addr jp">${formatJp(ev.addressJp)}</p>` : ""}
       ${ev.pills ? `<div class="pills">${ev.pills.map((p) => `<span class="pill">${escapeHtml(p)}</span>`).join("")}</div>` : ""}
       ${ev.notes ? `<p>${escapeHtml(ev.notes)}</p>` : ""}
+      ${exit ? `<div class="exit-note"><strong>Station exit</strong>${escapeHtml(exit)}</div>` : ""}
       ${ev.transit ? `<div class="transit"><strong>Transit</strong>${escapeHtml(ev.transit)}</div>` : ""}
       ${ev.pay ? `<div class="tip"><strong>Payment</strong>${escapeHtml(ev.pay)}</div>` : ""}
       ${ev.cancel ? `<div class="cancel"><strong>Cancellation</strong>${escapeHtml(ev.cancel)}</div>` : ""}
@@ -1425,6 +1611,151 @@
       <div class="actions">${actions.join("")}</div>
       ${piiBlock(ev.pii)}
     </article>`;
+  }
+
+  function weatherFor(dayId) {
+    const cached = WEATHER_CACHE[dayId];
+    if (!cached) return null;
+    const live = state.weatherLive && state.weatherLive[dayId];
+    return { ...cached, live: live || null };
+  }
+
+  function dayBriefHtml(dayId) {
+    const weather = weatherFor(dayId);
+    const cash = DAY_CASH[dayId];
+    if (!weather && !cash) return "";
+    const weatherHtml = weather ? `<div class="weather-strip">
+      <strong>Weather · ${escapeHtml(weather.place)}</strong>
+      <div class="weather-main">
+        <span>${escapeHtml(weather.sky)}</span>
+        <span>${weather.loC}–${weather.hiC}°C (${weather.loF}–${weather.hiF}°F)</span>
+        <span>${weather.rain}% rain</span>
+      </div>
+      <p class="weather-tip">${escapeHtml(weather.tip)} · cached Dec 27 forecast</p>
+      ${weather.live ? `<p class="weather-tip">Live now: ${escapeHtml(weather.live.sky)} · ${weather.live.loC}–${weather.live.hiC}°C (${weather.live.loF}–${weather.live.hiF}°F) · ${weather.live.rain}% rain</p>` : ""}
+      <button type="button" class="btn secondary weather-refresh" data-weather-refresh>Refresh live forecast</button>
+    </div>` : "";
+    const cashHtml = cash ? `<div class="cash-strip${cash.cash ? " is-cash" : ""}">
+      <strong>${escapeHtml(cash.headline)}</strong>
+      <p>${escapeHtml(cash.detail)}</p>
+    </div>` : "";
+    return `<section class="brief-strip">${weatherHtml}${cashHtml}</section>`;
+  }
+
+  function disneyPlaybookHtml(dayId) {
+    if (dayId !== "2027-01-04") return "";
+    return `<section class="disney-playbook">
+      <p class="kicker">In-park cheat sheet</p>
+      <h3>Tokyo Disneyland Mini Playbook</h3>
+      <p><strong>Hours:</strong> 9:00 AM–9:00 PM JST. Gates often open 15–30 min early; aim to arrive ~8:15–8:30 AM.</p>
+      <p><strong>New Year at Tokyo Disney Resort (Jan 1–11)</strong></p>
+      <ul>
+        <li>New Year's Greeting · ~25 min · typically 11:20 AM and 3:25 PM</li>
+        <li>Disney Harmony in Color · 1:20 PM · ~45 min · DPA available</li>
+        <li>Tokyo Disneyland Electrical Parade Dreamlights · 7:00 PM · DPA available</li>
+        <li>New Day, New Dreams fireworks · 8:30 PM</li>
+      </ul>
+      <p><strong>App strategy</strong> (Tokyo Disney Resort App; Priority Seating dinner is handled separately)</p>
+      <ul>
+        <li>Right after scanning in: grab Disney Premier Access for Enchanted Tale of Beauty and the Beast or The Happy Ride with Baymax.</li>
+        <li>Pull a free 40th Anniversary Priority Pass (Big Thunder / Monsters, Inc. / Pooh's Hunny Hunt).</li>
+        <li>Enter Entry Request lotteries for Mickey's Magical Music World and Jamboree Mickey!</li>
+        <li>Use Disney Mobile Order for quick-service lunches and snacks.</li>
+      </ul>
+      <p class="muted">Show park tickets in the app. Unlock Family details for the reservation record.</p>
+    </section>`;
+  }
+
+  function huntStore() {
+    const raw = JSON.parse(localStorage.getItem(STORE.hunt) || "{}");
+    return {
+      colette: raw.colette && typeof raw.colette === "object" ? raw.colette : {},
+      beckett: raw.beckett && typeof raw.beckett === "object" ? raw.beckett : {}
+    };
+  }
+
+  function huntKidName(id) {
+    return (HUNT_KIDS.find((kid) => kid.id === id) || HUNT_KIDS[0]).name;
+  }
+
+  function huntDoneCount(saved) {
+    return HUNT_ITEMS.filter((_, i) => saved[i]).length;
+  }
+
+  function huntHtml() {
+    const kid = state.huntKid === "beckett" ? "beckett" : "colette";
+    const saved = huntStore()[kid];
+    const done = huntDoneCount(saved);
+    return `<section class="hub-block family-tools">
+      <div class="hunt-head">
+        <div>
+          <p class="kicker">Colette & Beckett</p>
+          <h2 class="section-title" style="margin:0">Kids' Japan Scavenger Hunt</h2>
+        </div>
+        <span class="hunt-count" id="huntCount">${done} / ${HUNT_ITEMS.length} completed</span>
+      </div>
+      <div class="hunt-switch" role="tablist" aria-label="Scavenger hunt boards">
+        ${HUNT_KIDS.map((item) => `<button type="button" class="hunt-pill${kid === item.id ? " is-active" : ""}" data-hunt-kid="${item.id}" role="tab" aria-selected="${kid === item.id}">${escapeHtml(item.name)}</button>`).join("")}
+      </div>
+      <p class="muted hunt-board-label">${escapeHtml(huntKidName(kid))}'s board</p>
+      <ul class="hunt-list" id="huntList">
+        ${HUNT_ITEMS.map((item, i) => `<li class="${saved[i] ? "done" : ""}">
+          <input type="checkbox" data-hunt="${i}" ${saved[i] ? "checked" : ""}>
+          <span>${escapeHtml(item)}</span>
+        </li>`).join("")}
+      </ul>
+      <div class="actions">
+        <button type="button" class="btn secondary" data-hunt-reset>Reset ${escapeHtml(huntKidName(kid))}'s hunt</button>
+      </div>
+    </section>`;
+  }
+
+  function shopState() {
+    return {
+      checked: JSON.parse(localStorage.getItem(STORE.shop) || "{}"),
+      custom: JSON.parse(localStorage.getItem(STORE.shopCustom) || "[]")
+    };
+  }
+
+  function shopHtml() {
+    const { checked, custom } = shopState();
+    const groups = SHOP_GROUPS.map((group) => {
+      const extras = custom.filter((item) => item.group === group.id);
+      const rows = group.items.map((item, i) => {
+        const key = group.id + ":" + i;
+        return `<li class="${checked[key] ? "done" : ""}">
+          <input type="checkbox" data-shop="${escapeHtml(key)}" ${checked[key] ? "checked" : ""}>
+          <span>${escapeHtml(item)}</span>
+        </li>`;
+      }).join("") + extras.map((item) => `<li class="${checked[item.id] ? "done" : ""}">
+          <input type="checkbox" data-shop="${escapeHtml(item.id)}" ${checked[item.id] ? "checked" : ""}>
+          <span>${escapeHtml(item.text)}</span>
+        </li>`).join("");
+      return `<div class="shop-group">
+        <h3>${escapeHtml(group.title)}</h3>
+        <ul class="shop-list">${rows}</ul>
+      </div>`;
+    }).join("");
+    return `<section class="hub-block family-tools">
+      <div class="shop-head">
+        <div>
+          <p class="kicker">Wishlist</p>
+          <h2 class="section-title" style="margin:0">Shopping & Souvenirs</h2>
+        </div>
+      </div>
+      ${groups}
+      <div class="shop-add">
+        <input id="shopCustomText" type="text" maxlength="80" placeholder="Add a custom item">
+        <select id="shopCustomGroup" aria-label="Wishlist group">
+          ${SHOP_GROUPS.map((g) => `<option value="${g.id}">${escapeHtml(g.title)}</option>`).join("")}
+        </select>
+        <button type="button" class="btn" data-shop-add>Add item</button>
+      </div>
+      <div class="taxfree-note">
+        <strong>Japan Tax-Free Reminder</strong>
+        ¥5,000+ same-day at participating stores. Physical passports required. Consumables are sealed in tamper-evident bags — do not open them in Japan.
+      </div>
+    </section>`;
   }
 
   function renderDayTabs() {
@@ -1485,7 +1816,7 @@
         <h2>Trip starts ${start.dow}, ${start.month} ${start.short}</h2>
         <p class="lede">Honolulu to Tokyo / Yokosuka · Dec 28, 2026 – Jan 5, 2027. Smart view uses Japan Standard Time.</p>
       </section>`;
-      body = start.events.map((ev) => eventCard(ev, false)).join("");
+      body = dayBriefHtml(start.id) + start.events.map((ev) => eventCard(ev, false)).join("");
       state.dayId = start.id;
     } else if (phase.kind === "after") {
       hero = `<section class="hero">
@@ -1503,7 +1834,7 @@
         <p class="lede">${escapeHtml(day.subtitle)} · Stay: ${escapeHtml(day.stay)}</p>
         ${next ? `<p><strong>Next up:</strong> ${escapeHtml(next.time)} · ${escapeHtml(next.title)}</p>` : ""}
       </section>`;
-      body = dayBranchLinks(day.id) + day.events.map((ev) => eventCard(ev, next && ev === next)).join("");
+      body = dayBriefHtml(day.id) + disneyPlaybookHtml(day.id) + dayBranchLinks(day.id) + day.events.map((ev) => eventCard(ev, next && ev === next)).join("");
     }
     main.innerHTML = hero + `<h2 class="section-title">Today / Next Up</h2>` + body + converterCard();
     bindConverter();
@@ -1518,7 +1849,7 @@
       <p class="kicker">${day.dow} · ${day.month} ${day.short}</p>
       <h2>${escapeHtml(day.title)}</h2>
       <p class="lede">${escapeHtml(day.subtitle)} · ${escapeHtml(day.stay)}</p>
-    </section>` + dayBranchLinks(day.id) + day.events.map((ev) => eventCard(ev, next && ev === next)).join("");
+    </section>` + dayBriefHtml(day.id) + disneyPlaybookHtml(day.id) + dayBranchLinks(day.id) + day.events.map((ev) => eventCard(ev, next && ev === next)).join("");
   }
 
   function showCardsHtml() {
@@ -1530,7 +1861,7 @@
         <p class="big-en">${escapeHtml(h.address)}</p>
         <div class="actions">
           <button type="button" class="btn" data-taxi="${id}">Show full screen</button>
-          <a class="btn maps" href="${mapsUrl(h.maps)}" target="_blank" rel="noopener noreferrer">Maps</a>
+          ${dirButtons(PLACES[id], h.maps, h.name)}
         </div>
       </article>`).join("");
     return `<section class="hero">
@@ -1554,6 +1885,10 @@
         <p class="kicker">Quick reference</p>
         <h2>Survival hub</h2>
         <p class="lede">Transit, packing, rules, and emergency numbers for walking around Tokyo.</p>
+      </section>
+      <section class="atm-note">
+        <strong>7-Bank ATM / Suica</strong>
+        <p>Seven Bank ATMs at 7-Eleven, Narita, and major stations take most foreign cards. Withdraw yen, then charge Suica or PASMO with cash at the same ATM or a ticket machine. Keep a backup card for cashless hotels.</p>
       </section>
       ${converterCard()}
       <section class="hub-block">
@@ -1603,13 +1938,15 @@
   }
 
   function renderFamily() {
+    const tools = huntHtml() + shopHtml();
     if (!state.unlocked || !state.pii) {
       main.innerHTML = `<section class="hero">
         <p class="kicker">Family vault</p>
-        <h2>Names, phones, and confirmations</h2>
-        <p class="lede">This public page keeps personal details encrypted. Unlock with the family passcode to copy tickets and booking links.</p>
+        <h2>Hunt, shopping, and locked details</h2>
+        <p class="lede">Kids' hunt and the souvenir wishlist stay on this phone. Names, phones, and confirmations stay encrypted until unlock.</p>
         <button type="button" class="btn" data-unlock>Unlock PII</button>
-      </section>`;
+      </section>` + tools;
+      bindFamilyTools();
       return;
     }
     const p = state.pii;
@@ -1622,6 +1959,7 @@
         <h2>Family details</h2>
         <p class="lede">Tap Copy for confirmations, eTickets, and reservation links. Lock again from the header when you are done.</p>
       </section>
+      ${tools}
       ${block("Travelers", p.family.map((f) => row(f.role, f.name)).join(""))}
       ${block("Email", p.emails.map((e) => row(e.label, e.value)).join(""))}
       ${block("Phone", p.phones.map((e) => row(e.label, e.value)).join(""))}
@@ -1675,6 +2013,33 @@
         row("Charged to", p.bookings.hpcafe.card),
         row("Reservation", p.bookings.hpcafe.url, p.bookings.hpcafe.url)
       ].join(""))}`;
+    bindFamilyTools();
+  }
+
+  function bindFamilyTools() {
+    const huntList = $("#huntList");
+    if (huntList) {
+      huntList.addEventListener("change", (e) => {
+        const box = e.target.closest("input[data-hunt]");
+        if (!box) return;
+        const kid = state.huntKid === "beckett" ? "beckett" : "colette";
+        const data = huntStore();
+        data[kid][box.dataset.hunt] = box.checked;
+        localStorage.setItem(STORE.hunt, JSON.stringify(data));
+        box.parentElement.classList.toggle("done", box.checked);
+        const done = huntDoneCount(data[kid]);
+        const count = $("#huntCount");
+        if (count) count.textContent = `${done} / ${HUNT_ITEMS.length} completed`;
+      });
+    }
+    document.querySelectorAll("#main input[data-shop]").forEach((box) => {
+      box.addEventListener("change", () => {
+        const data = JSON.parse(localStorage.getItem(STORE.shop) || "{}");
+        data[box.dataset.shop] = box.checked;
+        localStorage.setItem(STORE.shop, JSON.stringify(data));
+        box.parentElement.classList.toggle("done", box.checked);
+      });
+    });
   }
 
   function destroyRouteMap() {
@@ -1764,7 +2129,7 @@
     return `<div>
       <h3>${escapeHtml(place.name)}</h3>
       ${rows}
-      <a class="btn maps" href="${mapsUrl(place.maps)}" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+      <div class="actions">${dirButtons(place, place.maps, place.name)}</div>
     </div>`;
   }
 
@@ -1982,8 +2347,8 @@
 
   function renderExplore() {
     const flavor = state.exploreFlavor === "backup" ? "backup" : "nearby";
-    const areas = ["all", "Harajuku", "Shibuya", "Asakusa"];
-    const tags = ["all", "Tech", "Pokémon", "Fashion", "Viral / Must-Try"];
+    const areas = ["all", "Harajuku", "Shibuya", "Asakusa", "Tokyo Station", "Ginza"];
+    const tags = ["all", "Tech", "Pokémon", "Fashion", "Viral / Must-Try", "Whiskey"];
     let body = "";
     if (flavor === "nearby") {
       const spots = EXPLORE_SPOTS.filter((s) =>
@@ -2004,7 +2369,7 @@
             <p>${escapeHtml(s.why)}</p>
             <p class="muted">${escapeHtml(s.walk)}</p>
             <div class="actions">
-              <a class="btn maps" href="${mapsUrl(s.maps)}" target="_blank" rel="noopener noreferrer">Google Maps</a>
+              ${dirButtons(s.place ? PLACES[s.place] : placeByMaps(s.maps), s.maps, s.name)}
             </div>
           </article>`).join("") || `<p class="muted">No spots match those filters.</p>`}</div>`;
     } else {
@@ -2018,7 +2383,7 @@
               <p class="muted">${escapeHtml(item.walk)}</p>
               <p>${escapeHtml(item.note)}</p>
               <div class="actions">
-                <a class="btn maps" href="${mapsUrl(item.maps)}" target="_blank" rel="noopener noreferrer">Google Maps</a>
+                ${dirButtons(placeByMaps(item.maps), item.maps, item.name)}
               </div>
             </article>`).join("")}
         </section>`).join("");
@@ -2184,6 +2549,40 @@
       if (branch) {
         openBranch(branch.dataset.openBranch, branch.dataset.area, branch.dataset.group);
       }
+      const huntKidBtn = e.target.closest("[data-hunt-kid]");
+      if (huntKidBtn) {
+        state.huntKid = huntKidBtn.dataset.huntKid === "beckett" ? "beckett" : "colette";
+        localStorage.setItem(STORE.huntKid, state.huntKid);
+        render();
+        return;
+      }
+      const huntReset = e.target.closest("[data-hunt-reset]");
+      if (huntReset) {
+        const kid = state.huntKid === "beckett" ? "beckett" : "colette";
+        const data = huntStore();
+        data[kid] = {};
+        localStorage.setItem(STORE.hunt, JSON.stringify(data));
+        render();
+        toast(huntKidName(kid) + "'s hunt reset");
+        return;
+      }
+      const weatherRefresh = e.target.closest("[data-weather-refresh]");
+      if (weatherRefresh) {
+        refreshWeather();
+        return;
+      }
+      const shopAdd = e.target.closest("[data-shop-add]");
+      if (shopAdd) {
+        const textEl = $("#shopCustomText");
+        const groupEl = $("#shopCustomGroup");
+        const text = (textEl && textEl.value || "").trim();
+        if (!text) return;
+        const custom = JSON.parse(localStorage.getItem(STORE.shopCustom) || "[]");
+        custom.push({ id: "custom-" + Date.now(), group: groupEl ? groupEl.value : "snacks", text });
+        localStorage.setItem(STORE.shopCustom, JSON.stringify(custom));
+        render();
+        toast("Added");
+      }
     });
     overlay.addEventListener("click", async (e) => {
       if (e.target === overlay || e.target.closest("[data-close-overlay]")) {
@@ -2208,6 +2607,56 @@
       paintPin();
       if (state.pin.length === 4) await submitPin();
     });
+  }
+
+  function skyFromCode(code) {
+    if (code === 0) return "Clear";
+    if (code === 1) return "Mostly Clear";
+    if (code === 2) return "Partly Cloudy";
+    if (code === 3) return "Mostly Cloudy";
+    if (code >= 51 && code <= 67) return "Rain";
+    if (code >= 80 && code <= 82) return "Rain";
+    if (code >= 71 && code <= 77) return "Snow";
+    return "Cloudy";
+  }
+
+  function cToF(c) {
+    return Math.round((Number(c) * 9) / 5 + 32);
+  }
+
+  async function refreshWeather() {
+    if (!navigator.onLine) return;
+    const next = { ...(state.weatherLive || {}) };
+    const ids = Object.keys(WEATHER_CACHE);
+    try {
+      await Promise.all(ids.map(async (dayId) => {
+        const point = WEATHER_POINTS[dayId];
+        const url = "https://api.open-meteo.com/v1/forecast?latitude=" + point.lat +
+          "&longitude=" + point.lng +
+          "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max" +
+          "&timezone=Asia%2FTokyo&start_date=" + dayId + "&end_date=" + dayId;
+        const res = await fetch(url, { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        const daily = data && data.daily;
+        if (!daily || !daily.time || daily.time[0] !== dayId) return;
+        const loC = Math.round(daily.temperature_2m_min[0]);
+        const hiC = Math.round(daily.temperature_2m_max[0]);
+        next[dayId] = {
+          sky: skyFromCode(daily.weather_code[0]),
+          loC,
+          hiC,
+          loF: cToF(loC),
+          hiF: cToF(hiC),
+          rain: Math.round(daily.precipitation_probability_max[0] || 0)
+        };
+      }));
+      state.weatherLive = next;
+      localStorage.setItem(STORE.weather, JSON.stringify(next));
+      if (state.view === "today" || state.view === "days") render();
+    } catch {
+      // Keep the cached Dec 27 forecast when Open-Meteo is blocked or offline.
+    }
   }
 
   async function init() {
