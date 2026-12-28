@@ -5,9 +5,9 @@
     v: 1,
     alg: "PBKDF2-SHA256/AES-256-GCM",
     iterations: 120000,
-    salt: "4Ybnxzahm4j9Xek4JMcaKw==",
-    iv: "c9LJolSde/5G7pFq",
-    data: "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"
+    salt: "SnZ/dwDHTTl+wyBC/zGyQg==",
+    iv: "TqlHGxutlLvjQfAg",
+    data: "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"
   };
 
   const STORE = {
@@ -1293,6 +1293,7 @@
     unlocked: false,
     pii: null,
     pin: "",
+    pinBusy: false,
     rate: Number(localStorage.getItem(STORE.rate) || 155),
     mapDay: "2026-12-30",
     exploreFlavor: "nearby",
@@ -2423,24 +2424,36 @@
     delete overlay.dataset.mode;
   }
 
+  const PIN_ENTRY_CAP = 32;
+
   function openPinPad() {
     state.pin = "";
+    state.pinBusy = false;
     overlay.hidden = false;
     overlay.classList.remove("nedry-open");
     overlay.dataset.mode = "pin";
-    overlay.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="pinTitle">
+    overlay.innerHTML = `<div class="sheet pin-sheet" role="dialog" aria-modal="true" aria-labelledby="pinTitle">
       <p class="kicker">Family passcode</p>
       <h2 id="pinTitle">Unlock private details</h2>
-      <p class="muted">Enter the 4-digit family passcode. It stays unlocked on this phone until you tap Lock.</p>
-      <div class="pin-dots" id="pinDots"><i></i><i></i><i></i><i></i></div>
+      <p class="muted">Enter the family passcode, then tap Unlock. It stays unlocked on this phone until you tap Lock.</p>
+      <div class="pin-mask" id="pinMask" role="status" aria-live="polite" aria-label="Passcode entry">
+        <span class="pin-mask-placeholder" id="pinMaskPlaceholder">Passcode</span>
+        <span class="pin-mask-dots" id="pinMaskDots" hidden></span>
+      </div>
       <div class="pin-grid">
         ${[1,2,3,4,5,6,7,8,9].map((n) => `<button type="button" class="pin-key" data-pin="${n}">${n}</button>`).join("")}
-        <button type="button" class="pin-key" data-pin="cancel">Close</button>
+        <button type="button" class="pin-key pin-key-aux" data-pin="clear">Clear</button>
         <button type="button" class="pin-key" data-pin="0">0</button>
-        <button type="button" class="pin-key" data-pin="del">⌫</button>
+        <button type="button" class="pin-key pin-key-aux" data-pin="del" aria-label="Backspace">⌫</button>
+      </div>
+      <div class="pin-actions">
+        <button type="button" class="btn secondary" data-pin="cancel">Close</button>
+        <button type="button" class="btn pin-unlock" data-pin="submit">Unlock</button>
       </div>
     </div>`;
     paintPin();
+    const unlockBtn = overlay.querySelector("[data-pin='submit']");
+    if (unlockBtn) unlockBtn.focus();
   }
 
   function showNedryDenied() {
@@ -2463,11 +2476,25 @@
   }
 
   function paintPin() {
-    const dots = overlay.querySelectorAll("#pinDots i");
-    dots.forEach((d, i) => d.classList.toggle("on", i < state.pin.length));
+    const dots = overlay.querySelector("#pinMaskDots");
+    const placeholder = overlay.querySelector("#pinMaskPlaceholder");
+    if (!dots || !placeholder) return;
+    const filled = state.pin.length > 0;
+    dots.hidden = !filled;
+    placeholder.hidden = filled;
+    dots.textContent = filled ? "•".repeat(state.pin.length) : "";
+  }
+
+  function appendPinDigit(digit) {
+    if (state.pinBusy || overlay.dataset.mode !== "pin") return;
+    if (state.pin.length >= PIN_ENTRY_CAP) return;
+    state.pin += digit;
+    paintPin();
   }
 
   async function submitPin() {
+    if (state.pinBusy || overlay.dataset.mode !== "pin") return;
+    state.pinBusy = true;
     try {
       await unlockWithPasscode(state.pin);
       closeOverlay();
@@ -2475,6 +2502,8 @@
       toast("Unlocked");
     } catch {
       showNedryDenied();
+    } finally {
+      state.pinBusy = false;
     }
   }
 
@@ -2630,9 +2659,16 @@
         paintPin();
         return;
       }
-      if (state.pin.length < 4) state.pin += val;
-      paintPin();
-      if (state.pin.length === 4) await submitPin();
+      if (val === "clear") {
+        state.pin = "";
+        paintPin();
+        return;
+      }
+      if (val === "submit") {
+        await submitPin();
+        return;
+      }
+      if (/^\d$/.test(val)) appendPinDigit(val);
     });
   }
 
@@ -2691,10 +2727,43 @@
     applyTheme(savedTheme);
     bindGlobal();
     document.addEventListener("keydown", (e) => {
-      if (e.key !== "Escape" || overlay.hidden) return;
+      if (overlay.hidden) return;
       if (overlay.dataset.mode === "nedry") {
+        if (e.key === "Escape") {
+          e.preventDefault();
+          dismissNedryDenied();
+        }
+        return;
+      }
+      if (overlay.dataset.mode !== "pin") {
+        if (e.key === "Escape") closeOverlay();
+        return;
+      }
+      if (e.key === "Escape") {
         e.preventDefault();
-        dismissNedryDenied();
+        closeOverlay();
+        return;
+      }
+      if (e.key === "Enter") {
+        e.preventDefault();
+        submitPin();
+        return;
+      }
+      if (e.key === "Backspace") {
+        e.preventDefault();
+        state.pin = state.pin.slice(0, -1);
+        paintPin();
+        return;
+      }
+      if (e.key === "Delete") {
+        e.preventDefault();
+        state.pin = "";
+        paintPin();
+        return;
+      }
+      if (/^\d$/.test(e.key) && !e.metaKey && !e.ctrlKey && !e.altKey) {
+        e.preventDefault();
+        appendPinDigit(e.key);
       }
     });
     tickClocks();
