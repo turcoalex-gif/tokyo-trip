@@ -422,7 +422,7 @@
       short: "1",
       month: "Jan",
       title: "New Year's Day",
-      subtitle: "Yokohama Chinatown → teamLab Planets → New Sanno",
+      subtitle: "Yokohama Chinatown → teamLab Planets",
       stay: "The New Sanno",
       events: [
         {
