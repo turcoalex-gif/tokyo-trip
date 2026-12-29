@@ -10,7 +10,7 @@ No build step. Serve the repository root.
 - Daily cash / payment strip, Tokyo & Yokosuka weather and layering tips, and a Tokyo Disneyland mini playbook
 - Day-by-day route map with numbered stops, connecting legs, OpenStreetMap tiles, whiskey-shop pins, and an offline SVG/list fallback
 - Branch plans: Explore Nearby ideas for Harajuku, Shibuya, Asakusa, and Tokyo whiskey shops, plus Plan B backups if a walk-in is closed
-- Kids' Japan scavenger hunt with separate Colette and Beckett boards, plus a shopping / tax-free / whiskey wishlist, all saved on the phone
+- Kids' Japan scavenger hunt with separate Colette and Beckett boards, a kids' spending tracker with $100 budgets, plus a shopping / tax-free / whiskey wishlist, all saved on the phone
 - Live Tokyo (JST) and Honolulu (HST) clocks
 - JPY ↔ USD converter (editable rate, default 155)
 - Hotel taxi address cards
