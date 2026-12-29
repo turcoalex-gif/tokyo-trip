@@ -17,10 +17,19 @@
     checks: "jtc.checks",
     hunt: "jtc.hunt.v2",
     huntKid: "jtc.hunt.kid",
+    spendColette: "jtc.spend.colette.v1",
+    spendBeckett: "jtc.spend.beckett.v1",
+    spendKid: "jtc.spend.kid",
+    spendRate: "jtc.spend.rate",
     shop: "jtc.shop.v1",
     shopCustom: "jtc.shop.custom.v1",
     weather: "jtc.weather.live.v1"
   };
+
+  const SPEND_BUDGET_USD = 100;
+  const SPEND_DEFAULT_RATE = 162.79;
+  const SPEND_RATE_AS_OF = "2026-12-29";
+  const SPEND_RATE_SOURCE = "Frankfurter/ECB";
 
   const HOTELS = {
     nikko: {
@@ -1301,7 +1310,9 @@
     exploreTag: "all",
     backupFocus: null,
     weatherLive: JSON.parse(localStorage.getItem(STORE.weather) || "null"),
-    huntKid: localStorage.getItem(STORE.huntKid) === "beckett" ? "beckett" : "colette"
+    huntKid: localStorage.getItem(STORE.huntKid) === "beckett" ? "beckett" : "colette",
+    spendKid: localStorage.getItem(STORE.spendKid) === "beckett" ? "beckett" : "colette",
+    spendCcy: "JPY"
   };
 
   let routeMap = null;
@@ -1373,10 +1384,21 @@
       .join("<br>");
   }
 
-  function toast(msg) {
+  function toast(msg, opts) {
     toastEl.hidden = false;
-    toastEl.textContent = msg;
     clearTimeout(toastEl._t);
+    if (opts && opts.undo) {
+      toastEl.classList.add("has-action");
+      toastEl.innerHTML = `<span>${escapeHtml(msg)}</span><button type="button" class="toast-undo" data-spend-undo>Undo</button>`;
+      toastEl._t = setTimeout(() => {
+        toastEl.hidden = true;
+        toastEl.classList.remove("has-action");
+        toastEl.innerHTML = "";
+      }, 6000);
+      return;
+    }
+    toastEl.classList.remove("has-action");
+    toastEl.textContent = msg;
     toastEl._t = setTimeout(() => { toastEl.hidden = true; }, 1800);
   }
 
@@ -1759,6 +1781,270 @@
     </section>`;
   }
 
+  let spendUndo = null;
+
+  function spendKidId(id) {
+    return id === "beckett" ? "beckett" : "colette";
+  }
+
+  function spendKidName(id) {
+    return huntKidName(spendKidId(id));
+  }
+
+  function spendStoreKey(kid) {
+    return spendKidId(kid) === "beckett" ? STORE.spendBeckett : STORE.spendColette;
+  }
+
+  function spendEntries(kid) {
+    try {
+      const raw = JSON.parse(localStorage.getItem(spendStoreKey(kid)) || "[]");
+      if (!Array.isArray(raw)) return [];
+      return raw.filter((entry) => entry && Number(entry.amount) > 0 && (entry.currency === "JPY" || entry.currency === "USD"));
+    } catch {
+      return [];
+    }
+  }
+
+  function saveSpendEntries(kid, entries) {
+    localStorage.setItem(spendStoreKey(kid), JSON.stringify(entries));
+  }
+
+  function spendRate() {
+    const stored = Number(localStorage.getItem(STORE.spendRate));
+    if (Number.isFinite(stored) && stored > 0) return stored;
+    return SPEND_DEFAULT_RATE;
+  }
+
+  function nowJstStamp() {
+    const parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "Asia/Tokyo",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hourCycle: "h23"
+    }).formatToParts(new Date());
+    const get = (type) => (parts.find((part) => part.type === type) || {}).value || "00";
+    let hour = get("hour");
+    if (hour === "24") hour = "00";
+    return get("year") + "-" + get("month") + "-" + get("day") + "T" + hour + ":" + get("minute") + ":" + get("second") + "+09:00";
+  }
+
+  function formatJstStamp(stamp) {
+    const match = String(stamp || "").match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
+    if (!match) return "JST";
+    const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    const hour = Number(match[4]);
+    const hour12 = ((hour + 11) % 12) + 1;
+    const ampm = hour >= 12 ? "PM" : "AM";
+    return months[Number(match[2]) - 1] + " " + Number(match[3]) + ", " + match[1] + " · " + hour12 + ":" + match[5] + " " + ampm + " JST";
+  }
+
+  function spendToUsd(entry, rate) {
+    const amount = Number(entry.amount) || 0;
+    return entry.currency === "JPY" ? amount / rate : amount;
+  }
+
+  function spendToJpy(entry, rate) {
+    const amount = Number(entry.amount) || 0;
+    return entry.currency === "USD" ? amount * rate : amount;
+  }
+
+  function spendTotals(kid, rate) {
+    const entries = spendEntries(kid);
+    let usd = 0;
+    let jpy = 0;
+    entries.forEach((entry) => {
+      usd += spendToUsd(entry, rate);
+      jpy += spendToJpy(entry, rate);
+    });
+    const remainUsd = SPEND_BUDGET_USD - usd;
+    const remainJpy = (SPEND_BUDGET_USD * rate) - jpy;
+    return {
+      usd,
+      jpy,
+      remainUsd,
+      remainJpy,
+      over: remainUsd < -0.0000001,
+      overUsd: Math.max(0, usd - SPEND_BUDGET_USD),
+      overJpy: Math.max(0, jpy - (SPEND_BUDGET_USD * rate))
+    };
+  }
+
+  function formatUsd(n) {
+    const sign = n < 0 ? "−" : "";
+    return sign + "$" + Math.abs(n).toFixed(2);
+  }
+
+  function formatJpy(n) {
+    const sign = n < 0 ? "−" : "";
+    const abs = Math.abs(n);
+    const whole = Math.abs(abs - Math.round(abs)) < 0.005;
+    const shown = whole ? Math.round(abs).toLocaleString("en-US") : abs.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    return sign + "¥" + shown;
+  }
+
+  function spendProgressPct(totals) {
+    if (totals.over) return 100;
+    return Math.max(0, Math.min(100, (totals.remainUsd / SPEND_BUDGET_USD) * 100));
+  }
+
+  function spendListHtml(kid, rate) {
+    const entries = spendEntries(kid).slice().sort((a, b) => String(b.jst || "").localeCompare(String(a.jst || "")));
+    if (!entries.length) {
+      return `<p class="muted spend-empty" id="spendEmpty">No purchases yet for ${escapeHtml(spendKidName(kid))}.</p>`;
+    }
+    return `<ul class="spend-list" id="spendList">
+      ${entries.map((entry) => {
+        const original = entry.currency === "JPY" ? formatJpy(entry.amount) : formatUsd(entry.amount);
+        const other = entry.currency === "JPY" ? formatUsd(spendToUsd(entry, rate)) : formatJpy(spendToJpy(entry, rate));
+        const note = entry.note ? `<span class="spend-note">${escapeHtml(entry.note)}</span>` : `<span class="spend-note muted">Purchase</span>`;
+        return `<li data-spend-id="${escapeHtml(entry.id)}">
+          <div>
+            <strong>${original}</strong>
+            <span class="spend-converted" data-spend-converted="${escapeHtml(entry.id)}">${other}</span>
+            ${note}
+            <time datetime="${escapeHtml(entry.jst || "")}" data-jst="${escapeHtml(entry.jst || "")}">${escapeHtml(formatJstStamp(entry.jst))}</time>
+          </div>
+          <button type="button" class="btn secondary spend-delete" data-spend-delete="${escapeHtml(entry.id)}">Delete</button>
+        </li>`;
+      }).join("")}
+    </ul>`;
+  }
+
+  function spendSummaryHtml(kid, rate) {
+    const totals = spendTotals(kid, rate);
+    const pct = spendProgressPct(totals);
+    const remainLabel = totals.over ? "Over budget" : "Remaining";
+    const remainUsd = totals.over ? formatUsd(-totals.overUsd) : formatUsd(totals.remainUsd);
+    const remainJpy = totals.over ? formatJpy(-totals.overJpy) : formatJpy(totals.remainJpy);
+    return `<div class="spend-summary${totals.over ? " is-over" : ""}" id="spendSummary">
+      <div class="spend-stat">
+        <span>Spent</span>
+        <strong id="spendSpentUsd">${formatUsd(totals.usd)}</strong>
+        <em id="spendSpentJpy">${formatJpy(totals.jpy)}</em>
+      </div>
+      <div class="spend-stat spend-remain">
+        <span id="spendRemainLabel">${remainLabel}</span>
+        <strong id="spendRemainUsd">${remainUsd}</strong>
+        <em id="spendRemainJpy">${remainJpy}</em>
+      </div>
+      <div class="spend-bar-wrap">
+        <div class="spend-bar${totals.over ? " is-over" : ""}" id="spendBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(pct)}" aria-label="${escapeHtml(spendKidName(kid))} remaining budget">
+          <span id="spendBarFill" style="width:${pct.toFixed(1)}%"></span>
+        </div>
+        <p class="spend-overage" id="spendOverage"${totals.over ? "" : " hidden"}>Over by ${formatUsd(totals.overUsd)} · ${formatJpy(totals.overJpy)}</p>
+        <p class="muted spend-budget-line" id="spendBudgetLine">Budget ${formatUsd(SPEND_BUDGET_USD)} · ${formatJpy(SPEND_BUDGET_USD * rate)}</p>
+      </div>
+    </div>`;
+  }
+
+  function spendHtml() {
+    const kid = spendKidId(state.spendKid);
+    const rate = spendRate();
+    const ccy = state.spendCcy === "USD" ? "USD" : "JPY";
+    return `<section class="hub-block family-tools spend-tracker" id="spendTracker">
+      <div class="hunt-head">
+        <div>
+          <p class="kicker">Colette & Beckett</p>
+          <h2 class="section-title" style="margin:0">Kids' Spending Tracker</h2>
+        </div>
+        <span class="hunt-count">$100 each</span>
+      </div>
+      <p class="muted">Track souvenir and snack buys. Works while the family vault is locked. Times are saved in Tokyo (JST).</p>
+      <label class="spend-rate">JPY per 1 USD
+        <input id="spendRate" type="number" inputmode="decimal" min="0.01" step="0.01" value="${rate}">
+      </label>
+      <p class="muted spend-rate-note">Default rate ¥${SPEND_DEFAULT_RATE}/$ as of ${SPEND_RATE_AS_OF} (${SPEND_RATE_SOURCE}). Edit the rate if the airport or card rate differs. Totals recompute for both kids.</p>
+      <div class="hunt-switch" role="tablist" aria-label="Spending tracker boards">
+        ${HUNT_KIDS.map((item) => `<button type="button" class="hunt-pill${kid === item.id ? " is-active" : ""}" data-spend-kid="${item.id}" role="tab" aria-selected="${kid === item.id}">${escapeHtml(item.name)}</button>`).join("")}
+      </div>
+      <p class="muted hunt-board-label">${escapeHtml(spendKidName(kid))}'s budget</p>
+      ${spendSummaryHtml(kid, rate)}
+      <form class="spend-form" id="spendForm" novalidate>
+        <label>Amount
+          <input id="spendAmount" type="text" inputmode="decimal" autocomplete="off" placeholder="${ccy === "JPY" ? "e.g. 1200" : "e.g. 12.50"}">
+        </label>
+        <div class="spend-ccy" role="group" aria-label="Currency">
+          <button type="button" class="hunt-pill${ccy === "JPY" ? " is-active" : ""}" data-spend-ccy="JPY">¥ JPY</button>
+          <button type="button" class="hunt-pill${ccy === "USD" ? " is-active" : ""}" data-spend-ccy="USD">$ USD</button>
+        </div>
+        <label>Note (optional)
+          <input id="spendNote" type="text" maxlength="80" placeholder="Pokémon plush">
+        </label>
+        <p class="spend-error" id="spendError" hidden></p>
+        <button type="submit" class="btn spend-add">Add purchase</button>
+      </form>
+      <h3 class="spend-list-title">${escapeHtml(spendKidName(kid))}'s purchases</h3>
+      <div id="spendListWrap">${spendListHtml(kid, rate)}</div>
+    </section>`;
+  }
+
+  function refreshSpendView() {
+    const kid = spendKidId(state.spendKid);
+    const rate = spendRate();
+    const summary = $("#spendSummary");
+    if (summary) summary.outerHTML = spendSummaryHtml(kid, rate);
+    const wrap = $("#spendListWrap");
+    if (wrap) wrap.innerHTML = spendListHtml(kid, rate);
+  }
+
+  function addSpendEntry() {
+    const amountEl = $("#spendAmount");
+    const noteEl = $("#spendNote");
+    const errorEl = $("#spendError");
+    const raw = amountEl ? String(amountEl.value || "").trim().replace(/,/g, "") : "";
+    const amount = Number(raw);
+    if (!raw || !Number.isFinite(amount) || amount <= 0) {
+      if (errorEl) {
+        errorEl.hidden = false;
+        errorEl.textContent = "Enter a positive amount.";
+      }
+      return;
+    }
+    const kid = spendKidId(state.spendKid);
+    const entries = spendEntries(kid);
+    entries.unshift({
+      id: "spend-" + Date.now() + "-" + Math.random().toString(16).slice(2, 8),
+      amount,
+      currency: state.spendCcy === "USD" ? "USD" : "JPY",
+      note: noteEl ? String(noteEl.value || "").trim() : "",
+      jst: nowJstStamp()
+    });
+    saveSpendEntries(kid, entries);
+    render();
+    toast("Added for " + spendKidName(kid));
+  }
+
+  function deleteSpendEntry(id) {
+    const kid = spendKidId(state.spendKid);
+    const entries = spendEntries(kid);
+    const index = entries.findIndex((entry) => entry.id === id);
+    if (index < 0) return;
+    const removed = entries.splice(index, 1)[0];
+    saveSpendEntries(kid, entries);
+    spendUndo = { kid, entry: removed, index };
+    render();
+    toast("Purchase deleted", { undo: true });
+  }
+
+  function undoSpendDelete() {
+    if (!spendUndo) return;
+    const entries = spendEntries(spendUndo.kid);
+    const index = Math.max(0, Math.min(spendUndo.index, entries.length));
+    entries.splice(index, 0, spendUndo.entry);
+    saveSpendEntries(spendUndo.kid, entries);
+    state.spendKid = spendUndo.kid;
+    localStorage.setItem(STORE.spendKid, state.spendKid);
+    spendUndo = null;
+    toastEl.hidden = true;
+    toastEl.classList.remove("has-action");
+    render();
+    toast("Purchase restored");
+  }
+
   function renderDayTabs() {
     const phase = tripPhase();
     const todayId = phase.kind === "during" ? phase.jst.iso : null;
@@ -1939,12 +2225,12 @@
   }
 
   function renderFamily() {
-    const tools = huntHtml() + shopHtml();
+    const tools = spendHtml() + huntHtml() + shopHtml();
     if (!state.unlocked || !state.pii) {
       main.innerHTML = `<section class="hero">
         <p class="kicker">Family vault</p>
-        <h2>Hunt, shopping, and locked details</h2>
-        <p class="lede">Kids' hunt and the souvenir wishlist stay on this phone. Names, phones, and confirmations stay encrypted until unlock.</p>
+        <h2>Hunt, spending, shopping, and locked details</h2>
+        <p class="lede">Kids' hunt, spending tracker, and souvenir wishlist stay on this phone. Names, phones, and confirmations stay encrypted until unlock.</p>
         <button type="button" class="btn" data-unlock>Unlock PII</button>
       </section>` + tools;
       bindFamilyTools();
@@ -1958,7 +2244,7 @@
     main.innerHTML = `<section class="hero">
         <p class="kicker">Unlocked</p>
         <h2>Family details</h2>
-        <p class="lede">Tap Copy for confirmations, eTickets, and reservation links. Lock again from the header when you are done.</p>
+        <p class="lede">Kids' hunt, spending tracker, and wishlist stay available. Tap Copy for confirmations, eTickets, and reservation links. Lock again from the header when you are done.</p>
       </section>
       ${tools}
       ${block("Travelers", p.family.map((f) => row(f.role, f.name)).join(""))}
@@ -2041,6 +2327,22 @@
         box.parentElement.classList.toggle("done", box.checked);
       });
     });
+    const spendForm = $("#spendForm");
+    if (spendForm) {
+      spendForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        addSpendEntry();
+      });
+    }
+    const spendRateEl = $("#spendRate");
+    if (spendRateEl) {
+      spendRateEl.addEventListener("input", () => {
+        const next = Number(spendRateEl.value);
+        if (!Number.isFinite(next) || next <= 0) return;
+        localStorage.setItem(STORE.spendRate, String(next));
+        refreshSpendView();
+      });
+    }
   }
 
   function destroyRouteMap() {
@@ -2608,6 +2910,24 @@
         render();
         return;
       }
+      const spendKidBtn = e.target.closest("[data-spend-kid]");
+      if (spendKidBtn) {
+        state.spendKid = spendKidId(spendKidBtn.dataset.spendKid);
+        localStorage.setItem(STORE.spendKid, state.spendKid);
+        render();
+        return;
+      }
+      const spendCcyBtn = e.target.closest("[data-spend-ccy]");
+      if (spendCcyBtn) {
+        state.spendCcy = spendCcyBtn.dataset.spendCcy === "USD" ? "USD" : "JPY";
+        render();
+        return;
+      }
+      const spendDelete = e.target.closest("[data-spend-delete]");
+      if (spendDelete) {
+        deleteSpendEntry(spendDelete.dataset.spendDelete);
+        return;
+      }
       const huntReset = e.target.closest("[data-hunt-reset]");
       if (huntReset) {
         const kid = state.huntKid === "beckett" ? "beckett" : "colette";
@@ -2635,6 +2955,9 @@
         render();
         toast("Added");
       }
+    });
+    toastEl.addEventListener("click", (e) => {
+      if (e.target.closest("[data-spend-undo]")) undoSpendDelete();
     });
     overlay.addEventListener("click", async (e) => {
       if (overlay.dataset.mode === "nedry") {
