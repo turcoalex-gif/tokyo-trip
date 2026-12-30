@@ -12,7 +12,7 @@ No build step. Serve the repository root.
 - Branch plans: Explore Nearby ideas for Harajuku, Shibuya, Asakusa, and Tokyo whiskey shops, plus Plan B backups if a walk-in is closed
 - Kids' Japan scavenger hunt with separate Colette and Beckett boards, a kids' spending tracker with $100 budgets, plus a shopping / tax-free / whiskey wishlist, all saved on the phone
 - Live Tokyo (JST) and Honolulu (HST) clocks
-- JPY ↔ USD converter (editable rate, default 155)
+- JPY ↔ USD converter and kids' spending tracker share one live USD→JPY rate, with offline cache and a manual override
 - Hotel taxi address cards
 - Transit cheatsheet, 7-Bank ATM / Suica reminder, packing/rules checklist, emergency numbers, and hotel public phones
 

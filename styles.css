@@ -359,6 +359,7 @@ body {
   font: inherit;
   font-size: 18px;
 }
+.converter .fx-rate-note { margin: 0; }
 
 .show-grid { display: grid; gap: 12px; }
 .show-card { padding: 16px; }
@@ -973,7 +974,11 @@ body {
   font-size: 18px;
   width: 100%;
 }
-.spend-rate-note { margin: 6px 0 0; font-size: 13px; }
+.spend-rate-note,
+.fx-rate-note { margin: 6px 0 0; font-size: 13px; }
+.fx-rate-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.fx-rate-actions[hidden] { display: none; }
+.fx-rate-actions .btn { min-height: 40px; }
 .spend-summary {
   display: grid;
   grid-template-columns: 1fr 1fr;

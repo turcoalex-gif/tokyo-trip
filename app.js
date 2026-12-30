@@ -21,15 +21,22 @@
     spendBeckett: "jtc.spend.beckett.v1",
     spendKid: "jtc.spend.kid",
     spendRate: "jtc.spend.rate",
+    fxCache: "jtc.fx.cache.v1",
+    fxOverride: "jtc.fx.override.v1",
     shop: "jtc.shop.v1",
     shopCustom: "jtc.shop.custom.v1",
     weather: "jtc.weather.live.v1"
   };
 
   const SPEND_BUDGET_USD = 100;
-  const SPEND_DEFAULT_RATE = 162.79;
-  const SPEND_RATE_AS_OF = "2026-12-29";
-  const SPEND_RATE_SOURCE = "Frankfurter/ECB";
+  const FX_FALLBACK_RATE = 162.79;
+  const FX_MIN_INTERVAL_MS = 15 * 60 * 1000;
+  const FX_RETRY_INTERVAL_MS = 60 * 1000;
+  const FX_PRIMARY_URL = "https://open.er-api.com/v6/latest/USD";
+  const FX_FALLBACK_URLS = [
+    "https://api.frankfurter.dev/v2/rate/usd/jpy",
+    "https://api.frankfurter.dev/v1/latest?from=USD&to=JPY"
+  ];
 
   const HOTELS = {
     nikko: {
@@ -1303,7 +1310,11 @@
     pii: null,
     pin: "",
     pinBusy: false,
-    rate: Number(localStorage.getItem(STORE.rate) || 155),
+    rate: FX_FALLBACK_RATE,
+    fxMode: "fallback",
+    fxAsOf: null,
+    fxSource: null,
+    fxOverride: false,
     mapDay: "2026-12-30",
     exploreFlavor: "nearby",
     exploreArea: "all",
@@ -1809,10 +1820,320 @@
     localStorage.setItem(spendStoreKey(kid), JSON.stringify(entries));
   }
 
+  let fxFetchInFlight = null;
+  let fxLastAttemptAt = 0;
+  let fxLastSuccessAt = 0;
+
+  function readJsonStore(key) {
+    try {
+      return JSON.parse(localStorage.getItem(key) || "null");
+    } catch {
+      return null;
+    }
+  }
+
+  function validFxRate(value) {
+    const rate = Number(value);
+    return Number.isFinite(rate) && rate > 0 ? rate : null;
+  }
+
+  function roundFxRate(rate) {
+    return Math.round(Number(rate) * 100) / 100;
+  }
+
+  function readFxCache() {
+    const cached = readJsonStore(STORE.fxCache);
+    const rate = cached && validFxRate(cached.rate);
+    if (!rate) return null;
+    return {
+      rate: roundFxRate(rate),
+      asOf: cached.asOf || null,
+      source: cached.source || null,
+      fetchedAt: Number(cached.fetchedAt) || 0
+    };
+  }
+
+  function writeFxCache(entry) {
+    localStorage.setItem(STORE.fxCache, JSON.stringify({
+      rate: entry.rate,
+      asOf: entry.asOf || null,
+      source: entry.source || null,
+      fetchedAt: entry.fetchedAt || Date.now()
+    }));
+  }
+
+  function readFxOverride() {
+    const stored = readJsonStore(STORE.fxOverride);
+    if (!stored || stored.enabled !== true) return null;
+    return validFxRate(stored.rate);
+  }
+
+  function writeFxOverride(rate) {
+    localStorage.setItem(STORE.fxOverride, JSON.stringify({ enabled: true, rate: roundFxRate(rate) }));
+  }
+
+  function clearFxOverride() {
+    localStorage.removeItem(STORE.fxOverride);
+  }
+
+  function migrateLegacyFxRates() {
+    if (localStorage.getItem(STORE.fxOverride) || localStorage.getItem(STORE.fxCache)) return;
+    const spendSaved = validFxRate(localStorage.getItem(STORE.spendRate));
+    const converterSaved = validFxRate(localStorage.getItem(STORE.rate));
+    const legacy = spendSaved || converterSaved;
+    if (legacy) writeFxOverride(legacy);
+  }
+
+  function applyFxStateFromStorage() {
+    migrateLegacyFxRates();
+    const override = readFxOverride();
+    const cached = readFxCache();
+    state.fxOverride = Boolean(override);
+    if (cached) {
+      state.fxAsOf = cached.asOf;
+      state.fxSource = cached.source;
+    } else {
+      state.fxAsOf = null;
+      state.fxSource = null;
+    }
+    if (override) {
+      state.rate = roundFxRate(override);
+      state.fxMode = cached ? "cached" : "fallback";
+    } else if (cached) {
+      state.rate = cached.rate;
+      state.fxMode = "cached";
+    } else {
+      state.rate = FX_FALLBACK_RATE;
+      state.fxMode = "fallback";
+    }
+  }
+
+  function effectiveFxRate() {
+    const override = readFxOverride();
+    if (override) return roundFxRate(override);
+    const cached = readFxCache();
+    if (state.fxMode === "live" && validFxRate(state.rate)) return roundFxRate(state.rate);
+    if (cached) return cached.rate;
+    return validFxRate(state.rate) || FX_FALLBACK_RATE;
+  }
+
   function spendRate() {
-    const stored = Number(localStorage.getItem(STORE.spendRate));
-    if (Number.isFinite(stored) && stored > 0) return stored;
-    return SPEND_DEFAULT_RATE;
+    return effectiveFxRate();
+  }
+
+  function formatFxAsOf(asOf) {
+    if (!asOf) return "";
+    const dateOnly = String(asOf).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    if (dateOnly) {
+      return months[Number(dateOnly[2]) - 1] + " " + Number(dateOnly[3]) + " JST";
+    }
+    const date = new Date(asOf);
+    if (Number.isNaN(date.getTime())) return "";
+    const parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: "Asia/Tokyo",
+      month: "short",
+      day: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+      hourCycle: "h23"
+    }).formatToParts(date);
+    const get = (type) => (parts.find((part) => part.type === type) || {}).value || "";
+    let hour = get("hour");
+    if (hour === "24") hour = "00";
+    return get("month") + " " + get("day") + ", " + hour + ":" + get("minute") + " JST";
+  }
+
+  function fxStatusLabel() {
+    const rate = effectiveFxRate();
+    const shown = "¥" + rate.toFixed(2) + " / $1";
+    if (state.fxOverride) return shown + " · manual";
+    const asOf = formatFxAsOf(state.fxAsOf);
+    if (state.fxMode === "live") {
+      return shown + " · live" + (asOf ? " · as of " + asOf : "");
+    }
+    if (state.fxMode === "cached") {
+      const tag = navigator.onLine ? "cached" : "offline · cached";
+      return shown + " · " + tag + (asOf ? " · as of " + asOf : "");
+    }
+    return shown + " · fallback · waiting for a live rate";
+  }
+
+  function fxRateControlsHtml(inputId) {
+    const rate = effectiveFxRate();
+    return `<label class="spend-rate">JPY per 1 USD
+        <input id="${inputId}" type="number" inputmode="decimal" min="0.01" step="0.01" value="${rate.toFixed(2)}">
+      </label>
+      <p class="muted fx-rate-note spend-rate-note" data-fx-note>${escapeHtml(fxStatusLabel())}</p>
+      <div class="fx-rate-actions"${state.fxOverride ? "" : " hidden"}>
+        <button type="button" class="btn secondary" data-fx-live>Use live rate</button>
+      </div>`;
+  }
+
+  function syncFxUi() {
+    const rate = effectiveFxRate();
+    state.rate = rate;
+    const label = fxStatusLabel();
+    document.querySelectorAll("[data-fx-note]").forEach((note) => {
+      note.textContent = label;
+    });
+    document.querySelectorAll(".fx-rate-actions").forEach((row) => {
+      row.hidden = !state.fxOverride;
+    });
+    ["fxRate", "spendRate"].forEach((id) => {
+      const input = document.getElementById(id);
+      if (input && document.activeElement !== input) input.value = rate.toFixed(2);
+    });
+    const jpyEl = $("#fxJpy");
+    const usdEl = $("#fxUsd");
+    if (jpyEl && usdEl) {
+      if (jpyEl.value) usdEl.value = (Number(jpyEl.value) / rate).toFixed(2);
+      else if (usdEl.value) jpyEl.value = (Number(usdEl.value) * rate).toFixed(0);
+    }
+    if ($("#spendSummary") || $("#spendListWrap")) refreshSpendView();
+  }
+
+  function setManualFxRate(rate) {
+    const next = validFxRate(rate);
+    if (!next) return;
+    writeFxOverride(next);
+    state.fxOverride = true;
+    state.rate = roundFxRate(next);
+    localStorage.setItem(STORE.rate, String(state.rate));
+    localStorage.setItem(STORE.spendRate, String(state.rate));
+    syncFxUi();
+  }
+
+  function useLiveFxRate() {
+    clearFxOverride();
+    state.fxOverride = false;
+    const cached = readFxCache();
+    if (cached) {
+      state.rate = cached.rate;
+      state.fxAsOf = cached.asOf;
+      state.fxSource = cached.source;
+      state.fxMode = fxLastSuccessAt ? "live" : "cached";
+    } else {
+      state.rate = FX_FALLBACK_RATE;
+      state.fxMode = "fallback";
+    }
+    localStorage.setItem(STORE.rate, String(state.rate));
+    localStorage.setItem(STORE.spendRate, String(state.rate));
+    syncFxUi();
+    refreshFxRate({ force: true });
+  }
+
+  function parsePrimaryFx(data) {
+    const rate = data && data.rates && validFxRate(data.rates.JPY);
+    if (!rate || data.result === "error") return null;
+    let asOf = null;
+    if (data.time_last_update_unix) asOf = new Date(Number(data.time_last_update_unix) * 1000).toISOString();
+    else if (data.time_last_update_utc) {
+      const parsed = new Date(data.time_last_update_utc);
+      if (!Number.isNaN(parsed.getTime())) asOf = parsed.toISOString();
+    }
+    return { rate: roundFxRate(rate), asOf, source: "open.er-api.com" };
+  }
+
+  function parseFrankfurterFx(data) {
+    if (!data) return null;
+    const rate = validFxRate(data.rate) || (data.rates && validFxRate(data.rates.JPY));
+    if (!rate) return null;
+    return {
+      rate: roundFxRate(rate),
+      asOf: data.date || null,
+      source: "frankfurter"
+    };
+  }
+
+  async function fetchFxJson(url) {
+    const res = await fetch(url, { cache: "no-store" });
+    if (!res.ok) throw new Error("fx http " + res.status);
+    return res.json();
+  }
+
+  async function fetchLiveFxRate() {
+    try {
+      const primary = parsePrimaryFx(await fetchFxJson(FX_PRIMARY_URL));
+      if (primary) return primary;
+    } catch {
+      // Fall through to Frankfurter when the primary API is blocked or offline.
+    }
+    for (let i = 0; i < FX_FALLBACK_URLS.length; i += 1) {
+      try {
+        const fallback = parseFrankfurterFx(await fetchFxJson(FX_FALLBACK_URLS[i]));
+        if (fallback) return fallback;
+      } catch {
+        // Try the next Frankfurter endpoint.
+      }
+    }
+    return null;
+  }
+
+  function applyCachedOrFallbackFx() {
+    if (state.fxOverride) {
+      syncFxUi();
+      return;
+    }
+    const cached = readFxCache();
+    if (cached) {
+      state.rate = cached.rate;
+      state.fxAsOf = cached.asOf;
+      state.fxSource = cached.source;
+      state.fxMode = "cached";
+    } else {
+      state.rate = FX_FALLBACK_RATE;
+      state.fxAsOf = null;
+      state.fxSource = null;
+      state.fxMode = "fallback";
+    }
+    syncFxUi();
+  }
+
+  async function refreshFxRate(options) {
+    const force = Boolean(options && options.force);
+    const now = Date.now();
+    if (fxFetchInFlight) return fxFetchInFlight;
+    if (!navigator.onLine) {
+      applyCachedOrFallbackFx();
+      return null;
+    }
+    const minGap = fxLastSuccessAt ? FX_MIN_INTERVAL_MS : FX_RETRY_INTERVAL_MS;
+    if (!force && fxLastAttemptAt && now - fxLastAttemptAt < minGap) return null;
+    fxLastAttemptAt = now;
+    fxFetchInFlight = (async () => {
+      try {
+        const live = await fetchLiveFxRate();
+        if (!live) {
+          applyCachedOrFallbackFx();
+          return null;
+        }
+        const entry = {
+          rate: live.rate,
+          asOf: live.asOf,
+          source: live.source,
+          fetchedAt: Date.now()
+        };
+        writeFxCache(entry);
+        fxLastSuccessAt = entry.fetchedAt;
+        state.fxAsOf = entry.asOf;
+        state.fxSource = entry.source;
+        if (!state.fxOverride) {
+          state.rate = entry.rate;
+          state.fxMode = "live";
+          localStorage.setItem(STORE.rate, String(state.rate));
+          localStorage.setItem(STORE.spendRate, String(state.rate));
+        }
+        syncFxUi();
+        return entry;
+      } catch {
+        applyCachedOrFallbackFx();
+        return null;
+      } finally {
+        fxFetchInFlight = null;
+      }
+    })();
+    return fxFetchInFlight;
   }
 
   function nowJstStamp() {
@@ -1954,10 +2275,8 @@
         <span class="hunt-count">$100 each</span>
       </div>
       <p class="muted">Track souvenir and snack buys. Works while the family vault is locked. Times are saved in Tokyo (JST).</p>
-      <label class="spend-rate">JPY per 1 USD
-        <input id="spendRate" type="number" inputmode="decimal" min="0.01" step="0.01" value="${rate}">
-      </label>
-      <p class="muted spend-rate-note">Default rate ¥${SPEND_DEFAULT_RATE}/$ as of ${SPEND_RATE_AS_OF} (${SPEND_RATE_SOURCE}). Edit the rate if the airport or card rate differs. Totals recompute for both kids.</p>
+      ${fxRateControlsHtml("spendRate")}
+      <p class="muted spend-rate-note">Edit the rate if the airport or card rate differs. Totals recompute for both kids from the shared JPY/USD rate.</p>
       <div class="hunt-switch" role="tablist" aria-label="Spending tracker boards">
         ${HUNT_KIDS.map((item) => `<button type="button" class="hunt-pill${kid === item.id ? " is-active" : ""}" data-spend-kid="${item.id}" role="tab" aria-selected="${kid === item.id}">${escapeHtml(item.name)}</button>`).join("")}
       </div>
@@ -2059,16 +2378,14 @@
     return `<section class="card converter">
       <p class="kicker">Money</p>
       <h2 class="section-title" style="margin-top:0">JPY ↔ USD</h2>
-      <label>Rate (JPY per 1 USD)
-        <input id="fxRate" type="number" min="1" step="0.1" value="${state.rate}">
-      </label>
+      ${fxRateControlsHtml("fxRate")}
       <label>Yen
         <input id="fxJpy" type="number" inputmode="decimal" placeholder="e.g. 19800">
       </label>
       <label>US dollars
         <input id="fxUsd" type="number" inputmode="decimal" placeholder="e.g. 128">
       </label>
-      <p class="muted">Default ~155 JPY/USD. Edit the rate if the airport or card rate differs.</p>
+      <p class="muted">This converter and the kids' spending tracker share one rate. Edit it if the airport or card rate differs.</p>
     </section>`;
   }
 
@@ -2077,12 +2394,11 @@
     const jpyEl = $("#fxJpy");
     const usdEl = $("#fxUsd");
     if (!rateEl) return;
-    const rate = () => Math.max(0.01, Number(rateEl.value) || 155);
+    const rate = () => Math.max(0.01, Number(rateEl.value) || effectiveFxRate());
     rateEl.addEventListener("input", () => {
-      state.rate = rate();
-      localStorage.setItem(STORE.rate, String(state.rate));
-      if (jpyEl.value) usdEl.value = (Number(jpyEl.value) / state.rate).toFixed(2);
-      else if (usdEl.value) jpyEl.value = (Number(usdEl.value) * state.rate).toFixed(0);
+      const next = Number(rateEl.value);
+      if (!Number.isFinite(next) || next <= 0) return;
+      setManualFxRate(next);
     });
     jpyEl.addEventListener("input", () => {
       usdEl.value = jpyEl.value === "" ? "" : (Number(jpyEl.value) / rate()).toFixed(2);
@@ -2339,8 +2655,7 @@
       spendRateEl.addEventListener("input", () => {
         const next = Number(spendRateEl.value);
         if (!Number.isFinite(next) || next <= 0) return;
-        localStorage.setItem(STORE.spendRate, String(next));
-        refreshSpendView();
+        setManualFxRate(next);
       });
     }
   }
@@ -2943,6 +3258,11 @@
         refreshWeather();
         return;
       }
+      const fxLiveBtn = e.target.closest("[data-fx-live]");
+      if (fxLiveBtn) {
+        useLiveFxRate();
+        return;
+      }
       const shopAdd = e.target.closest("[data-shop-add]");
       if (shopAdd) {
         const textEl = $("#shopCustomText");
@@ -3095,9 +3415,21 @@
     const phase = tripPhase();
     state.dayId = phase.kind === "during" ? phase.jst.iso : DAYS[0].id;
     state.mapDay = phase.kind === "during" && ROUTES[phase.jst.iso] ? phase.jst.iso : "2026-12-30";
-    window.addEventListener("online", () => { if (state.view === "map") render(); });
-    window.addEventListener("offline", () => { if (state.view === "map") render(); });
+    applyFxStateFromStorage();
+    window.addEventListener("online", () => {
+      refreshFxRate({ force: true });
+      if (state.view === "map") render();
+    });
+    window.addEventListener("offline", () => {
+      applyCachedOrFallbackFx();
+      if (state.view === "map") render();
+    });
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") refreshFxRate();
+    });
+    window.addEventListener("pageshow", () => { refreshFxRate(); });
     render();
+    refreshFxRate({ force: true });
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register("./sw.js").catch(() => {});
     }
