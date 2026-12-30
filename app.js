@@ -244,7 +244,7 @@
           venue: "Shibuya",
           area: "Shibuya",
           pills: ["Skipped on Dec 30", "Moved to Sun Jan 3"],
-          notes: "Shibuya Crossing, Pokémon Center Shibuya, Shibuya dinner, and the optional Shibuya whiskey stops are skipped on Dec 30. Those stops move to Sun Jan 3 after Asakusa.",
+          notes: "Shibuya Crossing, Pokémon Center Shibuya, and the optional Shibuya whiskey stops are skipped on Dec 30. Crossing and Pokémon Center move to Sun Jan 3 morning, about 10:00–11:00 AM, before the noon Asakusa museum. The optional whiskey shops do not open by 10:00 AM on Jan 3.",
         },
         {
           time: "3:30–4:30 PM JST",
@@ -581,21 +581,50 @@
       dow: "Sun",
       short: "3",
       month: "Jan",
-      title: "Asakusa, Shibuya & Shinjuku",
-      subtitle: "Samurai, ninja, Senso-ji, sumo, then Shibuya and Omoide Yokocho",
+      title: "Shibuya, Asakusa & Shinjuku",
+      subtitle: "Morning crossing and PARCO, then samurai, ninja, Senso-ji, sumo, and Omoide Yokocho",
       stay: "The New Sanno",
       events: [
         {
-          time: "Morning",
+          time: "~9:30 AM JST",
+          sort: 9 * 60 + 30,
+          title: "Hiroo to Shibuya",
+          venue: "Shibuya Station",
+          area: "Shibuya",
+          address: "Shibuya Station, Shibuya-ku, Tokyo",
+          maps: "Shibuya Station Tokyo",
+          pills: ["~20–25 min", "Hachiko Exit"],
+          notes: "Leave Hiroo in time to reach Shibuya Crossing and PARCO for the 10:00 AM opening.",
+          transit: "Walk ~7 min to Hiroo Station. Hibiya Line 1 stop to Ebisu, then JR Yamanote Line 1 stop to Shibuya. About 20–25 min with station walks. Or taxi ~10–15 min.",
+          exit: "Shibuya Hachiko Exit"
+        },
+        {
+          time: "10:00–11:00 AM JST",
           sort: 10 * 60,
-          title: "Hiroo to Asakusa",
+          title: "Shibuya Crossing + Pokémon Center Shibuya",
+          venue: "Pokémon Center Shibuya",
+          area: "Shibuya PARCO 6F",
+          address: "Shibuya PARCO 6F, 15-1 Udagawa-cho, Shibuya-ku, Tokyo 150-8377",
+          maps: "Pokemon Center Shibuya PARCO 15-1 Udagawa-cho",
+          web: "https://shop.pokemon.co.jp/en/shop/pokemoncenter-shibuya",
+          tel: "03-5422-3522",
+          pills: ["Walk-in", "PARCO 10:00 AM–9:00 PM", "Nintendo TOKYO", "Expect crowds", "Leave by ~11:00 AM"],
+          notes: "See Shibuya Crossing, then browse Pokémon Center Shibuya and Nintendo TOKYO on Shibuya PARCO 6F. PARCO is closed Jan 1–2 and reopens Jan 3 10:00 AM–9:00 PM. Expect holiday crowds. Pokémon Design Lab custom tees are lottery-only on Jan 3, and entries closed Dec 24. Leave by about 11:00 AM so the family makes the booked noon museum. Optional Shibuya whiskey shops do not open by 10:00 AM: Shinanoya Dogenzaka opens at 1:00 PM on Sunday, and Liquor Mountain SHIBUYA313 lists Sunday hours from 11:00 AM.",
+          transit: "About a 5 min walk from Shibuya Station Hachiko Exit to Shibuya PARCO.",
+          branch: { flavor: "explore", area: "Shibuya" }
+        },
+        {
+          time: "11:00–11:50 AM JST",
+          sort: 11 * 60,
+          title: "Shibuya to Asakusa",
           venue: "Asakusa",
           area: "Taito",
           address: "Asakusa, Taito-ku, Tokyo",
           maps: "Asakusa Station Tokyo",
-          pills: ["~35 min"],
-          notes: "Head to Asakusa with time to spare before the noon museum slot.",
-          transit: "Hibiya Line (Hiroo → Ueno) → Ginza Line (Ueno → Asakusa / Tawaramachi), ~35 min."
+          pills: ["Ginza Line direct", "~35 min", "Leave Shibuya ~11:00 AM"],
+          notes: "Leave Shibuya by about 11:00 AM. Ride the Ginza Line direct to Asakusa, then walk to the museum for the noon booking.",
+          transit: "Ginza Line direct from Shibuya to Asakusa, ~35 min. Then ~8–10 min walk to the Samurai Ninja Museum.",
+          exit: "Asakusa Exit 1 or A4"
         },
         {
           time: "12:00 PM JST",
@@ -641,49 +670,21 @@
           pii: "sumo"
         },
         {
-          time: "5:05–5:45 PM JST",
+          time: "5:05–5:50 PM JST",
           sort: 17 * 60 + 5,
-          title: "Asakusa to Shibuya",
-          venue: "Shibuya Station",
-          area: "Shibuya",
-          address: "Shibuya Station, Shibuya-ku, Tokyo",
-          maps: "Shibuya Station Tokyo",
-          pills: ["Ginza Line direct", "~35 min"],
-          notes: "Leave Asakusa after Sumo Club and ride straight to Shibuya for the crossing and PARCO.",
-          transit: "Ginza Line direct from Asakusa to Shibuya, ~35 min.",
-          exit: "Shibuya Hachiko Exit"
-        },
-        {
-          time: "5:45–7:00 PM JST",
-          sort: 17 * 60 + 45,
-          title: "Shibuya Crossing + Pokémon Center Shibuya",
-          venue: "Pokémon Center Shibuya",
-          area: "Shibuya PARCO 6F",
-          address: "Shibuya PARCO 6F, 15-1 Udagawa-cho, Shibuya-ku, Tokyo 150-8377",
-          maps: "Pokemon Center Shibuya PARCO 15-1 Udagawa-cho",
-          web: "https://shop.pokemon.co.jp/en/shop/pokemoncenter-shibuya",
-          tel: "03-5422-3522",
-          pills: ["Walk-in", "PARCO 10:00 AM–9:00 PM", "Nintendo TOKYO", "Expect crowds"],
-          notes: "See Shibuya Crossing, then browse Pokémon Center Shibuya and Nintendo TOKYO on Shibuya PARCO 6F. PARCO is closed Jan 1–2 and reopens Jan 3 10:00 AM–9:00 PM. Expect holiday crowds. Pokémon Design Lab custom tees are lottery-only on Jan 3, and entries closed Dec 24.",
-          transit: "About a 5 min walk from Shibuya Station Hachiko Exit to Shibuya PARCO.",
-          branch: { flavor: "explore", area: "Shibuya" }
-        },
-        {
-          time: "7:00–7:30 PM JST",
-          sort: 19 * 60,
-          title: "Shibuya to Shinjuku · Omoide Yokocho",
+          title: "Asakusa to Shinjuku West Exit",
           venue: "Shinjuku Station West Exit",
           area: "Shinjuku",
           address: "Shinjuku Station, Shinjuku-ku, Tokyo",
           maps: "Shinjuku Station West Exit Tokyo",
-          pills: ["JR Yamanote ~7 min"],
-          notes: "Ride from Shibuya to Shinjuku for dinner in Omoide Yokocho.",
-          transit: "JR Yamanote Line from Shibuya to Shinjuku, ~7 min. West Exit is the listed approach; during West Exit works, the East Exit can be faster.",
+          pills: ["~35–40 min", "After 5:00 PM"],
+          notes: "Leave Asakusa after Sumo Club ends around 5:00 PM and ride to Shinjuku West Exit for dinner.",
+          transit: "Walk ~5–8 min to Asakusa Station. Ginza Line to Kanda (~11 min), then JR Chuo Line Rapid to Shinjuku (~12 min), then ~3 min walk to the West Exit. About 35–40 min station to West Exit. Alternate: Toei Asakusa Line 1 stop to Kuramae, then Oedo Line to Shinjuku-nishiguchi (~20 min ride). Taxi ~20–25 min.",
           exit: "JR Shinjuku West Exit"
         },
         {
-          time: "7:30 PM JST",
-          sort: 19 * 60 + 30,
+          time: "6:00 PM JST",
+          sort: 18 * 60,
           title: "Dinner at Omoide Yokocho",
           venue: "Omoide Yokocho (Piss Alley)",
           area: "Nishi-Shinjuku",
@@ -696,11 +697,11 @@
           transit: "~2 min walk from JR Shinjuku West Exit into the alley.",
           pay: "Bring cash. Some counters are cash-first.",
           exit: "JR Shinjuku West Exit",
-          branch: { flavor: "backup", group: "jan3-shibuya-dinner" }
+          branch: { flavor: "backup", group: "jan3-shinjuku-dinner" }
         },
         {
-          time: "7:30 PM JST",
-          sort: 19 * 60 + 35,
+          time: "6:00 PM JST",
+          sort: 18 * 60 + 5,
           title: "Suggested spot · Torien",
           venue: "Torien (鳥園)",
           area: "Omoide Yokocho",
@@ -716,8 +717,8 @@
           exit: "JR Shinjuku West Exit"
         },
         {
-          time: "Evening",
-          sort: 21 * 60,
+          time: "~7:30 PM JST",
+          sort: 19 * 60 + 30,
           title: "Return to The New Sanno",
           venue: "The New Sanno",
           area: "Hiroo",
@@ -727,7 +728,7 @@
           web: HOTELS.sanno.web,
           tel: HOTELS.sanno.tel,
           pills: ["Back to Hiroo"],
-          notes: "Return to The New Sanno after dinner in Shinjuku.",
+          notes: "Return to The New Sanno after the earlier Shinjuku dinner.",
           transit: "From Shinjuku: JR Yamanote Line to Ebisu → Hibiya Line to Hiroo, then walk ~7 min. Or taxi ~20 min.",
           taxi: "sanno"
         }
@@ -1035,27 +1036,27 @@
     "2027-01-03": {
       label: "Jan 3",
       stops: [
-        { place: "sanno", time: "Morning", note: "Hiroo to Asakusa" },
+        { place: "sanno", time: "~9:30 AM JST", note: "Hiroo to Shibuya" },
+        { place: "crossing", time: "10:00 AM JST", note: "Shibuya Crossing" },
+        { place: "pokemonShibuya", time: "10:00–11:00 AM JST", note: "PARCO 6F · Nintendo TOKYO · leave by ~11:00 AM" },
+        { place: "shinanoya", time: "Optional", note: "Whiskey · opens 1:00 PM Sunday · not by 10 AM" },
+        { place: "liquorShibuya", time: "Optional", note: "Whiskey · Sunday hours from 11:00 AM · not by 10 AM" },
         { place: "samurai", time: "12:00 PM JST", note: "Booked samurai / ninja" },
         { place: "sensoji", time: "Afternoon", note: "Temple and Nakamise" },
         { place: "sumo", time: "3:00 PM JST", note: "Booked sumo club · ends ~5:00 PM" },
-        { place: "crossing", time: "5:45 PM JST", note: "Shibuya Crossing" },
-        { place: "pokemonShibuya", time: "6:00 PM JST", note: "PARCO 6F · Nintendo TOKYO" },
-        { place: "shinanoya", time: "Optional evening", note: "Whiskey · Dogenzaka" },
-        { place: "liquorShibuya", time: "Optional evening", note: "Whiskey · Center Gai, open late" },
-        { place: "omoide", time: "7:30 PM JST", note: "Omoide Yokocho dinner · cash" },
-        { place: "torien", time: "7:30 PM JST", note: "Suggested yakitori · not reserved" },
-        { place: "sanno", time: "Evening", note: "Back to Hiroo" }
+        { place: "omoide", time: "6:00 PM JST", note: "Omoide Yokocho dinner · cash" },
+        { place: "torien", time: "6:00 PM JST", note: "Suggested yakitori · not reserved" },
+        { place: "sanno", time: "~7:30 PM JST", note: "Back to Hiroo" }
       ],
       legs: [
-        { hop: "1 → 2", text: "Hibiya + Ginza ~35m" },
+        { hop: "1 → 2", text: "Hibiya + JR ~20–25m" },
         { hop: "2 → 3", text: "Walk ~5m" },
-        { hop: "3 → 4", text: "Walk ~5m" },
-        { hop: "4 → 5", text: "Ginza Line ~35m" },
-        { hop: "5 → 6", text: "Walk ~5m" },
-        { hop: "6 → 7", text: "Walk ~6m" },
+        { hop: "3 → 4", text: "Walk ~6m · shop opens 1:00 PM" },
+        { hop: "4 → 5", text: "Walk ~5m · opens 11:00 AM" },
+        { hop: "5 → 6", text: "Ginza Line ~35m + walk" },
+        { hop: "6 → 7", text: "Walk ~5m" },
         { hop: "7 → 8", text: "Walk ~5m" },
-        { hop: "8 → 9", text: "JR Yamanote ~7m" },
+        { hop: "8 → 9", text: "Ginza + JR ~35–40m" },
         { hop: "9 → 10", text: "Walk ~1m" },
         { hop: "10 → 11", text: "JR + Hibiya ~30m" }
       ]
@@ -1150,8 +1151,8 @@
     { area: "Asakusa", tags: ["Viral / Must-Try"], name: "Daikokuya Tempura", why: "Old-school Asakusa tempura, a classic sit-down lunch near Senso-ji.", walk: "Near Senso-ji / Kaminarimon", maps: "Daikokuya Tempura Asakusa" },
     { area: "Asakusa", tags: ["Tech"], name: "Asakusa Hanayashiki", why: "Japan's oldest retro amusement park, right beside Senso-ji.", walk: "2 min from Senso-ji", maps: "Asakusa Hanayashiki" },
     { area: "Asakusa", tags: ["Tech"], name: "Don Quijote Asakusa", why: "Four floors of gadgets, toys, and snacks.", walk: "Near Asakusa Station", maps: "Don Quijote Asakusa" },
-    { area: "Shibuya", tags: ["Whiskey"], name: "Shinanoya Dogenzaka", why: "Independent Scotch and Japanese whisky shop at 1-19-11 Dogenzaka. Tax-Free available. Handy on the Jan 3 Shibuya evening after Pokémon Center.", walk: "About 3 min from Shibuya Mark City Dogenzaka exit", maps: "Shinanoya Dogenzaka 1-19-11 Dogenzaka Shibuya", place: "shinanoya" },
-    { area: "Shibuya", tags: ["Whiskey"], name: "Liquor Mountain SHIBUYA313", why: "Center Gai whisky shop, open late. Tax-Free counter. Easy add-on after Pokémon Center on Jan 3.", walk: "31-3 Udagawacho, Center Gai", maps: "Liquor Mountain SHIBUYA313 31-3 Udagawacho Shibuya", place: "liquorShibuya" },
+    { area: "Shibuya", tags: ["Whiskey"], name: "Shinanoya Dogenzaka", why: "Independent Scotch and Japanese whisky shop at 1-19-11 Dogenzaka. Tax-Free available. On Sun Jan 3 it opens at 1:00 PM, so it does not fit the 10:00–11:00 AM Shibuya stop.", walk: "About 3 min from Shibuya Mark City Dogenzaka exit", maps: "Shinanoya Dogenzaka 1-19-11 Dogenzaka Shibuya", place: "shinanoya" },
+    { area: "Shibuya", tags: ["Whiskey"], name: "Liquor Mountain SHIBUYA313", why: "Center Gai whisky shop. Tax-Free counter. Listed Sunday hours open at 11:00 AM, so it does not open by 10:00 AM and does not fit the Jan 3 morning Shibuya stop. This year's New Year hours for this store were not on the chain holiday list.", walk: "31-3 Udagawacho, Center Gai", maps: "Liquor Mountain SHIBUYA313 31-3 Udagawacho Shibuya", place: "liquorShibuya" },
     { area: "Tokyo Station", tags: ["Whiskey"], name: "Liquors Hasegawa", why: "Yaesu Underground main store at 2-1 Yaesu. Paid tasting pours and a huge Scotch and Japanese whisky wall. About 5 min from Pokémon Center Tokyo DX on Jan 5. Normal hours from Jan 3; closed Jan 1.", walk: "Yaesu Underground, JR Tokyo Station Yaesu side", maps: "Liquors Hasegawa Yaesu Underground 2-1 Yaesu Chuo-ku Tokyo", place: "hasegawa" },
     { area: "Ginza", tags: ["Whiskey"], name: "Liquor Mountain Ginza 777", why: "About 800 whiskies, tastings from ¥100, and a Tax-Free counter at 7-7-7 Ginza. Optional if the Jan 5 schedule has slack.", walk: "Ginza 7-chome, short hop from Nihombashi or Akasaka", maps: "Liquor Mountain Ginza 777 7-7-7 Ginza Chuo-ku Tokyo", place: "liquorGinza" }
   ];
@@ -1170,16 +1171,14 @@
       ]
     },
     {
-      id: "jan3-shibuya-dinner",
+      id: "jan3-shinjuku-dinner",
       dayId: "2027-01-03",
-      title: "Jan 3 · Shibuya dinner backup",
-      why: "If Omoide Yokocho or Torien is packed, closed, or not a fit, use a Shibuya walk-in instead.",
+      title: "Jan 3 · Shinjuku dinner backup",
+      why: "If Omoide Yokocho or Torien is packed, closed, or not a fit, use a kid-friendly dinner near Shinjuku West Exit.",
       items: [
-        { name: "Uobei Shibuya Dogenzaka", walk: "~6 min from Shibuya Station", maps: "Uobei Shibuya Dogenzaka", note: "Bullet-train sushi. Kids love it." },
-        { name: "Sushiro Shibuya", walk: "Near Shibuya Station", maps: "Sushiro Shibuya", note: "Conveyor sushi backup." },
-        { name: "Ichiran Shibuya", walk: "Near Shibuya Station", maps: "Ichiran Shibuya", note: "Tonkotsu ramen in solo booths." },
-        { name: "Shibuya PARCO B1F Chaos Kitchen", walk: "Downstairs from Pokémon Center", maps: "Shibuya PARCO Chaos Kitchen", note: "Right under PARCO 6F, lots of walk-in counters." },
-        { name: "Shibuya Scramble Square 12–13F dining", walk: "At Shibuya Station", maps: "Shibuya Scramble Square dining", note: "Many restaurants with a view." }
+        { name: "Bakery Restaurant Saint Marc Shinjuku Nishiguchi HALC", walk: "HALC 8F, ~3 min from Shinjuku West Exit", maps: "Bakery Restaurant Saint Marc Shinjuku Nishiguchi HALC 1-5-1 Nishishinjuku", note: "Kids menu, kids welcome, all-you-can-eat bread. HALC lists regular hours from Jan 3; official hours 11:00 AM–11:00 PM." },
+        { name: "good spoon Lumine Shinjuku", walk: "Lumine 1 7F, ~1 min from Shinjuku Station", maps: "good spoon Lumine Shinjuku LUMINE1 7F 1-1-5 Nishishinjuku", note: "Pizza, pasta, and cheese plates. Official notice: regular hours resume Jan 3, 2027, 11:00 AM–10:30 PM." },
+        { name: "Jojoen Shinjuku Odakyu HALC", walk: "HALC 8F, ~1–2 min from Shinjuku West Exit", maps: "Jojoen Shinjuku Odakyu HALC 1-5-1 Nishishinjuku", note: "Yakiniku with table seating. Children welcome. HALC lists regular hours from Jan 2; last order 9:45 PM. Reservations recommended." }
       ]
     },
     {
@@ -1307,7 +1306,7 @@
     },
     "2027-01-03": {
       headline: "Cash ~¥8,000–¥12,000",
-      detail: "Samurai Ninja Museum and Sumo Club are already paid. Bring cash for Senso-ji / Nakamise-dori snacks and omikuji, and cash for Omoide Yokocho dinner. Many alley counters are cash-first.",
+      detail: "Samurai Ninja Museum and Sumo Club are already paid. Bring cash for morning Shibuya snacks, Senso-ji / Nakamise-dori snacks and omikuji, and Omoide Yokocho dinner. Many alley counters are cash-first.",
       cash: true
     },
     "2027-01-04": {
@@ -1328,7 +1327,7 @@
     "2026-12-31": { place: "Kamakura / Yokosuka", sky: "Rain", loC: 4, hiC: 12, loF: 39, hiF: 54, rain: 78, tip: "Pack umbrellas and rain jackets." },
     "2027-01-01": { place: "Yokosuka / Yokohama / Tokyo", sky: "Rain", loC: 4, hiC: 15, loF: 39, hiF: 59, rain: 91, tip: "Rain gear; teamLab is indoors. Tokyo 2–16°C, 88% rain." },
     "2027-01-02": { place: "Tokyo", sky: "Clear", loC: -1, hiC: 8, loF: 30, hiF: 46, rain: 0, tip: "Coldest morning; warm layers." },
-    "2027-01-03": { place: "Tokyo", sky: "Mostly Clear", loC: 1, hiC: 8, loF: 34, hiF: 46, rain: 0, tip: "Cool temple day, then evening in Shibuya and Shinjuku; bring a warm layer." },
+    "2027-01-03": { place: "Tokyo", sky: "Mostly Clear", loC: 1, hiC: 8, loF: 34, hiF: 46, rain: 0, tip: "Cool morning in Shibuya, then Asakusa temples and an evening in Shinjuku; bring a warm layer." },
     "2027-01-04": { place: "Tokyo Disneyland", sky: "Clear", loC: 1, hiC: 11, loF: 34, hiF: 52, rain: 0, tip: "Sunny park day, cold after sunset." },
     "2027-01-05": { place: "Tokyo", sky: "Mostly Cloudy", loC: 2, hiC: 10, loF: 36, hiF: 50, rain: 0, tip: "Mild last day; keep a compact umbrella handy." }
   };
@@ -3058,7 +3057,7 @@
       links.push(`<button type="button" class="btn secondary" data-open-branch="nearby" data-area="Asakusa">Explore Asakusa</button>`);
       links.push(`<button type="button" class="btn secondary" data-open-branch="nearby" data-area="Shibuya">Explore Shibuya</button>`);
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan3-asakusa-lunch">Asakusa Plan B</button>`);
-      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan3-shibuya-dinner">Shibuya Plan B</button>`);
+      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan3-shinjuku-dinner">Shinjuku Plan B</button>`);
     } else if (dayId === "2027-01-05") {
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan5-nihonbashi">Nihombashi Plan B</button>`);
     }
