@@ -1,4 +1,5 @@
-const CACHE = "japan-trip-v17";
+const CACHE = "japan-trip-v18";
+const FX_HOSTS = ["open.er-api.com", "api.frankfurter.app", "api.frankfurter.dev"];
 const ASSETS = [
   "./",
   "./index.html",
@@ -40,6 +41,7 @@ self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET") return;
   const url = new URL(req.url);
+  if (FX_HOSTS.indexOf(url.hostname) !== -1) return;
   const leafletCdn = url.hostname === "unpkg.com" && url.pathname.indexOf("/leaflet@1.9.4/") === 0;
   if (url.origin !== self.location.origin && !leafletCdn) return;
 
