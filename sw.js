@@ -1,4 +1,4 @@
-const CACHE = "japan-trip-v18";
+const CACHE = "japan-trip-v19";
 const FX_HOSTS = ["open.er-api.com", "api.frankfurter.app", "api.frankfurter.dev"];
 const ASSETS = [
   "./",
