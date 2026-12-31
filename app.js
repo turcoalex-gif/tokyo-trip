@@ -426,22 +426,26 @@
           web: HOTELS.navy.web,
           tel: HOTELS.navy.tel,
           pills: ["Checkout deadline 11:00 AM", "Overnight bags", "Military ID"],
-          notes: "Check out of Navy Lodge Yokosuka around 9:00–9:30 AM. Checkout deadline is 11:00 AM. Carry the overnight bags; big bags stay at The New Sanno. From Jan 1, 2027 JST, ANA carry-on power banks max out at 100Wh.",
-          transit: "Leave the base, then Keikyu + Minatomirai Line to Motomachi-Chukagai (~50 min) for Yokohama Chinatown.",
+          notes: "Check out of Navy Lodge Yokosuka around 9:00–9:30 AM. Checkout deadline is 11:00 AM. Carry the overnight bags; big bags stay at The New Sanno. This timing still gets you to Motomachi-Chukagai around 10:00 AM, with a short Chinatown walk before Houtenkaku around 11:00 AM. From Jan 1, 2027 JST, ANA carry-on power banks max out at 100Wh.",
+          transit: "Leave the base, then Keikyu + Minatomirai Line to Motomachi-Chukagai (~50 min) for Yokohama Chinatown. Aim to reach Houtenkaku around 11:00 AM.",
           taxi: "navy",
           pii: "navy"
         },
         {
           time: "10:00 AM–12:30 PM JST",
           sort: 10 * 60,
-          title: "Yokohama Chinatown & early lunch",
-          venue: "Yokohama Sichuan Mapo",
+          title: "Yokohama Chinatown · soup dumpling lunch",
+          venue: "Houtenkaku New Building",
           area: "Motomachi-Chukagai · Chinatown",
-          address: "147 Yamashitacho, Naka-ku, Yokohama, Kanagawa 231-0023",
-          maps: "Yokohama Sichuan Mapo 147 Yamashitacho",
-          pills: ["Primary lunch", "Opens 10:30 AM–10:30 PM", "All 3 options open Jan 1"],
-          notes: "Walk Yokohama Chinatown after arriving at Motomachi-Chukagai. Primary lunch: Yokohama Sichuan Mapo, 147 Yamashitacho — opens earliest at 10:30 AM–10:30 PM; Sichuan dishes and xiaolongbao. Option 2: Keitokuchin, 190 Yamashitacho — confirmed open Jan 1 11:00 AM–10:00 PM; classic Sichuan spot (Mapo Tofu) with dim sum / xiaolongbao. Option 3: Houtenkaku, 192-15 Yamashitacho — opens 10:00 AM–10:00 PM; main-street steamed xiaolongbao and pan-fried yaki-shoronpo, a good snack stop before or after sit-down Sichuan lunch. Leave Chinatown by 12:30 PM for teamLab Planets.",
-          transit: "Motomachi-Chukagai Station is the Chinatown stop. Walk the main street and Ichiba-dori for the three lunch options.",
+          address: "192-15 Yamashita-cho, Naka-ku, Yokohama, Kanagawa 231-0023",
+          addressJp: "〒231-0023\n神奈川県横浜市中区山下町192-15",
+          maps: "Houtenkaku New Building 192-15 Yamashitacho Yokohama",
+          web: "https://houtenkaku.com/",
+          tel: "045-681-9016",
+          pills: ["Primary · soup dumplings", "Arrive ~11:00 AM", "Jan 1 hours unconfirmed", "Leave by 12:30 PM"],
+          notes: "Arrive Motomachi-Chukagai around 10:00 AM after the 9:00–9:30 AM Navy Lodge checkout, walk Chinatown, and aim to be at Houtenkaku New Building (鵬天閣 新館) around 11:00 AM. Shanghai xiaolongbao specialist on Chukagai-odori, 192-15 Yamashita-cho, tel 045-681-9016, https://houtenkaku.com/. Steamed xiaolongbao, plus pan-fried soup dumplings at the takeout window. 2F sit-down restaurant, 100 seats, listed 11:00 AM–10:00 PM, no regular holidays. Houtenkaku is not on the official Chinatown New Year list, so Jan 1 hours are unconfirmed. Snack/backup: Wangfujing (王府井) main shop, 191-24 Yamashita-cho, tel 045-641-1595 — famous pan-fried soup dumplings (生煎包); try the 6-piece mix. Wangfujing Restaurant (sit-down), tel 045-226-5717. Both Wangfujing shops are officially confirmed open Jan 1, 10:00 AM–10:00 PM on the chinatown.or.jp 2026–27 holiday list. If Houtenkaku is closed, use Wangfujing so the plan still works. Later alternates: Yokohama Sichuan Mapo, 147 Yamashitacho, and Keitokuchin, 190 Yamashitacho. Leave Chinatown by 12:30 PM for teamLab Planets.",
+          transit: "Motomachi-Chukagai Station is the Chinatown stop. Walk Chukagai-odori to Houtenkaku at 192-15; Wangfujing main shop is next door at 191-24.",
+          pay: "Keep cash handy for soup dumplings and street snacks. Cards and PayPay are listed at Houtenkaku.",
           branch: { flavor: "backup", group: "jan1-chinatown-lunch" }
         },
         {
@@ -453,7 +457,7 @@
           address: "6-1-16 Toyosu, Koto-ku, Tokyo",
           maps: "teamLab Planets TOKYO 6-1-16 Toyosu",
           pills: ["Leave Chinatown by 12:30 PM", "~60 min", "Paid"],
-          notes: "Recommended flow: leave Chinatown by 12:30 PM and go straight to teamLab Planets in Toyosu (~60 min, paid). Big bags are already at The New Sanno. Small daypacks fit teamLab's free lockers (23 × 34 × 37 cm). Larger overnight bags can use Toyosu Station coin lockers or teamLab's outdoor wire-lock stroller area. Plan B: eat right at 10:30 AM, leave Chinatown by 11:45 AM, drop bags at The New Sanno ~12:50 PM, then taxi ~20–25 min to teamLab Planets.",
+          notes: "Recommended flow: soup dumplings at Houtenkaku around 11:00 AM, leave Chinatown by 12:30 PM, and go straight to teamLab Planets in Toyosu (~60 min, paid). Big bags are already at The New Sanno. Small daypacks fit teamLab's free lockers (23 × 34 × 37 cm). Larger overnight bags can use Toyosu Station coin lockers or teamLab's outdoor wire-lock stroller area. Plan B: eat at Wangfujing from 10:00 AM if you need the earlier bag-drop window, leave Chinatown by 11:45 AM, drop bags at The New Sanno ~12:50 PM, then taxi ~20–25 min to teamLab Planets.",
           transit: "Minatomirai / JR / Metro toward Toyosu, about 60 min. Plan B taxi from The New Sanno is ~20–25 min."
         },
         {
@@ -891,7 +895,9 @@
     chinatown: { name: "Yokohama Chinatown", lat: 35.4426638, lng: 139.6451907, kind: "explore", maps: "Yokohama Chinatown" },
     sichuanMapo: { name: "Yokohama Sichuan Mapo", lat: 35.443027, lng: 139.645950, kind: "dining", maps: "Yokohama Sichuan Mapo 147 Yamashitacho" },
     keitokuchin: { name: "Keitokuchin", lat: 35.4427419, lng: 139.6463743, kind: "dining", maps: "Keitokuchin 190 Yamashitacho Yokohama" },
-    houtenkaku: { name: "Houtenkaku", lat: 35.4434696, lng: 139.6467671, kind: "dining", maps: "Houtenkaku 192-15 Yamashitacho Yokohama" },
+    houtenkaku: { name: "Houtenkaku New Building", lat: 35.4434696, lng: 139.6467671, kind: "dining", maps: "Houtenkaku New Building 192-15 Yamashitacho Yokohama" },
+    wangfujing: { name: "Wangfujing main shop", lat: 35.4434337, lng: 139.6464523, kind: "dining", maps: "Wangfujing 191-24 Yamashitacho Yokohama" },
+    wangfujingRest: { name: "Wangfujing Restaurant", lat: 35.4436153, lng: 139.6474229, kind: "dining", maps: "Wangfujing Restaurant 185-6 Yamashitacho Yokohama" },
     teamlab: { name: "teamLab Planets TOKYO", lat: 35.649380, lng: 139.789728, kind: "booked", maps: "teamLab Planets TOKYO 6-1-16 Toyosu" },
     karaoke: { name: "Karaoke Pasela Roppongi", lat: 35.661827, lng: 139.735347, kind: "booked", maps: "Karaoke Pasela Roppongi 5-16-3 Roppongi" },
     fukagawa: { name: "Fukagawa Edo Museum", lat: 35.681052, lng: 139.800548, kind: "explore", maps: "Fukagawa Edo Museum 1-3-28 Shirakawa Koto-ku" },
@@ -996,10 +1002,12 @@
       stops: [
         { place: "navy", time: "9:00 AM JST", note: "Check out Navy Lodge" },
         { place: "chukagai", time: "~10:00 AM JST", note: "Keikyu + Minatomirai ~50 min" },
-        { place: "chinatown", time: "10:00 AM JST", note: "Yokohama Chinatown" },
-        { place: "sichuanMapo", time: "Lunch primary", note: "Opens 10:30 AM" },
-        { place: "keitokuchin", time: "Lunch option 2", note: "Open Jan 1 11:00 AM" },
-        { place: "houtenkaku", time: "Lunch option 3", note: "Xiaolongbao from 10:00 AM" },
+        { place: "chinatown", time: "10:00 AM JST", note: "Walk Chinatown, then soup dumplings" },
+        { place: "houtenkaku", time: "~11:00 AM JST", note: "Primary · soup dumplings" },
+        { place: "wangfujing", time: "Snack / backup", note: "Confirmed open Jan 1 10:00 AM" },
+        { place: "wangfujingRest", time: "Sit-down backup", note: "Confirmed open Jan 1 10:00 AM" },
+        { place: "sichuanMapo", time: "Later alternate", note: "After soup dumplings" },
+        { place: "keitokuchin", time: "Later alternate", note: "Open Jan 1 11:00 AM" },
         { place: "teamlab", time: "2:00 PM JST", note: "Booked · water exhibits" },
         { place: "sanno", time: "~4:30 PM JST", note: "Check in and freshen up" },
         { place: "karaoke", time: "7:00 PM JST", note: "Private karaoke room" },
@@ -1008,13 +1016,15 @@
       legs: [
         { hop: "1 → 2", text: "Keikyu + Minatomirai ~50m" },
         { hop: "2 → 3", text: "Walk ~8m" },
-        { hop: "3 → 4", text: "Walk ~3m" },
-        { hop: "4 → 5", text: "Walk ~2m" },
+        { hop: "3 → 4", text: "Walk ~5m" },
+        { hop: "4 → 5", text: "Walk ~1m" },
         { hop: "5 → 6", text: "Walk ~2m" },
-        { hop: "6 → 7", text: "Train ~60m" },
-        { hop: "7 → 8", text: "Train or taxi ~35m" },
-        { hop: "8 → 9", text: "Hibiya 1 stop or taxi ~10m" },
-        { hop: "9 → 10", text: "Hibiya 1 stop or taxi ~10m" }
+        { hop: "6 → 7", text: "Walk ~3m" },
+        { hop: "7 → 8", text: "Walk ~2m" },
+        { hop: "8 → 9", text: "Train ~60m" },
+        { hop: "9 → 10", text: "Train or taxi ~35m" },
+        { hop: "10 → 11", text: "Hibiya 1 stop or taxi ~10m" },
+        { hop: "11 → 12", text: "Hibiya 1 stop or taxi ~10m" }
       ]
     },
     "2027-01-02": {
@@ -1154,7 +1164,12 @@
     { area: "Shibuya", tags: ["Whiskey"], name: "Shinanoya Dogenzaka", why: "Independent Scotch and Japanese whisky shop at 1-19-11 Dogenzaka. Tax-Free available. On Sun Jan 3 it opens at 1:00 PM, so it does not fit the 10:00–11:00 AM Shibuya stop.", walk: "About 3 min from Shibuya Mark City Dogenzaka exit", maps: "Shinanoya Dogenzaka 1-19-11 Dogenzaka Shibuya", place: "shinanoya" },
     { area: "Shibuya", tags: ["Whiskey"], name: "Liquor Mountain SHIBUYA313", why: "Center Gai whisky shop. Tax-Free counter. Listed Sunday hours open at 11:00 AM, so it does not open by 10:00 AM and does not fit the Jan 3 morning Shibuya stop. This year's New Year hours for this store were not on the chain holiday list.", walk: "31-3 Udagawacho, Center Gai", maps: "Liquor Mountain SHIBUYA313 31-3 Udagawacho Shibuya", place: "liquorShibuya" },
     { area: "Tokyo Station", tags: ["Whiskey"], name: "Liquors Hasegawa", why: "Yaesu Underground main store at 2-1 Yaesu. Paid tasting pours and a huge Scotch and Japanese whisky wall. About 5 min from Pokémon Center Tokyo DX on Jan 5. Normal hours from Jan 3; closed Jan 1.", walk: "Yaesu Underground, JR Tokyo Station Yaesu side", maps: "Liquors Hasegawa Yaesu Underground 2-1 Yaesu Chuo-ku Tokyo", place: "hasegawa" },
-    { area: "Ginza", tags: ["Whiskey"], name: "Liquor Mountain Ginza 777", why: "About 800 whiskies, tastings from ¥100, and a Tax-Free counter at 7-7-7 Ginza. Optional if the Jan 5 schedule has slack.", walk: "Ginza 7-chome, short hop from Nihombashi or Akasaka", maps: "Liquor Mountain Ginza 777 7-7-7 Ginza Chuo-ku Tokyo", place: "liquorGinza" }
+    { area: "Ginza", tags: ["Whiskey"], name: "Liquor Mountain Ginza 777", why: "About 800 whiskies, tastings from ¥100, and a Tax-Free counter at 7-7-7 Ginza. Optional if the Jan 5 schedule has slack.", walk: "Ginza 7-chome, short hop from Nihombashi or Akasaka", maps: "Liquor Mountain Ginza 777 7-7-7 Ginza Chuo-ku Tokyo", place: "liquorGinza" },
+    { area: "Chinatown", tags: ["Viral / Must-Try"], name: "Houtenkaku New Building", why: "Primary Jan 1 soup-dumpling stop. Shanghai xiaolongbao specialist on Chukagai-odori at 192-15 Yamashita-cho. Steamed xiaolongbao, plus pan-fried at the takeout window. 2F sit-down restaurant, 100 seats, listed 11:00 AM–10:00 PM, no regular holidays. Not on the official Chinatown New Year list, so Jan 1 hours are unconfirmed. Aim to arrive ~11:00 AM. Tel 045-681-9016.", walk: "Chukagai-odori · 192-15 Yamashita-cho", maps: "Houtenkaku New Building 192-15 Yamashitacho Yokohama", place: "houtenkaku" },
+    { area: "Chinatown", tags: ["Viral / Must-Try"], name: "Wangfujing main shop", why: "Snack/backup if Houtenkaku is closed. Famous pan-fried soup dumplings (生煎包); try the 6-piece mix. 191-24 Yamashita-cho, tel 045-641-1595. Officially confirmed open Jan 1, 10:00 AM–10:00 PM.", walk: "Next to Houtenkaku on Chukagai-odori", maps: "Wangfujing 191-24 Yamashitacho Yokohama", place: "wangfujing" },
+    { area: "Chinatown", tags: ["Viral / Must-Try"], name: "Wangfujing Restaurant", why: "Sit-down Wangfujing backup at 185-6 Yamashita-cho, tel 045-226-5717. Officially confirmed open Jan 1, 10:00 AM–10:00 PM.", walk: "Chukagai-odori · short walk from the main shop", maps: "Wangfujing Restaurant 185-6 Yamashitacho Yokohama", place: "wangfujingRest" },
+    { area: "Chinatown", tags: ["Viral / Must-Try"], name: "Yokohama Sichuan Mapo", why: "Later alternate after soup dumplings, not the primary lunch. 147 Yamashitacho. Listed hours 10:30 AM–10:30 PM.", walk: "Hong Kong Road · 147 Yamashitacho", maps: "Yokohama Sichuan Mapo 147 Yamashitacho", place: "sichuanMapo" },
+    { area: "Chinatown", tags: ["Viral / Must-Try"], name: "Keitokuchin", why: "Later alternate. 190 Yamashitacho on Ichiba-dori. Confirmed open Jan 1 11:00 AM–10:00 PM. Mapo tofu with dim sum / xiaolongbao.", walk: "Ichiba-dori · 190 Yamashitacho", maps: "Keitokuchin 190 Yamashitacho Yokohama", place: "keitokuchin" }
   ];
 
   const BACKUPS = [
@@ -1207,10 +1222,12 @@
       id: "jan1-chinatown-lunch",
       dayId: "2027-01-01",
       title: "Jan 1 · Yokohama Chinatown lunch options",
-      why: "All three are open Jan 1. Primary is Yokohama Sichuan Mapo, which opens earliest at 10:30 AM.",
+      why: "Soup dumplings are the priority. Primary is Houtenkaku New Building around 11:00 AM. Jan 1 hours there are unconfirmed. If Houtenkaku is closed, use Wangfujing, which is confirmed open Jan 1 10:00 AM–10:00 PM.",
       items: [
-        { name: "Keitokuchin", walk: "190 Yamashitacho · Ichiba-dori", maps: "Keitokuchin 190 Yamashitacho Yokohama", note: "Confirmed open Jan 1 11:00 AM–10:00 PM. Classic authentic Sichuan spot (Mapo Tofu) with dim sum / xiaolongbao." },
-        { name: "Houtenkaku", walk: "192-15 Yamashitacho · main street", maps: "Houtenkaku 192-15 Yamashitacho Yokohama", note: "Opens 10:00 AM–10:00 PM. Steamed xiaolongbao and pan-fried yaki-shoronpo. Good snack stop before or after sit-down Sichuan lunch." }
+        { name: "Wangfujing main shop", walk: "191-24 Yamashitacho · Chukagai-odori · next to Houtenkaku", maps: "Wangfujing 191-24 Yamashitacho Yokohama", note: "Snack/backup. Famous pan-fried soup dumplings (生煎包); try the 6-piece mix. Tel 045-641-1595. Officially confirmed open Jan 1, 10:00 AM–10:00 PM." },
+        { name: "Wangfujing Restaurant", walk: "185-6 Yamashitacho · sit-down", maps: "Wangfujing Restaurant 185-6 Yamashitacho Yokohama", note: "Sit-down Wangfujing backup. Tel 045-226-5717. Officially confirmed open Jan 1, 10:00 AM–10:00 PM." },
+        { name: "Yokohama Sichuan Mapo", walk: "147 Yamashitacho · later alternate", maps: "Yokohama Sichuan Mapo 147 Yamashitacho", note: "Later alternate, not the primary lunch. Listed hours 10:30 AM–10:30 PM." },
+        { name: "Keitokuchin", walk: "190 Yamashitacho · Ichiba-dori · later alternate", maps: "Keitokuchin 190 Yamashitacho Yokohama", note: "Later alternate. Confirmed open Jan 1 11:00 AM–10:00 PM. Mapo tofu with dim sum / xiaolongbao." }
       ]
     },
     {
@@ -1219,7 +1236,7 @@
       title: "Jan 1 · teamLab bag Plan B",
       why: "Recommended flow is Chinatown until 12:30 PM, then straight to teamLab Planets with overnight bags. Use Plan B if you want a New Sanno bag drop first.",
       items: [
-        { name: "Plan B · New Sanno bag drop first", walk: "Eat at 10:30 AM, leave Chinatown by 11:45 AM", maps: "The New Sanno 4-12-20 Minami-Azabu Minato-ku Tokyo", note: "Drop bags at The New Sanno ~12:50 PM, then taxi ~20–25 min to teamLab Planets." },
+        { name: "Plan B · New Sanno bag drop first", walk: "Eat at Wangfujing from 10:00 AM, leave Chinatown by 11:45 AM", maps: "The New Sanno 4-12-20 Minami-Azabu Minato-ku Tokyo", note: "Wangfujing is confirmed open Jan 1 from 10:00 AM, so this earlier lunch still works if Houtenkaku is closed or you need the bag drop. Drop bags at The New Sanno ~12:50 PM, then taxi ~20–25 min to teamLab Planets." },
         { name: "Toyosu Station coin lockers", walk: "At Toyosu Station before teamLab", maps: "Toyosu Station Tokyo", note: "Use for larger overnight bags. teamLab free lockers fit 23 × 34 × 37 cm daypacks." },
         { name: "teamLab outdoor wire-lock stroller area", walk: "At teamLab Planets", maps: "teamLab Planets TOKYO 6-1-16 Toyosu", note: "Larger overnight bags can use this outdoor wire-lock area if lockers are full." }
       ]
@@ -1296,7 +1313,7 @@
     },
     "2027-01-01": {
       headline: "Cash needed ~¥10,000–¥15,000",
-      detail: "Yokohama Chinatown street snacks and dumplings, plus coin lockers if used. teamLab Planets is already paid. Karaoke Pasela Roppongi is pay at venue, card OK. The New Sanno is cashless.",
+      detail: "Houtenkaku and Wangfujing soup dumplings, plus other Chinatown street snacks and coin lockers if used. teamLab Planets is already paid. Karaoke Pasela Roppongi is pay at venue, card OK. The New Sanno is cashless.",
       cash: true
     },
     "2027-01-02": {
@@ -1371,7 +1388,7 @@
     "Ride the Enoden train in Kamakura",
     "Spot a Pikachu (Pokémon Center or street)",
     "Try a gachapon capsule machine",
-    "Eat a hot soup dumpling in Chinatown",
+    "Eat xiaolongbao soup dumplings in Chinatown",
     "Try melonpan or a konbini onigiri",
     "Ring a temple/shrine bell and draw an omikuji fortune",
     "Walk across Shibuya Crossing",
@@ -3049,6 +3066,7 @@
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="dec31-kamakura-lunch">Kamakura lunch Plan B</button>`);
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="dec31-yokosuka-dinner">Yokosuka dinner Plan B</button>`);
     } else if (dayId === "2027-01-01") {
+      links.push(`<button type="button" class="btn secondary" data-open-branch="nearby" data-area="Chinatown">Explore Chinatown</button>`);
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan1-chinatown-lunch">Chinatown lunch Plan B</button>`);
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan1-teamlab-bags">teamLab bag Plan B</button>`);
     } else if (dayId === "2027-01-02") {
@@ -3067,7 +3085,7 @@
 
   function renderExplore() {
     const flavor = state.exploreFlavor === "backup" ? "backup" : "nearby";
-    const areas = ["all", "Harajuku", "Shibuya", "Asakusa", "Tokyo Station", "Ginza"];
+    const areas = ["all", "Harajuku", "Shibuya", "Asakusa", "Chinatown", "Tokyo Station", "Ginza"];
     const tags = ["all", "Tech", "Pokémon", "Fashion", "Viral / Must-Try", "Whiskey"];
     let body = "";
     if (flavor === "nearby") {
@@ -3111,7 +3129,7 @@
     main.innerHTML = `<section class="hero">
         <p class="kicker">Branch plans</p>
         <h2>Explore nearby & Plan B</h2>
-        <p class="lede">Area ideas for Harajuku, Shibuya, and Asakusa, plus close-by backups if a walk-in is closed or the wait is long. New Year crowds are real.</p>
+        <p class="lede">Area ideas for Harajuku, Shibuya, Asakusa, and Yokohama Chinatown, plus close-by backups if a walk-in is closed or the wait is long. New Year crowds are real.</p>
       </section>
       <div class="subtabs">
         <button type="button" class="subtab${flavor === "nearby" ? " is-active" : ""}" data-explore-flavor="nearby">Explore Nearby</button>
