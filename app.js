@@ -411,13 +411,13 @@
       short: "1",
       month: "Jan",
       title: "New Year's Day",
-      subtitle: "Yokosuka → Toyosu lunch → teamLab Planets → free evening at The New Sanno",
+      subtitle: "What we did: Yokosuka → Ginza → teamLab Planets → The New Sanno",
       stay: "The New Sanno",
       events: [
         {
-          time: "~10:30 AM JST",
+          time: "Morning",
           sort: 10 * 60 + 30,
-          title: "Check out Navy Lodge · walk to JR Yokosuka Station",
+          title: "Checked out of Navy Lodge · walked to JR Yokosuka Station",
           venue: "Navy Lodge Yokosuka",
           area: "Yokosuka Naval Base",
           address: HOTELS.navy.address,
@@ -425,56 +425,71 @@
           maps: HOTELS.navy.maps,
           web: HOTELS.navy.web,
           tel: HOTELS.navy.tel,
-          pills: ["Checkout deadline 11:00 AM", "Overnight bags", "Military ID"],
-          notes: "Check out of Navy Lodge Yokosuka by the 11:00 AM deadline. Around 10:30 AM, walk out the main gate to JR Yokosuka Station (~10 min). Carry the overnight bags; bag drop at The New Sanno is after teamLab. From Jan 1, 2027 JST, ANA carry-on power banks max out at 100Wh.",
-          transit: "Walk out the main gate to JR Yokosuka Station, about 10 min. Keep military ID handy.",
+          pills: ["Checked out", "Walked to JR Yokosuka", "Military ID"],
+          notes: "Checked out of Navy Lodge Yokosuka and walked to JR Yokosuka Station with the overnight bags. Bag drop at The New Sanno came after teamLab.",
+          transit: "Walked out the main gate to JR Yokosuka Station.",
           taxi: "navy",
           pii: "navy",
           place: "navy"
         },
         {
-          time: "~10:40 AM JST",
+          time: "Late morning",
           sort: 10 * 60 + 40,
-          title: "JR Yokosuka Line to Shimbashi",
+          title: "JR Yokosuka Line to Shimbashi, then walked to Ginza",
           venue: "JR Yokosuka Station",
-          area: "Yokosuka",
+          area: "Yokosuka → Shimbashi → Ginza",
           address: "JR Yokosuka Station, Yokosuka, Kanagawa",
           maps: "Yokosuka Station Kanagawa",
-          pills: ["Direct ~70 min", "Board at Yokosuka for seats", "Holiday timetable"],
-          notes: "Take the JR Yokosuka Line direct to Shimbashi (~70 min). Board at JR Yokosuka Station so the family can get seats. Jan 1 runs a holiday timetable, so check the next Tokyo-bound departure on the platform board.",
-          transit: "JR Yokosuka Line from Yokosuka to Shimbashi, about 70 min, no transfer.",
+          pills: ["JR Yokosuka Line", "Shimbashi", "Walked to Ginza"],
+          notes: "Took the JR Yokosuka Line from Yokosuka to Shimbashi, then walked to Ginza for lunch.",
+          transit: "JR Yokosuka Line Yokosuka → Shimbashi, then walked to Ginza.",
           place: "yokosukaStation"
         },
         {
-          time: "~11:50 AM JST",
-          sort: 11 * 60 + 50,
-          title: "Yurikamome Shimbashi to Toyosu",
+          time: "Midday",
+          sort: 12 * 60,
+          title: "Lunch at Trattoria Liana",
+          venue: "Trattoria Liana",
+          area: "Ginza",
+          address: "Daiichi Miyuki Bldg B1, 5-10-6 Ginza, Chuo-ku, Tokyo",
+          addressJp: "〒104-0061\n東京都中央区銀座5-10-6\n第一御幸ビル B1",
+          maps: "Trattoria Liana 5-10-6 Ginza",
+          web: "https://tabelog.com/tokyo/A1301/A130101/13053722/",
+          tel: "03-5568-5655",
+          pills: ["Ginza lunch", "B1", "Cards accepted"],
+          notes: "Ate lunch at Trattoria Liana, 5-10-6 Ginza, B1.",
+          transit: "Walked from Shimbashi into Ginza.",
+          pay: "Cards accepted.",
+          place: "liana"
+        },
+        {
+          time: "After lunch",
+          sort: 13 * 60,
+          title: "Hakuhinkan Toy Park",
+          venue: "Hakuhinkan Toy Park",
+          area: "Ginza",
+          address: "8-8-11 Ginza, Chuo-ku, Tokyo 104-8132",
+          addressJp: "〒104-8132\n東京都中央区銀座8-8-11\n博品館トイパーク",
+          maps: "Hakuhinkan Toy Park 8-8-11 Ginza",
+          web: "https://www.hakuhinkan.co.jp/toypark/",
+          tel: "03-3571-8008",
+          pills: ["Toy store", "Ginza 8-chome"],
+          notes: "Visited Hakuhinkan Toy Park at 8-8-11 Ginza after lunch.",
+          transit: "Walked in Ginza from Trattoria Liana to Hakuhinkan Toy Park.",
+          place: "hakuhinkan"
+        },
+        {
+          time: "Afternoon",
+          sort: 13 * 60 + 30,
+          title: "Yurikamome Shimbashi to Shin-Toyosu",
           venue: "Shimbashi Station",
           area: "Shimbashi",
           address: "Shimbashi Station, Minato-ku, Tokyo",
           maps: "Shimbashi Station Tokyo",
-          pills: ["Yurikamome ~30 min", "Taxi alternative ~15 min"],
-          notes: "Transfer from JR Shimbashi to Yurikamome Shimbashi via the Shiodome side (~3 min) and ride to Toyosu (~30 min). Alternative: taxi from Shimbashi to Toyosu, about 15 min.",
-          transit: "Yurikamome Shimbashi → Toyosu, about 30 min. Taxi is the faster backup at about 15 min.",
+          pills: ["Yurikamome", "Shin-Toyosu"],
+          notes: "Walked back to Shimbashi and rode the Yurikamome from Shimbashi to Shin-Toyosu for teamLab Planets.",
+          transit: "Yurikamome Shimbashi → Shin-Toyosu.",
           place: "shimbashi"
-        },
-        {
-          time: "~12:15 PM JST",
-          sort: 12 * 60 + 15,
-          title: "Lunch in Toyosu · locker overnight bags",
-          venue: "Urban Dock LaLaport Toyosu",
-          area: "Toyosu",
-          address: "2-4-9 Toyosu, Koto-ku, Tokyo 135-8614",
-          addressJp: "〒135-8614\n東京都江東区豊洲2-4-9\nアーバンドック ららぽーと豊洲",
-          maps: "Urban Dock LaLaport Toyosu 2-4-9 Toyosu Koto-ku Tokyo",
-          web: "https://mitsui-shopping-park.com/lalaport/toyosu/",
-          tel: "0570-077-732",
-          pills: ["Lunch ~12:15 PM", "LaLaport or Senkyaku Banrai", "Locker bags first"],
-          notes: "Arrive Toyosu around 12:15 PM and put overnight bags in a Toyosu Station or LaLaport coin locker before lunch. teamLab free lockers are only 23 × 34 × 37 cm. Lunch option 1: Urban Dock LaLaport Toyosu, next to Toyosu Station. Official Jan 1 hours: food court 11:00 AM–7:00 PM, restaurants 11:00 AM–8:00 PM, shops 10:00 AM–7:00 PM (https://mitsui-shopping-park.com/lalaport/toyosu/info/3680958.html). Lunch option 2: Toyosu Senkyaku Banrai, the market-style food hall at Shijo-mae (Yurikamome), 6-5-1 Toyosu. Open normally on Jan 1 with New Year events; sushi and seafood (https://www.toyosu-senkyakubanrai.jp/nenmatsunenshi). Leave lunch in time for the 2:00 PM teamLab entry.",
-          transit: "LaLaport is directly connected to Toyosu Station. Senkyaku Banrai is two Yurikamome stops toward Shimbashi at Shijo-mae, then the 2F pedestrian deck (~4 min).",
-          pay: "Keep cash handy for lunch counters and coin lockers. Cards and IC are accepted at many Toyosu shops.",
-          branch: { flavor: "backup", group: "jan1-toyosu-lunch" },
-          place: "lalaport"
         },
         {
           time: "2:00 PM JST",
@@ -486,17 +501,30 @@
           maps: "teamLab Planets TOKYO 6-1-16 Toyosu",
           web: "https://teamlabplanets.dmm.com/en",
           pills: ["4 guests", "2 adults · 2 kids", "¥14,200 paid"],
-          notes: "Wear shorts or rollable pants — some exhibits are knee-deep water. Barefoot areas. Free lockers fit only 23 × 34 × 37 cm, so overnight bags should already be in a Toyosu Station or LaLaport coin locker. Larger items that do not fit a coin locker can be wire-locked in teamLab's outdoor stroller area. After teamLab, pick up the lockers and take the bags to The New Sanno.",
-          transit: "Shin-Toyosu is one Yurikamome stop from Toyosu, or a short walk. From Shijo-mae, Shin-Toyosu is the next stop toward Toyosu.",
+          notes: "Visited teamLab Planets. Some exhibits are knee-deep water, with barefoot areas. Free lockers fit only 23 × 34 × 37 cm. Larger items can be wire-locked in teamLab's outdoor stroller area.",
+          transit: "Arrived at Shin-Toyosu, then walked to teamLab Planets.",
           pay: "Already paid.",
           tip: "Roll pants above the knee. Bring a small towel if you have one.",
           pii: "teamlab",
           place: "teamlab"
         },
         {
-          time: "~5:00 PM JST",
+          time: "After teamLab",
+          sort: 16 * 60 + 30,
+          title: "Back to Hiroo · Yurakucho Line, then Hibiya Line",
+          venue: "Toyosu Station",
+          area: "Toyosu → Hiroo",
+          address: "Toyosu Station, Koto-ku, Tokyo",
+          maps: "Toyosu Station Tokyo",
+          pills: ["Yurakucho Line", "Walk to Hibiya", "Hibiya Line to Hiroo"],
+          notes: "After teamLab, rode the Yurakucho Line from Toyosu to Yurakucho, walked to Hibiya, then took the Hibiya Line to Hiroo.",
+          transit: "Yurakucho Line Toyosu → Yurakucho, walk to Hibiya, then Hibiya Line to Hiroo.",
+          place: "toyosuStation"
+        },
+        {
+          time: "Late afternoon",
           sort: 17 * 60,
-          title: "Check in · The New Sanno · bag drop",
+          title: "Checked in · The New Sanno · bag drop",
           venue: "The New Sanno",
           area: "Hiroo",
           address: HOTELS.sanno.address,
@@ -504,16 +532,16 @@
           maps: HOTELS.sanno.maps,
           web: HOTELS.sanno.web,
           tel: HOTELS.sanno.tel,
-          pills: ["Check-in ~5:00 PM", "Bag drop after teamLab", "Front desk cashless"],
-          notes: "After teamLab, retrieve the overnight bags from the Toyosu lockers and head to The New Sanno for check-in and bag drop around 5:00 PM. That timing leaves a buffer after the 2:00 PM entry, locker pickup, and the trip to Hiroo. The evening is free at the hotel.",
-          transit: "From Toyosu: Yurakucho Line toward the Hibiya Line, or taxi to Hiroo (~25–35 min).",
+          pills: ["Checked in", "Bag drop", "Front desk cashless"],
+          notes: "Checked in at The New Sanno and dropped the bags.",
+          transit: "Arrived in Hiroo from the Hibiya Line, then walked to The New Sanno.",
           taxi: "sanno",
           place: "sanno"
         },
         {
           time: "Evening",
           sort: 19 * 60,
-          title: "Free evening at The New Sanno",
+          title: "Evening at The New Sanno · dinner, pool, and hot tub",
           venue: "The New Sanno",
           area: "Hiroo",
           address: HOTELS.sanno.address,
@@ -521,9 +549,9 @@
           maps: HOTELS.sanno.maps,
           web: HOTELS.sanno.web,
           tel: HOTELS.sanno.tel,
-          pills: ["Free evening", "Stay in Hiroo", "Front desk cashless"],
-          notes: "The evening is free at The New Sanno. Rest at the hotel after check-in and bag drop.",
-          transit: "Stay at The New Sanno in Hiroo.",
+          pills: ["Dinner at the hotel", "Pool", "Hot tub"],
+          notes: "Spent the evening at The New Sanno with dinner, the pool, and the hot tub.",
+          transit: "Stayed at The New Sanno in Hiroo.",
           taxi: "sanno",
           place: "sanno"
         }
@@ -611,9 +639,27 @@
           tel: "+81 050-5443-1691",
           pills: ["4 guests", "Seat-only", "Cashless"],
           notes: "Classic izakaya-style dinner near the hotel. Seat-only reservation.",
-          transit: "From Shinjuku: taxi ~20–25 min, or JR Yamanote Line to Shibuya then taxi ~10 min. After dinner, ~10–12 min walk or 5 min taxi to The New Sanno.",
+          transit: "From Karaoke Pasela Roppongi: about a 15 min walk or 5 min taxi. After dinner, ~10–12 min walk or 5 min taxi to The New Sanno.",
           pay: "Cashless · pay at venue.",
-          pii: "gonpachi"
+          pii: "gonpachi",
+          place: "gonpachi"
+        },
+        {
+          time: "Evening",
+          sort: 19 * 60,
+          title: "Return to The New Sanno",
+          venue: "The New Sanno",
+          area: "Hiroo",
+          address: HOTELS.sanno.address,
+          addressJp: HOTELS.sanno.addressJp,
+          maps: HOTELS.sanno.maps,
+          web: HOTELS.sanno.web,
+          tel: HOTELS.sanno.tel,
+          pills: ["Back to Hiroo"],
+          notes: "Return to The New Sanno after dinner at Gonpachi Nishi-Azabu.",
+          transit: "From Gonpachi Nishi-Azabu: ~10–12 min walk or 5 min taxi to The New Sanno.",
+          taxi: "sanno",
+          place: "sanno"
         }
       ]
     },
@@ -930,10 +976,9 @@
     gorkha: { name: "Gorkha Palace Yokosuka", lat: 35.2831271, lng: 139.6687852, kind: "dining", maps: "Gorkha Palace Yokosuka 1-21 Otakicho" },
     shimbashi: { name: "Shimbashi Station", lat: 35.6661713, lng: 139.7582202, kind: "transit", maps: "Shimbashi Station Tokyo" },
     toyosuStation: { name: "Toyosu Station", lat: 35.6537476, lng: 139.7954311, kind: "transit", maps: "Toyosu Station Tokyo" },
-    shijoMae: { name: "Shijo-mae Station", lat: 35.6457626, lng: 139.7857780, kind: "transit", maps: "Shijo-mae Station Tokyo" },
-    lalaport: { name: "Urban Dock LaLaport Toyosu", lat: 35.6555766, lng: 139.7923065, kind: "dining", maps: "Urban Dock LaLaport Toyosu 2-4-9 Toyosu Koto-ku Tokyo" },
-    senkyaku: { name: "Toyosu Senkyaku Banrai", lat: 35.6454603, lng: 139.7836574, kind: "dining", maps: "Toyosu Senkyaku Banrai 6-5-1 Toyosu Koto-ku Tokyo" },
     teamlab: { name: "teamLab Planets TOKYO", lat: 35.649380, lng: 139.789728, kind: "booked", maps: "teamLab Planets TOKYO 6-1-16 Toyosu" },
+    liana: { name: "Trattoria Liana", lat: 35.6696155, lng: 139.7653113, kind: "dining", maps: "Trattoria Liana 5-10-6 Ginza" },
+    hakuhinkan: { name: "Hakuhinkan Toy Park", lat: 35.6678557, lng: 139.7610007, kind: "explore", maps: "Hakuhinkan Toy Park 8-8-11 Ginza" },
     karaoke: { name: "Karaoke Pasela Roppongi", lat: 35.661827, lng: 139.735347, kind: "booked", maps: "Karaoke Pasela Roppongi 5-16-3 Roppongi" },
     fukagawa: { name: "Fukagawa Edo Museum", lat: 35.681052, lng: 139.800548, kind: "explore", maps: "Fukagawa Edo Museum 1-3-28 Shirakawa Koto-ku" },
     gonpachi: { name: "Gonpachi Nishi-Azabu", lat: 35.660198, lng: 139.723574, kind: "dining", maps: "Gonpachi Nishi-Azabu 1-13-11 Nishiazabu" },
@@ -1035,25 +1080,27 @@
     "2027-01-01": {
       label: "Jan 1",
       stops: [
-        { place: "navy", time: "~10:30 AM JST", note: "Check out Navy Lodge" },
-        { place: "yokosukaStation", time: "~10:40 AM JST", note: "Walk from main gate ~10 min" },
-        { place: "shimbashi", time: "~11:50 AM JST", note: "JR Yokosuka Line ~70 min" },
-        { place: "toyosuStation", time: "~12:15 PM JST", note: "Yurikamome ~30 min · lockers" },
-        { place: "lalaport", time: "Lunch option", note: "Next to Toyosu Station · Jan 1 hours" },
-        { place: "shijoMae", time: "Lunch option", note: "Yurikamome for Senkyaku Banrai" },
-        { place: "senkyaku", time: "Lunch option", note: "Market-style food hall · sushi" },
+        { place: "navy", time: "Morning", note: "Checked out of Navy Lodge" },
+        { place: "yokosukaStation", time: "Morning", note: "Walked from the main gate" },
+        { place: "shimbashi", time: "Late morning", note: "JR Yokosuka Line, then walked to Ginza" },
+        { place: "liana", time: "Midday", note: "Lunch · 5-10-6 Ginza B1" },
+        { place: "hakuhinkan", time: "After lunch", note: "Hakuhinkan Toy Park · 8-8-11 Ginza" },
+        { place: "shimbashi", time: "Afternoon", note: "Yurikamome to Shin-Toyosu" },
         { place: "teamlab", time: "2:00 PM JST", note: "Booked · water exhibits" },
-        { place: "sanno", time: "~5:00 PM JST", note: "Check in, then free evening" }
+        { place: "toyosuStation", time: "After teamLab", note: "Yurakucho Line to Yurakucho" },
+        { place: "sanno", time: "Late afternoon", note: "Checked in and dropped bags" },
+        { place: "sanno", time: "Evening", note: "Dinner, pool, and hot tub" }
       ],
       legs: [
         { hop: "1 → 2", text: "Walk ~10m" },
         { hop: "2 → 3", text: "JR Yokosuka Line ~70m" },
-        { hop: "3 → 4", text: "Yurikamome ~30m or taxi ~15m" },
-        { hop: "4 → 5", text: "Connected to Toyosu Station" },
-        { hop: "5 → 6", text: "Yurikamome 2 stops or walk" },
-        { hop: "6 → 7", text: "Walk ~4m · 2F deck" },
-        { hop: "7 → 8", text: "Yurikamome 1 stop or short walk" },
-        { hop: "8 → 9", text: "Train or taxi ~30–40m" }
+        { hop: "3 → 4", text: "Walk to Ginza ~12m" },
+        { hop: "4 → 5", text: "Walk in Ginza ~10m" },
+        { hop: "5 → 6", text: "Walk to Shimbashi ~5m" },
+        { hop: "6 → 7", text: "Yurikamome to Shin-Toyosu, then walk" },
+        { hop: "7 → 8", text: "Walk to Toyosu Station" },
+        { hop: "8 → 9", text: "Yurakucho Line to Yurakucho, walk to Hibiya, Hibiya Line to Hiroo" },
+        { hop: "9 → 10", text: "Stay at The New Sanno" }
       ]
     },
     "2027-01-02": {
@@ -1080,8 +1127,6 @@
         { place: "sanno", time: "~9:30 AM JST", note: "Hiroo to Shibuya" },
         { place: "crossing", time: "10:00 AM JST", note: "Shibuya Crossing" },
         { place: "pokemonShibuya", time: "10:00–11:00 AM JST", note: "PARCO 6F · Nintendo TOKYO · leave by ~11:00 AM" },
-        { place: "shinanoya", time: "Optional", note: "Whiskey · opens 1:00 PM Sunday · not by 10 AM" },
-        { place: "liquorShibuya", time: "Optional", note: "Whiskey · Sunday hours from 11:00 AM · not by 10 AM" },
         { place: "samurai", time: "12:00 PM JST", note: "Booked samurai / ninja" },
         { place: "sensoji", time: "Afternoon", note: "Temple and Nakamise" },
         { place: "sumo", time: "3:00 PM JST", note: "Booked sumo club · ends ~5:00 PM" },
@@ -1092,14 +1137,12 @@
       legs: [
         { hop: "1 → 2", text: "Hibiya + JR ~20–25m" },
         { hop: "2 → 3", text: "Walk ~5m" },
-        { hop: "3 → 4", text: "Walk ~6m · shop opens 1:00 PM" },
-        { hop: "4 → 5", text: "Walk ~5m · opens 11:00 AM" },
-        { hop: "5 → 6", text: "Ginza Line ~35m + walk" },
-        { hop: "6 → 7", text: "Walk ~5m" },
-        { hop: "7 → 8", text: "Walk ~5m" },
-        { hop: "8 → 9", text: "Ginza + JR ~35–40m" },
-        { hop: "9 → 10", text: "Walk ~1m" },
-        { hop: "10 → 11", text: "JR + Hibiya ~30m" }
+        { hop: "3 → 4", text: "Ginza Line ~35m + walk" },
+        { hop: "4 → 5", text: "Walk ~5m" },
+        { hop: "5 → 6", text: "Walk ~5m" },
+        { hop: "6 → 7", text: "Ginza + JR ~35–40m" },
+        { hop: "7 → 8", text: "Walk ~1m" },
+        { hop: "8 → 9", text: "JR + Hibiya ~30m" }
       ]
     },
     "2027-01-04": {
@@ -1196,8 +1239,8 @@
     { area: "Shibuya", tags: ["Whiskey"], name: "Liquor Mountain SHIBUYA313", why: "Center Gai whisky shop. Tax-Free counter. Listed Sunday hours open at 11:00 AM, so it does not open by 10:00 AM and does not fit the Jan 3 morning Shibuya stop. This year's New Year hours for this store were not on the chain holiday list.", walk: "31-3 Udagawacho, Center Gai", maps: "Liquor Mountain SHIBUYA313 31-3 Udagawacho Shibuya", place: "liquorShibuya" },
     { area: "Tokyo Station", tags: ["Whiskey"], name: "Liquors Hasegawa", why: "Yaesu Underground main store at 2-1 Yaesu. Paid tasting pours and a huge Scotch and Japanese whisky wall. About 5 min from Pokémon Center Tokyo DX on Jan 5. Normal hours from Jan 3; closed Jan 1.", walk: "Yaesu Underground, JR Tokyo Station Yaesu side", maps: "Liquors Hasegawa Yaesu Underground 2-1 Yaesu Chuo-ku Tokyo", place: "hasegawa" },
     { area: "Ginza", tags: ["Whiskey"], name: "Liquor Mountain Ginza 777", why: "About 800 whiskies, tastings from ¥100, and a Tax-Free counter at 7-7-7 Ginza. Optional if the Jan 5 schedule has slack.", walk: "Ginza 7-chome, short hop from Nihombashi or Akasaka", maps: "Liquor Mountain Ginza 777 7-7-7 Ginza Chuo-ku Tokyo", place: "liquorGinza" },
-    { area: "Toyosu", tags: ["Viral / Must-Try"], name: "Urban Dock LaLaport Toyosu", why: "Jan 1 lunch next to Toyosu Station. Official New Year hours: food court 11:00 AM–7:00 PM, restaurants 11:00 AM–8:00 PM, shops 10:00 AM–7:00 PM. Coin lockers on site for overnight bags before teamLab.", walk: "Directly connected to Toyosu Station", maps: "Urban Dock LaLaport Toyosu 2-4-9 Toyosu Koto-ku Tokyo", place: "lalaport" },
-    { area: "Toyosu", tags: ["Viral / Must-Try"], name: "Toyosu Senkyaku Banrai", why: "Market-style food hall at Shijo-mae with sushi and seafood. Official New Year notice: open normally on Jan 1 with New Year events. Address 6-5-1 Toyosu, next to Toyosu Market.", walk: "Yurikamome Shijo-mae · 2F pedestrian deck · ~4 min", maps: "Toyosu Senkyaku Banrai 6-5-1 Toyosu Koto-ku Tokyo", place: "senkyaku" }
+    { area: "Ginza", tags: ["Viral / Must-Try"], name: "Trattoria Liana", why: "Jan 1 lunch at 5-10-6 Ginza, B1.", walk: "Ginza / Higashi-Ginza", maps: "Trattoria Liana 5-10-6 Ginza", place: "liana" },
+    { area: "Ginza", tags: ["Viral / Must-Try"], name: "Hakuhinkan Toy Park", why: "Jan 1 toy-store stop at 8-8-11 Ginza after lunch.", walk: "About 3 min from JR Shimbashi Ginza Exit", maps: "Hakuhinkan Toy Park 8-8-11 Ginza", place: "hakuhinkan" }
   ];
 
   const BACKUPS = [
@@ -1247,25 +1290,14 @@
       ]
     },
     {
-      id: "jan1-toyosu-lunch",
-      dayId: "2027-01-01",
-      title: "Jan 1 · Toyosu lunch options",
-      why: "Lunch is around 12:15 PM in Toyosu before the 2:00 PM teamLab entry. Use LaLaport next to Toyosu Station, or Senkyaku Banrai at Shijo-mae for sushi and seafood.",
-      items: [
-        { name: "Urban Dock LaLaport Toyosu", walk: "Directly connected to Toyosu Station · 2-4-9 Toyosu", maps: "Urban Dock LaLaport Toyosu 2-4-9 Toyosu Koto-ku Tokyo", note: "Jan 1 hours: food court 11:00 AM–7:00 PM, restaurants 11:00 AM–8:00 PM, shops 10:00 AM–7:00 PM. Source: https://mitsui-shopping-park.com/lalaport/toyosu/info/3680958.html" },
-        { name: "Toyosu Senkyaku Banrai", walk: "Yurikamome Shijo-mae · 6-5-1 Toyosu · 2F deck ~4 min", maps: "Toyosu Senkyaku Banrai 6-5-1 Toyosu Koto-ku Tokyo", note: "Open normally on Jan 1 with New Year events. Market-style food hall with sushi and seafood. Source: https://www.toyosu-senkyakubanrai.jp/nenmatsunenshi" }
-      ]
-    },
-    {
       id: "jan1-teamlab-bags",
       dayId: "2027-01-01",
       title: "Jan 1 · teamLab bag plan",
-      why: "teamLab free lockers are only 23 × 34 × 37 cm. Put overnight bags in a Toyosu Station or LaLaport coin locker first. Bag drop at The New Sanno happens after teamLab.",
+      why: "teamLab free lockers fit only 23 × 34 × 37 cm. Overnight bags stayed with the family until bag drop at The New Sanno after teamLab.",
       items: [
-        { name: "Toyosu Station coin lockers", walk: "At Toyosu Station before lunch and teamLab", maps: "Toyosu Station Tokyo", note: "Use for overnight bags. teamLab free lockers fit only 23 × 34 × 37 cm." },
-        { name: "LaLaport Toyosu coin lockers", walk: "Inside LaLaport, next to Toyosu Station", maps: "Urban Dock LaLaport Toyosu 2-4-9 Toyosu Koto-ku Tokyo", note: "Backup locker bank if station lockers are full. Official list: https://mitsui-shopping-park.com/lalaport/toyosu/service/locker.html" },
-        { name: "teamLab outdoor wire-lock stroller area", walk: "At teamLab Planets", maps: "teamLab Planets TOKYO 6-1-16 Toyosu", note: "Larger items that do not fit a coin locker can be wire-locked here." },
-        { name: "The New Sanno bag drop after teamLab", walk: "Hiroo · after locker pickup in Toyosu", maps: "The New Sanno 4-12-20 Minami-Azabu Minato-ku Tokyo", note: "Check in and drop bags around 5:00 PM, after teamLab. Do not detour to Hiroo before the 2:00 PM entry." }
+        { name: "teamLab free lockers", walk: "At teamLab Planets", maps: "teamLab Planets TOKYO 6-1-16 Toyosu", note: "Free lockers fit only 23 × 34 × 37 cm." },
+        { name: "teamLab outdoor wire-lock stroller area", walk: "At teamLab Planets", maps: "teamLab Planets TOKYO 6-1-16 Toyosu", note: "Larger items that do not fit a locker can be wire-locked here." },
+        { name: "The New Sanno bag drop after teamLab", walk: "Hiroo · after teamLab", maps: "The New Sanno 4-12-20 Minami-Azabu Minato-ku Tokyo", note: "Checked in and dropped bags after teamLab." }
       ]
     },
     {
@@ -1339,8 +1371,8 @@
       cash: true
     },
     "2027-01-01": {
-      headline: "Cash needed ~¥10,000–¥15,000",
-      detail: "Toyosu lunch at LaLaport or Senkyaku Banrai, plus coin lockers for overnight bags. teamLab Planets is already paid. The New Sanno is cashless.",
+      headline: "Cards OK for Ginza lunch · hotel cashless",
+      detail: "Trattoria Liana takes cards. teamLab Planets is already paid. The New Sanno is cashless. Keep a little cash for station snacks.",
       cash: true
     },
     "2027-01-02": {
@@ -1369,7 +1401,7 @@
     "2026-12-29": { place: "Narita / Tokyo", sky: "Clear", loC: 0, hiC: 10, loF: 32, hiF: 50, rain: 0, tip: "Cool arrival evening; pack a light jacket." },
     "2026-12-30": { place: "Tokyo", sky: "Clear", loC: 2, hiC: 9, loF: 36, hiF: 48, rain: 0, tip: "Clear and cool; layers for Harajuku." },
     "2026-12-31": { place: "Kamakura / Yokosuka", sky: "Rain", loC: 4, hiC: 12, loF: 39, hiF: 54, rain: 78, tip: "Pack umbrellas and rain jackets." },
-    "2027-01-01": { place: "Yokosuka / Tokyo", sky: "Rain", loC: 4, hiC: 15, loF: 39, hiF: 59, rain: 91, tip: "Rain gear for the Yokosuka walk and Toyosu transfers; teamLab is indoors. Tokyo 2–16°C, 88% rain." },
+    "2027-01-01": { place: "Yokosuka / Tokyo", sky: "Rain", loC: 4, hiC: 15, loF: 39, hiF: 59, rain: 91, tip: "Rain gear for the Yokosuka walk, Ginza, and Toyosu transfers; teamLab is indoors. Tokyo 2–16°C, 88% rain." },
     "2027-01-02": { place: "Tokyo", sky: "Clear", loC: -1, hiC: 8, loF: 30, hiF: 46, rain: 0, tip: "Coldest morning; warm layers." },
     "2027-01-03": { place: "Tokyo", sky: "Mostly Clear", loC: 1, hiC: 8, loF: 34, hiF: 46, rain: 0, tip: "Cool morning in Shibuya, then Asakusa temples and an evening in Shinjuku; bring a warm layer." },
     "2027-01-04": { place: "Tokyo Disneyland", sky: "Clear", loC: 1, hiC: 11, loF: 34, hiF: 52, rain: 0, tip: "Sunny park day, cold after sunset." },
@@ -1380,7 +1412,7 @@
     "2026-12-29": { lat: 35.772, lng: 140.393 },
     "2026-12-30": { lat: 35.672, lng: 139.703 },
     "2026-12-31": { lat: 35.319, lng: 139.550 },
-    "2027-01-01": { lat: 35.650, lng: 139.792 },
+    "2027-01-01": { lat: 35.670, lng: 139.765 },
     "2027-01-02": { lat: 35.681, lng: 139.767 },
     "2027-01-03": { lat: 35.715, lng: 139.797 },
     "2027-01-04": { lat: 35.632, lng: 139.880 },
@@ -1398,11 +1430,10 @@
     shibuyaStation: "Shibuya Hachiko Exit",
     shinjukuWest: "JR Shinjuku West Exit",
     yokosukaStation: "JR Yokosuka Station main exit · ~10 min walk from the Navy Lodge main gate",
-    shimbashi: "JR Shiodome Exit, then Yurikamome Shimbashi (~3 min)",
-    toyosuStation: "Yurikamome Toyosu · LaLaport is directly connected",
-    lalaport: "Toyosu Station / Yurikamome · LaLaport is directly connected",
-    shijoMae: "Yurikamome Shijo-mae · 2F pedestrian deck to Senkyaku Banrai",
-    senkyaku: "Yurikamome Shijo-mae · 2F pedestrian deck · ~4 min walk",
+    shimbashi: "JR Shimbashi · walk to Ginza, then Yurikamome Shimbashi for Shin-Toyosu",
+    toyosuStation: "Tokyo Metro Toyosu · Yurakucho Line toward Yurakucho",
+    liana: "Higashi-Ginza A1 or Ginza Station, then walk to 5-10-6 Ginza B1",
+    hakuhinkan: "JR Shimbashi Ginza Exit · ~3 min walk",
     teamlab: "Yurikamome Shin-Toyosu North Exit",
     karaoke: "Roppongi Exit 3/5",
     fukagawa: "Kiyosumi-Shirakawa Exit A3",
@@ -2653,7 +2684,8 @@
         <p><strong>Keisei Skyliner:</strong> Narita ↔ Ueno, then Hibiya Line to Hiroo.</p>
         <p><strong>Keikyu Line:</strong> Shinagawa ↔ Yokosuka-Chuo, Limited Express about 45–50 min.</p>
         <p><strong>JR Yokosuka Line:</strong> Shinagawa → Kamakura about 50 min on Dec 31. Then Kamakura → Higashi-Zushi about 8 min, and Higashi-Zushi → Yokosuka about 10 min. If a train terminates at Zushi, hop cross-platform. On Jan 1, JR Yokosuka Station → Shimbashi is direct, about 70 min. Board at Yokosuka to get seats.</p>
-        <p><strong>Yurikamome:</strong> Shimbashi → Toyosu about 30 min on Jan 1. Taxi from Shimbashi to Toyosu is about 15 min. Shin-Toyosu is one stop before Toyosu for teamLab Planets; Shijo-mae is the stop for Senkyaku Banrai.</p>
+        <p><strong>Yurikamome:</strong> On Jan 1 the family rode Shimbashi → Shin-Toyosu for teamLab Planets. After teamLab the return used Toyosu Station on the Yurakucho Line.</p>
+        <p><strong>Jan 1 return to Hiroo:</strong> Yurakucho Line Toyosu → Yurakucho, walk to Hibiya, then Hibiya Line to Hiroo.</p>
         <p><strong>Enoden:</strong> Kamakura ↔ Hase for the Great Buddha. Use the train on Dec 31–Jan 3; NYE road closures around Kotoku-in make buses and taxis unreliable.</p>
         <p><strong>JR Keiyo Line:</strong> Hatchobori → Maihama for Tokyo Disneyland. From Hiroo, Hibiya Line to Hatchobori first.</p>
         <p><strong>Suica / PASMO:</strong> Add to Apple Wallet before landing if you can. Tap in/out on JR, Metro, and Keikyu. Keep a backup card or cash for lockers and small shops.</p>
@@ -3099,8 +3131,7 @@
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="dec31-kamakura-lunch">Kamakura lunch Plan B</button>`);
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="dec31-yokosuka-dinner">Yokosuka dinner Plan B</button>`);
     } else if (dayId === "2027-01-01") {
-      links.push(`<button type="button" class="btn secondary" data-open-branch="nearby" data-area="Toyosu">Explore Toyosu</button>`);
-      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan1-toyosu-lunch">Toyosu lunch Plan B</button>`);
+      links.push(`<button type="button" class="btn secondary" data-open-branch="nearby" data-area="Ginza">Explore Ginza</button>`);
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan1-teamlab-bags">teamLab bag plan</button>`);
     } else if (dayId === "2027-01-02") {
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan2-fukagawa">Fukagawa Plan B</button>`);
@@ -3118,7 +3149,7 @@
 
   function renderExplore() {
     const flavor = state.exploreFlavor === "backup" ? "backup" : "nearby";
-    const areas = ["all", "Harajuku", "Shibuya", "Asakusa", "Toyosu", "Tokyo Station", "Ginza"];
+    const areas = ["all", "Harajuku", "Shibuya", "Asakusa", "Tokyo Station", "Ginza"];
     const tags = ["all", "Tech", "Pokémon", "Fashion", "Viral / Must-Try", "Whiskey"];
     let body = "";
     if (flavor === "nearby") {
@@ -3162,7 +3193,7 @@
     main.innerHTML = `<section class="hero">
         <p class="kicker">Branch plans</p>
         <h2>Explore nearby & Plan B</h2>
-        <p class="lede">Area ideas for Harajuku, Shibuya, Asakusa, and Toyosu, plus close-by backups if a walk-in is closed or the wait is long. New Year crowds are real.</p>
+        <p class="lede">Area ideas for Harajuku, Shibuya, Asakusa, and Ginza, plus close-by backups if a walk-in is closed or the wait is long. New Year crowds are real.</p>
       </section>
       <div class="subtabs">
         <button type="button" class="subtab${flavor === "nearby" ? " is-active" : ""}" data-explore-flavor="nearby">Explore Nearby</button>
