@@ -411,13 +411,13 @@
       short: "1",
       month: "Jan",
       title: "New Year's Day",
-      subtitle: "Yokohama Chinatown → teamLab Planets",
+      subtitle: "Yokosuka → Toyosu lunch → teamLab Planets",
       stay: "The New Sanno",
       events: [
         {
-          time: "9:00–9:30 AM JST",
-          sort: 9 * 60,
-          title: "Check out Navy Lodge · Keikyu + Minatomirai to Chinatown",
+          time: "~10:30 AM JST",
+          sort: 10 * 60 + 30,
+          title: "Check out Navy Lodge · walk to JR Yokosuka Station",
           venue: "Navy Lodge Yokosuka",
           area: "Yokosuka Naval Base",
           address: HOTELS.navy.address,
@@ -426,39 +426,55 @@
           web: HOTELS.navy.web,
           tel: HOTELS.navy.tel,
           pills: ["Checkout deadline 11:00 AM", "Overnight bags", "Military ID"],
-          notes: "Check out of Navy Lodge Yokosuka around 9:00–9:30 AM. Checkout deadline is 11:00 AM. Carry the overnight bags; big bags stay at The New Sanno. This timing still gets you to Motomachi-Chukagai around 10:00 AM, with a short Chinatown walk before Houtenkaku around 11:00 AM. From Jan 1, 2027 JST, ANA carry-on power banks max out at 100Wh.",
-          transit: "Leave the base, then Keikyu + Minatomirai Line to Motomachi-Chukagai (~50 min) for Yokohama Chinatown. Aim to reach Houtenkaku around 11:00 AM.",
+          notes: "Check out of Navy Lodge Yokosuka by the 11:00 AM deadline. Around 10:30 AM, walk out the main gate to JR Yokosuka Station (~10 min). Carry the overnight bags; bag drop at The New Sanno is after teamLab. From Jan 1, 2027 JST, ANA carry-on power banks max out at 100Wh.",
+          transit: "Walk out the main gate to JR Yokosuka Station, about 10 min. Keep military ID handy.",
           taxi: "navy",
-          pii: "navy"
+          pii: "navy",
+          place: "navy"
         },
         {
-          time: "10:00 AM–12:30 PM JST",
-          sort: 10 * 60,
-          title: "Yokohama Chinatown · soup dumpling lunch",
-          venue: "Houtenkaku New Building",
-          area: "Motomachi-Chukagai · Chinatown",
-          address: "192-15 Yamashita-cho, Naka-ku, Yokohama, Kanagawa 231-0023",
-          addressJp: "〒231-0023\n神奈川県横浜市中区山下町192-15",
-          maps: "Houtenkaku New Building 192-15 Yamashitacho Yokohama",
-          web: "https://houtenkaku.com/",
-          tel: "045-681-9016",
-          pills: ["Primary · soup dumplings", "Arrive ~11:00 AM", "Jan 1 hours unconfirmed", "Leave by 12:30 PM"],
-          notes: "Arrive Motomachi-Chukagai around 10:00 AM after the 9:00–9:30 AM Navy Lodge checkout, walk Chinatown, and aim to be at Houtenkaku New Building (鵬天閣 新館) around 11:00 AM. Shanghai xiaolongbao specialist on Chukagai-odori, 192-15 Yamashita-cho, tel 045-681-9016, https://houtenkaku.com/. Steamed xiaolongbao, plus pan-fried soup dumplings at the takeout window. 2F sit-down restaurant, 100 seats, listed 11:00 AM–10:00 PM, no regular holidays. Houtenkaku is not on the official Chinatown New Year list, so Jan 1 hours are unconfirmed. Snack/backup: Wangfujing (王府井) main shop, 191-24 Yamashita-cho, tel 045-641-1595 — famous pan-fried soup dumplings (生煎包); try the 6-piece mix. Wangfujing Restaurant (sit-down), tel 045-226-5717. Both Wangfujing shops are officially confirmed open Jan 1, 10:00 AM–10:00 PM on the chinatown.or.jp 2026–27 holiday list. If Houtenkaku is closed, use Wangfujing so the plan still works. Later alternates: Yokohama Sichuan Mapo, 147 Yamashitacho, and Keitokuchin, 190 Yamashitacho. Leave Chinatown by 12:30 PM for teamLab Planets.",
-          transit: "Motomachi-Chukagai Station is the Chinatown stop. Walk Chukagai-odori to Houtenkaku at 192-15; Wangfujing main shop is next door at 191-24.",
-          pay: "Keep cash handy for soup dumplings and street snacks. Cards and PayPay are listed at Houtenkaku.",
-          branch: { flavor: "backup", group: "jan1-chinatown-lunch" }
+          time: "~10:40 AM JST",
+          sort: 10 * 60 + 40,
+          title: "JR Yokosuka Line to Shimbashi",
+          venue: "JR Yokosuka Station",
+          area: "Yokosuka",
+          address: "JR Yokosuka Station, Yokosuka, Kanagawa",
+          maps: "Yokosuka Station Kanagawa",
+          pills: ["Direct ~70 min", "Board at Yokosuka for seats", "Holiday timetable"],
+          notes: "Take the JR Yokosuka Line direct to Shimbashi (~70 min). Board at JR Yokosuka Station so the family can get seats. Jan 1 runs a holiday timetable, so check the next Tokyo-bound departure on the platform board.",
+          transit: "JR Yokosuka Line from Yokosuka to Shimbashi, about 70 min, no transfer.",
+          place: "yokosukaStation"
         },
         {
-          time: "12:30–2:00 PM JST",
-          sort: 12 * 60 + 30,
-          title: "Chinatown to teamLab Planets",
-          venue: "teamLab Planets TOKYO",
+          time: "~11:50 AM JST",
+          sort: 11 * 60 + 50,
+          title: "Yurikamome Shimbashi to Toyosu",
+          venue: "Shimbashi Station",
+          area: "Shimbashi",
+          address: "Shimbashi Station, Minato-ku, Tokyo",
+          maps: "Shimbashi Station Tokyo",
+          pills: ["Yurikamome ~30 min", "Taxi alternative ~15 min"],
+          notes: "Transfer from JR Shimbashi to Yurikamome Shimbashi via the Shiodome side (~3 min) and ride to Toyosu (~30 min). Alternative: taxi from Shimbashi to Toyosu, about 15 min.",
+          transit: "Yurikamome Shimbashi → Toyosu, about 30 min. Taxi is the faster backup at about 15 min.",
+          place: "shimbashi"
+        },
+        {
+          time: "~12:15 PM JST",
+          sort: 12 * 60 + 15,
+          title: "Lunch in Toyosu · locker overnight bags",
+          venue: "Urban Dock LaLaport Toyosu",
           area: "Toyosu",
-          address: "6-1-16 Toyosu, Koto-ku, Tokyo",
-          maps: "teamLab Planets TOKYO 6-1-16 Toyosu",
-          pills: ["Leave Chinatown by 12:30 PM", "~60 min", "Paid"],
-          notes: "Recommended flow: soup dumplings at Houtenkaku around 11:00 AM, leave Chinatown by 12:30 PM, and go straight to teamLab Planets in Toyosu (~60 min, paid). Big bags are already at The New Sanno. Small daypacks fit teamLab's free lockers (23 × 34 × 37 cm). Larger overnight bags can use Toyosu Station coin lockers or teamLab's outdoor wire-lock stroller area. Plan B: eat at Wangfujing from 10:00 AM if you need the earlier bag-drop window, leave Chinatown by 11:45 AM, drop bags at The New Sanno ~12:50 PM, then taxi ~20–25 min to teamLab Planets.",
-          transit: "Minatomirai / JR / Metro toward Toyosu, about 60 min. Plan B taxi from The New Sanno is ~20–25 min."
+          address: "2-4-9 Toyosu, Koto-ku, Tokyo 135-8614",
+          addressJp: "〒135-8614\n東京都江東区豊洲2-4-9\nアーバンドック ららぽーと豊洲",
+          maps: "Urban Dock LaLaport Toyosu 2-4-9 Toyosu Koto-ku Tokyo",
+          web: "https://mitsui-shopping-park.com/lalaport/toyosu/",
+          tel: "0570-077-732",
+          pills: ["Lunch ~12:15 PM", "LaLaport or Senkyaku Banrai", "Locker bags first"],
+          notes: "Arrive Toyosu around 12:15 PM and put overnight bags in a Toyosu Station or LaLaport coin locker before lunch. teamLab free lockers are only 23 × 34 × 37 cm. Lunch option 1: Urban Dock LaLaport Toyosu, next to Toyosu Station. Official Jan 1 hours: food court 11:00 AM–7:00 PM, restaurants 11:00 AM–8:00 PM, shops 10:00 AM–7:00 PM (https://mitsui-shopping-park.com/lalaport/toyosu/info/3680958.html). Lunch option 2: Toyosu Senkyaku Banrai, the market-style food hall at Shijo-mae (Yurikamome), 6-5-1 Toyosu. Open normally on Jan 1 with New Year events; sushi and seafood (https://www.toyosu-senkyakubanrai.jp/nenmatsunenshi). Leave lunch in time for the 2:00 PM teamLab entry.",
+          transit: "LaLaport is directly connected to Toyosu Station. Senkyaku Banrai is two Yurikamome stops toward Shimbashi at Shijo-mae, then the 2F pedestrian deck (~4 min).",
+          pay: "Keep cash handy for lunch counters and coin lockers. Cards and IC are accepted at many Toyosu shops.",
+          branch: { flavor: "backup", group: "jan1-toyosu-lunch" },
+          place: "lalaport"
         },
         {
           time: "2:00 PM JST",
@@ -470,16 +486,17 @@
           maps: "teamLab Planets TOKYO 6-1-16 Toyosu",
           web: "https://teamlabplanets.dmm.com/en",
           pills: ["4 guests", "2 adults · 2 kids", "¥14,200 paid"],
-          notes: "Wear shorts or rollable pants — some exhibits are knee-deep water. Barefoot areas. Free lockers fit small daypacks (23 × 34 × 37 cm). Larger overnight bags: Toyosu Station coin lockers or the outdoor wire-lock stroller area.",
-          transit: "Already in Toyosu after the 12:30 PM departure from Chinatown. Yurikamome to Shin-Toyosu is a 1 min walk.",
+          notes: "Wear shorts or rollable pants — some exhibits are knee-deep water. Barefoot areas. Free lockers fit only 23 × 34 × 37 cm, so overnight bags should already be in a Toyosu Station or LaLaport coin locker. Larger items that do not fit a coin locker can be wire-locked in teamLab's outdoor stroller area. After teamLab, pick up the lockers and take the bags to The New Sanno.",
+          transit: "Shin-Toyosu is one Yurikamome stop from Toyosu, or a short walk. From Shijo-mae, Shin-Toyosu is the next stop toward Toyosu.",
           pay: "Already paid.",
           tip: "Roll pants above the knee. Bring a small towel if you have one.",
-          pii: "teamlab"
+          pii: "teamlab",
+          place: "teamlab"
         },
         {
-          time: "~4:30 PM JST",
-          sort: 16 * 60 + 30,
-          title: "Check in · The New Sanno",
+          time: "~5:00 PM JST",
+          sort: 17 * 60,
+          title: "Check in · The New Sanno · bag drop",
           venue: "The New Sanno",
           area: "Hiroo",
           address: HOTELS.sanno.address,
@@ -487,10 +504,11 @@
           maps: HOTELS.sanno.maps,
           web: HOTELS.sanno.web,
           tel: HOTELS.sanno.tel,
-          pills: ["Check-in ~4:30 PM", "Freshen up", "Front desk cashless"],
-          notes: "Check into The New Sanno around 4:30 PM and freshen up. Big bags should already be at the hotel from Dec 31.",
-          transit: "From Toyosu: Yurakucho Line toward the Hibiya Line, or taxi to Hiroo.",
-          taxi: "sanno"
+          pills: ["Check-in ~5:00 PM", "Bag drop after teamLab", "Front desk cashless"],
+          notes: "After teamLab, retrieve the overnight bags from the Toyosu lockers and head to The New Sanno for check-in and bag drop around 5:00 PM. That timing leaves a buffer after the 2:00 PM entry, locker pickup, and the trip to Hiroo, then time to freshen up before karaoke.",
+          transit: "From Toyosu: Yurakucho Line toward the Hibiya Line, or taxi to Hiroo (~25–35 min).",
+          taxi: "sanno",
+          place: "sanno"
         },
         {
           time: "7:00 PM JST",
@@ -505,7 +523,8 @@
           notes: "Private karaoke room. Food and drinks available. Pay at the venue.",
           transit: "1 stop on Hibiya Line (Hiroo → Roppongi) or 5 min taxi.",
           pay: "Pay at venue.",
-          pii: "karaoke"
+          pii: "karaoke",
+          place: "karaoke"
         }
       ]
     },
@@ -891,13 +910,11 @@
     navy: { name: "Navy Lodge Yokosuka", lat: 35.3001603, lng: 139.6712624, kind: "hotel", maps: HOTELS.navy.maps },
     usnh: { name: "USNH Yokosuka", lat: 35.2866922, lng: 139.6712784, kind: "explore", maps: "US Naval Hospital Yokosuka" },
     gorkha: { name: "Gorkha Palace Yokosuka", lat: 35.2831271, lng: 139.6687852, kind: "dining", maps: "Gorkha Palace Yokosuka 1-21 Otakicho" },
-    chukagai: { name: "Motomachi-Chukagai Station", lat: 35.4421165, lng: 139.6509129, kind: "transit", maps: "Motomachi-Chukagai Station Yokohama" },
-    chinatown: { name: "Yokohama Chinatown", lat: 35.4426638, lng: 139.6451907, kind: "explore", maps: "Yokohama Chinatown" },
-    sichuanMapo: { name: "Yokohama Sichuan Mapo", lat: 35.443027, lng: 139.645950, kind: "dining", maps: "Yokohama Sichuan Mapo 147 Yamashitacho" },
-    keitokuchin: { name: "Keitokuchin", lat: 35.4427419, lng: 139.6463743, kind: "dining", maps: "Keitokuchin 190 Yamashitacho Yokohama" },
-    houtenkaku: { name: "Houtenkaku New Building", lat: 35.4434696, lng: 139.6467671, kind: "dining", maps: "Houtenkaku New Building 192-15 Yamashitacho Yokohama" },
-    wangfujing: { name: "Wangfujing main shop", lat: 35.4434337, lng: 139.6464523, kind: "dining", maps: "Wangfujing 191-24 Yamashitacho Yokohama" },
-    wangfujingRest: { name: "Wangfujing Restaurant", lat: 35.4436153, lng: 139.6474229, kind: "dining", maps: "Wangfujing Restaurant 185-6 Yamashitacho Yokohama" },
+    shimbashi: { name: "Shimbashi Station", lat: 35.6661713, lng: 139.7582202, kind: "transit", maps: "Shimbashi Station Tokyo" },
+    toyosuStation: { name: "Toyosu Station", lat: 35.6537476, lng: 139.7954311, kind: "transit", maps: "Toyosu Station Tokyo" },
+    shijoMae: { name: "Shijo-mae Station", lat: 35.6457626, lng: 139.7857780, kind: "transit", maps: "Shijo-mae Station Tokyo" },
+    lalaport: { name: "Urban Dock LaLaport Toyosu", lat: 35.6555766, lng: 139.7923065, kind: "dining", maps: "Urban Dock LaLaport Toyosu 2-4-9 Toyosu Koto-ku Tokyo" },
+    senkyaku: { name: "Toyosu Senkyaku Banrai", lat: 35.6454603, lng: 139.7836574, kind: "dining", maps: "Toyosu Senkyaku Banrai 6-5-1 Toyosu Koto-ku Tokyo" },
     teamlab: { name: "teamLab Planets TOKYO", lat: 35.649380, lng: 139.789728, kind: "booked", maps: "teamLab Planets TOKYO 6-1-16 Toyosu" },
     karaoke: { name: "Karaoke Pasela Roppongi", lat: 35.661827, lng: 139.735347, kind: "booked", maps: "Karaoke Pasela Roppongi 5-16-3 Roppongi" },
     fukagawa: { name: "Fukagawa Edo Museum", lat: 35.681052, lng: 139.800548, kind: "explore", maps: "Fukagawa Edo Museum 1-3-28 Shirakawa Koto-ku" },
@@ -1000,31 +1017,29 @@
     "2027-01-01": {
       label: "Jan 1",
       stops: [
-        { place: "navy", time: "9:00 AM JST", note: "Check out Navy Lodge" },
-        { place: "chukagai", time: "~10:00 AM JST", note: "Keikyu + Minatomirai ~50 min" },
-        { place: "chinatown", time: "10:00 AM JST", note: "Walk Chinatown, then soup dumplings" },
-        { place: "houtenkaku", time: "~11:00 AM JST", note: "Primary · soup dumplings" },
-        { place: "wangfujing", time: "Snack / backup", note: "Confirmed open Jan 1 10:00 AM" },
-        { place: "wangfujingRest", time: "Sit-down backup", note: "Confirmed open Jan 1 10:00 AM" },
-        { place: "sichuanMapo", time: "Later alternate", note: "After soup dumplings" },
-        { place: "keitokuchin", time: "Later alternate", note: "Open Jan 1 11:00 AM" },
+        { place: "navy", time: "~10:30 AM JST", note: "Check out Navy Lodge" },
+        { place: "yokosukaStation", time: "~10:40 AM JST", note: "Walk from main gate ~10 min" },
+        { place: "shimbashi", time: "~11:50 AM JST", note: "JR Yokosuka Line ~70 min" },
+        { place: "toyosuStation", time: "~12:15 PM JST", note: "Yurikamome ~30 min · lockers" },
+        { place: "lalaport", time: "Lunch option", note: "Next to Toyosu Station · Jan 1 hours" },
+        { place: "shijoMae", time: "Lunch option", note: "Yurikamome for Senkyaku Banrai" },
+        { place: "senkyaku", time: "Lunch option", note: "Market-style food hall · sushi" },
         { place: "teamlab", time: "2:00 PM JST", note: "Booked · water exhibits" },
-        { place: "sanno", time: "~4:30 PM JST", note: "Check in and freshen up" },
+        { place: "sanno", time: "~5:00 PM JST", note: "Check in and bag drop" },
         { place: "karaoke", time: "7:00 PM JST", note: "Private karaoke room" },
         { place: "sanno", time: "Evening", note: "Back to The New Sanno" }
       ],
       legs: [
-        { hop: "1 → 2", text: "Keikyu + Minatomirai ~50m" },
-        { hop: "2 → 3", text: "Walk ~8m" },
-        { hop: "3 → 4", text: "Walk ~5m" },
-        { hop: "4 → 5", text: "Walk ~1m" },
-        { hop: "5 → 6", text: "Walk ~2m" },
-        { hop: "6 → 7", text: "Walk ~3m" },
-        { hop: "7 → 8", text: "Walk ~2m" },
-        { hop: "8 → 9", text: "Train ~60m" },
-        { hop: "9 → 10", text: "Train or taxi ~35m" },
-        { hop: "10 → 11", text: "Hibiya 1 stop or taxi ~10m" },
-        { hop: "11 → 12", text: "Hibiya 1 stop or taxi ~10m" }
+        { hop: "1 → 2", text: "Walk ~10m" },
+        { hop: "2 → 3", text: "JR Yokosuka Line ~70m" },
+        { hop: "3 → 4", text: "Yurikamome ~30m or taxi ~15m" },
+        { hop: "4 → 5", text: "Connected to Toyosu Station" },
+        { hop: "5 → 6", text: "Yurikamome 2 stops or walk" },
+        { hop: "6 → 7", text: "Walk ~4m · 2F deck" },
+        { hop: "7 → 8", text: "Yurikamome 1 stop or short walk" },
+        { hop: "8 → 9", text: "Train or taxi ~30–40m" },
+        { hop: "9 → 10", text: "Hibiya 1 stop or taxi ~10m" },
+        { hop: "10 → 11", text: "Hibiya 1 stop or taxi ~10m" }
       ]
     },
     "2027-01-02": {
@@ -1165,11 +1180,8 @@
     { area: "Shibuya", tags: ["Whiskey"], name: "Liquor Mountain SHIBUYA313", why: "Center Gai whisky shop. Tax-Free counter. Listed Sunday hours open at 11:00 AM, so it does not open by 10:00 AM and does not fit the Jan 3 morning Shibuya stop. This year's New Year hours for this store were not on the chain holiday list.", walk: "31-3 Udagawacho, Center Gai", maps: "Liquor Mountain SHIBUYA313 31-3 Udagawacho Shibuya", place: "liquorShibuya" },
     { area: "Tokyo Station", tags: ["Whiskey"], name: "Liquors Hasegawa", why: "Yaesu Underground main store at 2-1 Yaesu. Paid tasting pours and a huge Scotch and Japanese whisky wall. About 5 min from Pokémon Center Tokyo DX on Jan 5. Normal hours from Jan 3; closed Jan 1.", walk: "Yaesu Underground, JR Tokyo Station Yaesu side", maps: "Liquors Hasegawa Yaesu Underground 2-1 Yaesu Chuo-ku Tokyo", place: "hasegawa" },
     { area: "Ginza", tags: ["Whiskey"], name: "Liquor Mountain Ginza 777", why: "About 800 whiskies, tastings from ¥100, and a Tax-Free counter at 7-7-7 Ginza. Optional if the Jan 5 schedule has slack.", walk: "Ginza 7-chome, short hop from Nihombashi or Akasaka", maps: "Liquor Mountain Ginza 777 7-7-7 Ginza Chuo-ku Tokyo", place: "liquorGinza" },
-    { area: "Chinatown", tags: ["Viral / Must-Try"], name: "Houtenkaku New Building", why: "Primary Jan 1 soup-dumpling stop. Shanghai xiaolongbao specialist on Chukagai-odori at 192-15 Yamashita-cho. Steamed xiaolongbao, plus pan-fried at the takeout window. 2F sit-down restaurant, 100 seats, listed 11:00 AM–10:00 PM, no regular holidays. Not on the official Chinatown New Year list, so Jan 1 hours are unconfirmed. Aim to arrive ~11:00 AM. Tel 045-681-9016.", walk: "Chukagai-odori · 192-15 Yamashita-cho", maps: "Houtenkaku New Building 192-15 Yamashitacho Yokohama", place: "houtenkaku" },
-    { area: "Chinatown", tags: ["Viral / Must-Try"], name: "Wangfujing main shop", why: "Snack/backup if Houtenkaku is closed. Famous pan-fried soup dumplings (生煎包); try the 6-piece mix. 191-24 Yamashita-cho, tel 045-641-1595. Officially confirmed open Jan 1, 10:00 AM–10:00 PM.", walk: "Next to Houtenkaku on Chukagai-odori", maps: "Wangfujing 191-24 Yamashitacho Yokohama", place: "wangfujing" },
-    { area: "Chinatown", tags: ["Viral / Must-Try"], name: "Wangfujing Restaurant", why: "Sit-down Wangfujing backup at 185-6 Yamashita-cho, tel 045-226-5717. Officially confirmed open Jan 1, 10:00 AM–10:00 PM.", walk: "Chukagai-odori · short walk from the main shop", maps: "Wangfujing Restaurant 185-6 Yamashitacho Yokohama", place: "wangfujingRest" },
-    { area: "Chinatown", tags: ["Viral / Must-Try"], name: "Yokohama Sichuan Mapo", why: "Later alternate after soup dumplings, not the primary lunch. 147 Yamashitacho. Listed hours 10:30 AM–10:30 PM.", walk: "Hong Kong Road · 147 Yamashitacho", maps: "Yokohama Sichuan Mapo 147 Yamashitacho", place: "sichuanMapo" },
-    { area: "Chinatown", tags: ["Viral / Must-Try"], name: "Keitokuchin", why: "Later alternate. 190 Yamashitacho on Ichiba-dori. Confirmed open Jan 1 11:00 AM–10:00 PM. Mapo tofu with dim sum / xiaolongbao.", walk: "Ichiba-dori · 190 Yamashitacho", maps: "Keitokuchin 190 Yamashitacho Yokohama", place: "keitokuchin" }
+    { area: "Toyosu", tags: ["Viral / Must-Try"], name: "Urban Dock LaLaport Toyosu", why: "Jan 1 lunch next to Toyosu Station. Official New Year hours: food court 11:00 AM–7:00 PM, restaurants 11:00 AM–8:00 PM, shops 10:00 AM–7:00 PM. Coin lockers on site for overnight bags before teamLab.", walk: "Directly connected to Toyosu Station", maps: "Urban Dock LaLaport Toyosu 2-4-9 Toyosu Koto-ku Tokyo", place: "lalaport" },
+    { area: "Toyosu", tags: ["Viral / Must-Try"], name: "Toyosu Senkyaku Banrai", why: "Market-style food hall at Shijo-mae with sushi and seafood. Official New Year notice: open normally on Jan 1 with New Year events. Address 6-5-1 Toyosu, next to Toyosu Market.", walk: "Yurikamome Shijo-mae · 2F pedestrian deck · ~4 min", maps: "Toyosu Senkyaku Banrai 6-5-1 Toyosu Koto-ku Tokyo", place: "senkyaku" }
   ];
 
   const BACKUPS = [
@@ -1219,26 +1231,25 @@
       ]
     },
     {
-      id: "jan1-chinatown-lunch",
+      id: "jan1-toyosu-lunch",
       dayId: "2027-01-01",
-      title: "Jan 1 · Yokohama Chinatown lunch options",
-      why: "Soup dumplings are the priority. Primary is Houtenkaku New Building around 11:00 AM. Jan 1 hours there are unconfirmed. If Houtenkaku is closed, use Wangfujing, which is confirmed open Jan 1 10:00 AM–10:00 PM.",
+      title: "Jan 1 · Toyosu lunch options",
+      why: "Lunch is around 12:15 PM in Toyosu before the 2:00 PM teamLab entry. Use LaLaport next to Toyosu Station, or Senkyaku Banrai at Shijo-mae for sushi and seafood.",
       items: [
-        { name: "Wangfujing main shop", walk: "191-24 Yamashitacho · Chukagai-odori · next to Houtenkaku", maps: "Wangfujing 191-24 Yamashitacho Yokohama", note: "Snack/backup. Famous pan-fried soup dumplings (生煎包); try the 6-piece mix. Tel 045-641-1595. Officially confirmed open Jan 1, 10:00 AM–10:00 PM." },
-        { name: "Wangfujing Restaurant", walk: "185-6 Yamashitacho · sit-down", maps: "Wangfujing Restaurant 185-6 Yamashitacho Yokohama", note: "Sit-down Wangfujing backup. Tel 045-226-5717. Officially confirmed open Jan 1, 10:00 AM–10:00 PM." },
-        { name: "Yokohama Sichuan Mapo", walk: "147 Yamashitacho · later alternate", maps: "Yokohama Sichuan Mapo 147 Yamashitacho", note: "Later alternate, not the primary lunch. Listed hours 10:30 AM–10:30 PM." },
-        { name: "Keitokuchin", walk: "190 Yamashitacho · Ichiba-dori · later alternate", maps: "Keitokuchin 190 Yamashitacho Yokohama", note: "Later alternate. Confirmed open Jan 1 11:00 AM–10:00 PM. Mapo tofu with dim sum / xiaolongbao." }
+        { name: "Urban Dock LaLaport Toyosu", walk: "Directly connected to Toyosu Station · 2-4-9 Toyosu", maps: "Urban Dock LaLaport Toyosu 2-4-9 Toyosu Koto-ku Tokyo", note: "Jan 1 hours: food court 11:00 AM–7:00 PM, restaurants 11:00 AM–8:00 PM, shops 10:00 AM–7:00 PM. Source: https://mitsui-shopping-park.com/lalaport/toyosu/info/3680958.html" },
+        { name: "Toyosu Senkyaku Banrai", walk: "Yurikamome Shijo-mae · 6-5-1 Toyosu · 2F deck ~4 min", maps: "Toyosu Senkyaku Banrai 6-5-1 Toyosu Koto-ku Tokyo", note: "Open normally on Jan 1 with New Year events. Market-style food hall with sushi and seafood. Source: https://www.toyosu-senkyakubanrai.jp/nenmatsunenshi" }
       ]
     },
     {
       id: "jan1-teamlab-bags",
       dayId: "2027-01-01",
-      title: "Jan 1 · teamLab bag Plan B",
-      why: "Recommended flow is Chinatown until 12:30 PM, then straight to teamLab Planets with overnight bags. Use Plan B if you want a New Sanno bag drop first.",
+      title: "Jan 1 · teamLab bag plan",
+      why: "teamLab free lockers are only 23 × 34 × 37 cm. Put overnight bags in a Toyosu Station or LaLaport coin locker first. Bag drop at The New Sanno happens after teamLab.",
       items: [
-        { name: "Plan B · New Sanno bag drop first", walk: "Eat at Wangfujing from 10:00 AM, leave Chinatown by 11:45 AM", maps: "The New Sanno 4-12-20 Minami-Azabu Minato-ku Tokyo", note: "Wangfujing is confirmed open Jan 1 from 10:00 AM, so this earlier lunch still works if Houtenkaku is closed or you need the bag drop. Drop bags at The New Sanno ~12:50 PM, then taxi ~20–25 min to teamLab Planets." },
-        { name: "Toyosu Station coin lockers", walk: "At Toyosu Station before teamLab", maps: "Toyosu Station Tokyo", note: "Use for larger overnight bags. teamLab free lockers fit 23 × 34 × 37 cm daypacks." },
-        { name: "teamLab outdoor wire-lock stroller area", walk: "At teamLab Planets", maps: "teamLab Planets TOKYO 6-1-16 Toyosu", note: "Larger overnight bags can use this outdoor wire-lock area if lockers are full." }
+        { name: "Toyosu Station coin lockers", walk: "At Toyosu Station before lunch and teamLab", maps: "Toyosu Station Tokyo", note: "Use for overnight bags. teamLab free lockers fit only 23 × 34 × 37 cm." },
+        { name: "LaLaport Toyosu coin lockers", walk: "Inside LaLaport, next to Toyosu Station", maps: "Urban Dock LaLaport Toyosu 2-4-9 Toyosu Koto-ku Tokyo", note: "Backup locker bank if station lockers are full. Official list: https://mitsui-shopping-park.com/lalaport/toyosu/service/locker.html" },
+        { name: "teamLab outdoor wire-lock stroller area", walk: "At teamLab Planets", maps: "teamLab Planets TOKYO 6-1-16 Toyosu", note: "Larger items that do not fit a coin locker can be wire-locked here." },
+        { name: "The New Sanno bag drop after teamLab", walk: "Hiroo · after locker pickup in Toyosu", maps: "The New Sanno 4-12-20 Minami-Azabu Minato-ku Tokyo", note: "Check in and drop bags around 5:00 PM, after teamLab. Do not detour to Hiroo before the 2:00 PM entry." }
       ]
     },
     {
@@ -1313,7 +1324,7 @@
     },
     "2027-01-01": {
       headline: "Cash needed ~¥10,000–¥15,000",
-      detail: "Houtenkaku and Wangfujing soup dumplings, plus other Chinatown street snacks and coin lockers if used. teamLab Planets is already paid. Karaoke Pasela Roppongi is pay at venue, card OK. The New Sanno is cashless.",
+      detail: "Toyosu lunch at LaLaport or Senkyaku Banrai, plus coin lockers for overnight bags. teamLab Planets is already paid. Karaoke Pasela Roppongi is pay at venue, card OK. The New Sanno is cashless.",
       cash: true
     },
     "2027-01-02": {
@@ -1342,7 +1353,7 @@
     "2026-12-29": { place: "Narita / Tokyo", sky: "Clear", loC: 0, hiC: 10, loF: 32, hiF: 50, rain: 0, tip: "Cool arrival evening; pack a light jacket." },
     "2026-12-30": { place: "Tokyo", sky: "Clear", loC: 2, hiC: 9, loF: 36, hiF: 48, rain: 0, tip: "Clear and cool; layers for Harajuku." },
     "2026-12-31": { place: "Kamakura / Yokosuka", sky: "Rain", loC: 4, hiC: 12, loF: 39, hiF: 54, rain: 78, tip: "Pack umbrellas and rain jackets." },
-    "2027-01-01": { place: "Yokosuka / Yokohama / Tokyo", sky: "Rain", loC: 4, hiC: 15, loF: 39, hiF: 59, rain: 91, tip: "Rain gear; teamLab is indoors. Tokyo 2–16°C, 88% rain." },
+    "2027-01-01": { place: "Yokosuka / Tokyo", sky: "Rain", loC: 4, hiC: 15, loF: 39, hiF: 59, rain: 91, tip: "Rain gear for the Yokosuka walk and Toyosu transfers; teamLab is indoors. Tokyo 2–16°C, 88% rain." },
     "2027-01-02": { place: "Tokyo", sky: "Clear", loC: -1, hiC: 8, loF: 30, hiF: 46, rain: 0, tip: "Coldest morning; warm layers." },
     "2027-01-03": { place: "Tokyo", sky: "Mostly Clear", loC: 1, hiC: 8, loF: 34, hiF: 46, rain: 0, tip: "Cool morning in Shibuya, then Asakusa temples and an evening in Shinjuku; bring a warm layer." },
     "2027-01-04": { place: "Tokyo Disneyland", sky: "Clear", loC: 1, hiC: 11, loF: 34, hiF: 52, rain: 0, tip: "Sunny park day, cold after sunset." },
@@ -1353,7 +1364,7 @@
     "2026-12-29": { lat: 35.772, lng: 140.393 },
     "2026-12-30": { lat: 35.672, lng: 139.703 },
     "2026-12-31": { lat: 35.319, lng: 139.550 },
-    "2027-01-01": { lat: 35.444, lng: 139.638 },
+    "2027-01-01": { lat: 35.650, lng: 139.792 },
     "2027-01-02": { lat: 35.681, lng: 139.767 },
     "2027-01-03": { lat: 35.715, lng: 139.797 },
     "2027-01-04": { lat: 35.632, lng: 139.880 },
@@ -1370,6 +1381,12 @@
     torien: "JR Shinjuku West Exit",
     shibuyaStation: "Shibuya Hachiko Exit",
     shinjukuWest: "JR Shinjuku West Exit",
+    yokosukaStation: "JR Yokosuka Station main exit · ~10 min walk from the Navy Lodge main gate",
+    shimbashi: "JR Shiodome Exit, then Yurikamome Shimbashi (~3 min)",
+    toyosuStation: "Yurikamome Toyosu · LaLaport is directly connected",
+    lalaport: "Toyosu Station / Yurikamome · LaLaport is directly connected",
+    shijoMae: "Yurikamome Shijo-mae · 2F pedestrian deck to Senkyaku Banrai",
+    senkyaku: "Yurikamome Shijo-mae · 2F pedestrian deck · ~4 min walk",
     teamlab: "Yurikamome Shin-Toyosu North Exit",
     karaoke: "Roppongi Exit 3/5",
     fukagawa: "Kiyosumi-Shirakawa Exit A3",
@@ -1388,7 +1405,7 @@
     "Ride the Enoden train in Kamakura",
     "Spot a Pikachu (Pokémon Center or street)",
     "Try a gachapon capsule machine",
-    "Eat xiaolongbao soup dumplings in Chinatown",
+    "Eat a hot soup dumpling somewhere in Japan",
     "Try melonpan or a konbini onigiri",
     "Ring a temple/shrine bell and draw an omikuji fortune",
     "Walk across Shibuya Crossing",
@@ -2618,10 +2635,10 @@
         <p><strong>Home base:</strong> Hiroo Station, Tokyo Metro Hibiya Line. The New Sanno is about a 7 min walk.</p>
         <p><strong>Narita Express N'EX:</strong> Narita ↔ Tokyo / Shinagawa, about 60 min. Useful Dec 30 morning and Jan 5 evening.</p>
         <p><strong>Keisei Skyliner:</strong> Narita ↔ Ueno, then Hibiya Line to Hiroo.</p>
-        <p><strong>Keikyu Line:</strong> Shinagawa ↔ Yokosuka-Chuo, Limited Express about 45–50 min. Jan 1 continues toward Yokohama for the Minatomirai Line.</p>
-        <p><strong>JR Yokosuka Line:</strong> Shinagawa → Kamakura about 50 min on Dec 31. Then Kamakura → Higashi-Zushi about 8 min, and Higashi-Zushi → Yokosuka about 10 min. If a train terminates at Zushi, hop cross-platform.</p>
+        <p><strong>Keikyu Line:</strong> Shinagawa ↔ Yokosuka-Chuo, Limited Express about 45–50 min.</p>
+        <p><strong>JR Yokosuka Line:</strong> Shinagawa → Kamakura about 50 min on Dec 31. Then Kamakura → Higashi-Zushi about 8 min, and Higashi-Zushi → Yokosuka about 10 min. If a train terminates at Zushi, hop cross-platform. On Jan 1, JR Yokosuka Station → Shimbashi is direct, about 70 min. Board at Yokosuka to get seats.</p>
+        <p><strong>Yurikamome:</strong> Shimbashi → Toyosu about 30 min on Jan 1. Taxi from Shimbashi to Toyosu is about 15 min. Shin-Toyosu is one stop before Toyosu for teamLab Planets; Shijo-mae is the stop for Senkyaku Banrai.</p>
         <p><strong>Enoden:</strong> Kamakura ↔ Hase for the Great Buddha. Use the train on Dec 31–Jan 3; NYE road closures around Kotoku-in make buses and taxis unreliable.</p>
-        <p><strong>Minatomirai Line:</strong> Connect from Keikyu for Motomachi-Chukagai and Yokohama Chinatown on Jan 1, about 50 min from Yokosuka.</p>
         <p><strong>JR Keiyo Line:</strong> Hatchobori → Maihama for Tokyo Disneyland. From Hiroo, Hibiya Line to Hatchobori first.</p>
         <p><strong>Suica / PASMO:</strong> Add to Apple Wallet before landing if you can. Tap in/out on JR, Metro, and Keikyu. Keep a backup card or cash for lockers and small shops.</p>
       </section>
@@ -3066,9 +3083,9 @@
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="dec31-kamakura-lunch">Kamakura lunch Plan B</button>`);
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="dec31-yokosuka-dinner">Yokosuka dinner Plan B</button>`);
     } else if (dayId === "2027-01-01") {
-      links.push(`<button type="button" class="btn secondary" data-open-branch="nearby" data-area="Chinatown">Explore Chinatown</button>`);
-      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan1-chinatown-lunch">Chinatown lunch Plan B</button>`);
-      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan1-teamlab-bags">teamLab bag Plan B</button>`);
+      links.push(`<button type="button" class="btn secondary" data-open-branch="nearby" data-area="Toyosu">Explore Toyosu</button>`);
+      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan1-toyosu-lunch">Toyosu lunch Plan B</button>`);
+      links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan1-teamlab-bags">teamLab bag plan</button>`);
     } else if (dayId === "2027-01-02") {
       links.push(`<button type="button" class="btn secondary" data-open-branch="backup" data-group="jan2-fukagawa">Fukagawa Plan B</button>`);
     } else if (dayId === "2027-01-03") {
@@ -3085,7 +3102,7 @@
 
   function renderExplore() {
     const flavor = state.exploreFlavor === "backup" ? "backup" : "nearby";
-    const areas = ["all", "Harajuku", "Shibuya", "Asakusa", "Chinatown", "Tokyo Station", "Ginza"];
+    const areas = ["all", "Harajuku", "Shibuya", "Asakusa", "Toyosu", "Tokyo Station", "Ginza"];
     const tags = ["all", "Tech", "Pokémon", "Fashion", "Viral / Must-Try", "Whiskey"];
     let body = "";
     if (flavor === "nearby") {
@@ -3129,7 +3146,7 @@
     main.innerHTML = `<section class="hero">
         <p class="kicker">Branch plans</p>
         <h2>Explore nearby & Plan B</h2>
-        <p class="lede">Area ideas for Harajuku, Shibuya, Asakusa, and Yokohama Chinatown, plus close-by backups if a walk-in is closed or the wait is long. New Year crowds are real.</p>
+        <p class="lede">Area ideas for Harajuku, Shibuya, Asakusa, and Toyosu, plus close-by backups if a walk-in is closed or the wait is long. New Year crowds are real.</p>
       </section>
       <div class="subtabs">
         <button type="button" class="subtab${flavor === "nearby" ? " is-active" : ""}" data-explore-flavor="nearby">Explore Nearby</button>
