@@ -5,9 +5,9 @@
     v: 1,
     alg: "PBKDF2-SHA256/AES-256-GCM",
     iterations: 120000,
-    salt: "SnZ/dwDHTTl+wyBC/zGyQg==",
-    iv: "TqlHGxutlLvjQfAg",
-    data: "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"
+    salt: "rSC2SJH/M7Rx5i97cVQrRA==",
+    iv: "VjLuZB0bHlcJilNj",
+    data: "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"
   };
 
   const STORE = {
@@ -411,7 +411,7 @@
       short: "1",
       month: "Jan",
       title: "New Year's Day",
-      subtitle: "Yokosuka → Toyosu lunch → teamLab Planets",
+      subtitle: "Yokosuka → Toyosu lunch → teamLab Planets → free evening at The New Sanno",
       stay: "The New Sanno",
       events: [
         {
@@ -505,26 +505,27 @@
           web: HOTELS.sanno.web,
           tel: HOTELS.sanno.tel,
           pills: ["Check-in ~5:00 PM", "Bag drop after teamLab", "Front desk cashless"],
-          notes: "After teamLab, retrieve the overnight bags from the Toyosu lockers and head to The New Sanno for check-in and bag drop around 5:00 PM. That timing leaves a buffer after the 2:00 PM entry, locker pickup, and the trip to Hiroo, then time to freshen up before karaoke.",
+          notes: "After teamLab, retrieve the overnight bags from the Toyosu lockers and head to The New Sanno for check-in and bag drop around 5:00 PM. That timing leaves a buffer after the 2:00 PM entry, locker pickup, and the trip to Hiroo. The evening is free at the hotel.",
           transit: "From Toyosu: Yurakucho Line toward the Hibiya Line, or taxi to Hiroo (~25–35 min).",
           taxi: "sanno",
           place: "sanno"
         },
         {
-          time: "7:00 PM JST",
+          time: "Evening",
           sort: 19 * 60,
-          title: "Karaoke Pasela Roppongi",
-          venue: "Karaoke Pasela Roppongi",
-          area: "Roppongi",
-          address: "5-16-3 Roppongi, Minato-ku, Tokyo",
-          maps: "Karaoke Pasela Roppongi 5-16-3 Roppongi",
-          web: "https://www.pasela.co.jp/shop/roppongi/",
-          pills: ["4 guests", "1-hr Standard room", "Pay at venue"],
-          notes: "Private karaoke room. Food and drinks available. Pay at the venue.",
-          transit: "1 stop on Hibiya Line (Hiroo → Roppongi) or 5 min taxi.",
-          pay: "Pay at venue.",
-          pii: "karaoke",
-          place: "karaoke"
+          title: "Free evening at The New Sanno",
+          venue: "The New Sanno",
+          area: "Hiroo",
+          address: HOTELS.sanno.address,
+          addressJp: HOTELS.sanno.addressJp,
+          maps: HOTELS.sanno.maps,
+          web: HOTELS.sanno.web,
+          tel: HOTELS.sanno.tel,
+          pills: ["Free evening", "Stay in Hiroo", "Front desk cashless"],
+          notes: "The evening is free at The New Sanno. Rest at the hotel after check-in and bag drop.",
+          transit: "Stay at The New Sanno in Hiroo.",
+          taxi: "sanno",
+          place: "sanno"
         }
       ]
     },
@@ -533,8 +534,8 @@
       dow: "Sat",
       short: "2",
       month: "Jan",
-      title: "Old Tokyo, Shinjuku & Nishi-Azabu",
-      subtitle: "Fukagawa Edo Museum, Masala Dining & Gonpachi",
+      title: "Old Tokyo, Shinjuku, Roppongi & Nishi-Azabu",
+      subtitle: "Fukagawa Edo Museum, Masala Dining, Karaoke Pasela & Gonpachi",
       stay: "The New Sanno",
       events: [
         {
@@ -572,14 +573,31 @@
         {
           time: "Afternoon",
           sort: 14 * 60,
-          title: "Free afternoon before Gonpachi",
+          title: "Free afternoon, then Roppongi",
           venue: "Shinjuku",
           area: "Shinjuku",
           address: "Shinjuku, Shinjuku-ku, Tokyo",
           maps: "Shinjuku Station Tokyo",
-          pills: ["Open time", "Until Gonpachi at 5:30 PM"],
-          notes: "Free afternoon after lunch. Stay around Shinjuku, rest, or wander until it is time to head to Gonpachi.",
-          transit: "Stay in Shinjuku, then leave in time for the 5:30 PM Gonpachi seating."
+          pills: ["Open time", "Leave for karaoke at 4:00 PM"],
+          notes: "Free afternoon after lunch. Stay around Shinjuku, rest, or wander, then head to Roppongi for karaoke at 4:00 PM.",
+          transit: "From Shinjuku-sanchome, take the Toei Oedo Line direct to Roppongi (~15 min)."
+        },
+        {
+          time: "4:00–5:00 PM JST",
+          sort: 16 * 60,
+          title: "Karaoke Pasela Roppongi",
+          venue: "Karaoke Pasela Roppongi",
+          area: "Roppongi",
+          address: "5-16-3 Roppongi, Minato-ku, Tokyo",
+          maps: "Karaoke Pasela Roppongi 5-16-3 Roppongi",
+          web: "https://www.pasela.co.jp/shop/roppongi/",
+          pills: ["2 adults + 2 children", "Standard room · 1 hour", "Room only", "Pay at venue"],
+          notes: "Daytime rate ¥580 per person per 30 min including 1 drink. 60 min minimum. After karaoke, about a 15 min walk or 5 min taxi to Gonpachi Nishi-Azabu at 5:30 PM.",
+          transit: "From Shinjuku-sanchome, take the Toei Oedo Line direct to Roppongi (~15 min), then walk from Roppongi Station to Pasela. After karaoke, about a 15 min walk or 5 min taxi to Gonpachi.",
+          pay: "Pay at venue · cards and Suica OK.",
+          exit: "Roppongi Exit 3/5",
+          pii: "karaoke",
+          place: "karaoke"
         },
         {
           time: "5:30 PM JST",
@@ -1025,9 +1043,7 @@
         { place: "shijoMae", time: "Lunch option", note: "Yurikamome for Senkyaku Banrai" },
         { place: "senkyaku", time: "Lunch option", note: "Market-style food hall · sushi" },
         { place: "teamlab", time: "2:00 PM JST", note: "Booked · water exhibits" },
-        { place: "sanno", time: "~5:00 PM JST", note: "Check in and bag drop" },
-        { place: "karaoke", time: "7:00 PM JST", note: "Private karaoke room" },
-        { place: "sanno", time: "Evening", note: "Back to The New Sanno" }
+        { place: "sanno", time: "~5:00 PM JST", note: "Check in, then free evening" }
       ],
       legs: [
         { hop: "1 → 2", text: "Walk ~10m" },
@@ -1037,9 +1053,7 @@
         { hop: "5 → 6", text: "Yurikamome 2 stops or walk" },
         { hop: "6 → 7", text: "Walk ~4m · 2F deck" },
         { hop: "7 → 8", text: "Yurikamome 1 stop or short walk" },
-        { hop: "8 → 9", text: "Train or taxi ~30–40m" },
-        { hop: "9 → 10", text: "Hibiya 1 stop or taxi ~10m" },
-        { hop: "10 → 11", text: "Hibiya 1 stop or taxi ~10m" }
+        { hop: "8 → 9", text: "Train or taxi ~30–40m" }
       ]
     },
     "2027-01-02": {
@@ -1048,14 +1062,16 @@
         { place: "sanno", time: "Morning", note: "Leave from Hiroo" },
         { place: "fukagawa", time: "9:30 AM JST", note: "Walk-in Edo museum" },
         { place: "masala", time: "12:30 PM JST", note: "Cheese naan lunch · not reserved" },
+        { place: "karaoke", time: "4:00 PM JST", note: "Standard room · 1 hour · pay at venue" },
         { place: "gonpachi", time: "5:30 PM JST", note: "Seat-only dinner" },
         { place: "sanno", time: "Evening", note: "Walk or taxi home" }
       ],
       legs: [
         { hop: "1 → 2", text: "Hibiya + Hanzomon ~40m" },
         { hop: "2 → 3", text: "Hanzomon + Marunouchi ~40m" },
-        { hop: "3 → 4", text: "Taxi ~25m or JR + taxi" },
-        { hop: "4 → 5", text: "Walk ~12m or taxi ~5m" }
+        { hop: "3 → 4", text: "Toei Oedo Line ~15m" },
+        { hop: "4 → 5", text: "Walk ~15m or taxi ~5m" },
+        { hop: "5 → 6", text: "Walk ~12m or taxi ~5m" }
       ]
     },
     "2027-01-03": {
@@ -1324,12 +1340,12 @@
     },
     "2027-01-01": {
       headline: "Cash needed ~¥10,000–¥15,000",
-      detail: "Toyosu lunch at LaLaport or Senkyaku Banrai, plus coin lockers for overnight bags. teamLab Planets is already paid. Karaoke Pasela Roppongi is pay at venue, card OK. The New Sanno is cashless.",
+      detail: "Toyosu lunch at LaLaport or Senkyaku Banrai, plus coin lockers for overnight bags. teamLab Planets is already paid. The New Sanno is cashless.",
       cash: true
     },
     "2027-01-02": {
-      headline: "Small cash handy · Gonpachi is cashless",
-      detail: "Fukagawa Edo Museum walk-in admission is easier with small cash. Masala Dining takes cards. Gonpachi Nishi-Azabu is strictly cashless.",
+      headline: "Small cash handy · karaoke pay at venue",
+      detail: "Fukagawa Edo Museum walk-in admission is easier with small cash. Masala Dining takes cards. Karaoke Pasela Roppongi is pay at venue; cards and Suica OK. Gonpachi Nishi-Azabu is strictly cashless.",
       cash: true
     },
     "2027-01-03": {
@@ -1719,7 +1735,7 @@
       add("Paid with", p.bookings.teamlab.card);
       add("My Tickets", p.bookings.teamlab.url, p.bookings.teamlab.url);
     } else if (kind === "karaoke") {
-      add("Confirmation", p.bookings.karaoke.confirmation);
+      add("Jan 2 confirmation", p.bookings.karaoke.confirmation);
       add("Reservation", p.bookings.karaoke.url, p.bookings.karaoke.url);
     } else if (kind === "gonpachi") {
       add("Confirmation", p.bookings.gonpachi.confirmation);
@@ -2722,8 +2738,8 @@
         row("Paid with", p.bookings.teamlab.card),
         row("My Tickets", p.bookings.teamlab.url, p.bookings.teamlab.url)
       ].join(""))}
-      ${block("Karaoke Pasela", [
-        row("Confirmation", p.bookings.karaoke.confirmation),
+      ${block("Karaoke Pasela · Jan 2", [
+        row("Jan 2 confirmation", p.bookings.karaoke.confirmation),
         row("Reservation", p.bookings.karaoke.url, p.bookings.karaoke.url)
       ].join(""))}
       ${block("Gonpachi Nishi-Azabu", [
